@@ -59,3 +59,18 @@ e01_t055 	 e01        	 e01_t053  	 4     	 55    	 Library Automation          
 e01_t056 	 e01        	 e01_t037  	 2     	 56    	 Conclusion                                                                      	 52
 e01_t057 	 e01        	 e01_t037  	 2     	 57    	 Notes                                                                           	 53
 e01_t058 	 e01        	 e01_t037  	 2     	 58    	 Suggested Readings                                                              	 54
+e01_t059 	 e01        	           	 1     	 59    	 Encoding Standards                                                              	 57
+e01_t060 	 e01        	 e01_t059  	 2     	 60    	 How Do We Encode Records?                                                       	 57
+e01_t061 	 e01        	 e01_t059  	 2     	 61    	 Why Do We Encode Records?                                                       	 58
+e01_t062 	 e01        	 e01_t059  	 2     	 62    	 What Are Examples of Standards for Coding Records That Are Currently in Use?    	 58
+e01_t063 	 e01        	 e01_t062  	 3     	 63    	 MARC (MAchine Readable Cataloging)                                              	 59
+e01_t064 	 e01        	 e01_t063  	 4     	 64    	 USMARC                                                                          	 63
+e01_t065 	 e01        	 e01_t063  	 4     	 65    	 UNIMARC                                                                         	 64
+e01_t066 	 e01        	 e01_t062  	 3     	 66    	 SGML (Standard Generalized Markup Language)                                     	 65
+e01_t067 	 e01        	 e01_t066  	 4     	 67    	 DTD (Document Type Definition)                                                  	 65
+e01_t068 	 e01        	 e01_t066  	 4     	 68    	 XML (Extensible Markup Language) 73
+e01_t069 	 e01        	 e01_t062  	 3     	 69    	 Warwick Framework                                                               	 73
+e01_t070 	 e01        	 e01_t059  	 2     	 70    	 Conclusion                                                                      	 74
+e01_t071 	 e01        	 e01_t059  	 2     	 71    	 Notes                                                                           	 74
+e01_t072 	 e01        	 e01_t059  	 2     	 72    	 Suggested Readings                                                              	 75
+
