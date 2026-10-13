@@ -1,76 +1,95 @@
-entry_id 	 edition_id 	 parent_id 	 level 	 order 	 heading                                                                         	 page 	 notes
-e01_t001 	 e01        	           	 1     	 1     	 Organization in Human Endeavors                                                 	 1
-e01_t002 	 e01        	 e01_t001  	 2     	 2     	 Is There a Basic Human Need to Organize?                                        	 1
-e01_t003 	 e01        	 e01_t001  	 2     	 3     	 Why Do We Need to Organize?                                                     	 2
-e01_t004 	 e01        	 e01_t001  	 2     	 4     	 Why Do We Need to Organize Information?                                         	 2
-e01_t005 	 e01        	 e01_t001  	 2     	 5     	 What Is Organization of Recorded Information?                                   	 2
-e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in                            	 6
-e01_t007 	 e01        	 e01_t006  	 3     	 7     	 Different Environments                                                          	 6
-e01_t008 	 e01        	 e01_t007  	 4     	 8     	 Libraries                                                                       	 6
-e01_t009 	 e01        	 e01_t007  	 4     	 9     	 Archives                                                                        	 8
-e01_t010 	 e01        	 e01_t007  	 4     	 10    	 Museums and Art Galleries                                                       	 9
-e01_t010 	 e01        	 e01_t007  	 4     	 11    	 The Internet                                                                    	 11
-e01_t011 	 e01        	 e01_t007  	 4     	 12    	 Data Administration and Office Environments                                     	 13
-e01_t012 	 e01        	 e01_t001  	 2     	 13    	 Conclusion                                                                      	 14
-e01_t013 	 e01        	 e01_t001  	 2     	 14    	 Notes                                                                           	 14
-e01_t014 	 e01        	 e01_t001  	 2     	 15    	 Suggested Readings                                                              	 15
-e01_t015 	 e01        	 e01_t014  	 4     	 16    	 Organization in Information in Libraries                                        	 15
-e01_t016 	 e01        	 e01_t014  	 4     	 17    	 Organization in Information in Archives/Manuscripts                             	 15
-e01_t017 	 e01        	 e01_t014  	 4     	 18    	 Organization in Information in Museums/Art Galleries                            	 15
-e01_t018 	 e01        	 e01_t014  	 4     	 19    	 Organization in Information in the Internet                                     	 15
-e01_t019 	 e01        	 e01_t014  	 4     	 20    	 Organization in Information in Data Administration                              	 16
-e01_t020 	 e01        	 e01_t019  	 5     	 21    	 Offices                                                                         	 16
-e01_t021 	 e01        	 e01_t019  	 5     	 22    	 Data Modeling                                                                   	 16
-e01_t022 	 e01        	           	 1     	 23    	 Retrieval Tools                                                                 	 17
-e01_t023 	 e01        	 e01_t022  	 2     	 24    	 Why Do We Need Retrieval Tools?                                                 	 17
-e01_t024 	 e01        	 e01_t022  	 2     	 25    	 What are the Basic Retrieval Tools, Their Formats, and Their Functions?         	 18
-e01_t025 	 e01        	 e01_t024  	 3     	 26    	 Bibliographies                                                                  	 18
-e01_t026 	 e01        	 e01_t024  	 3     	 27    	 Catalogs                                                                        	 20
-e01_t027 	 e01        	 e01_t026  	 4     	 28    	 Purposes of Catalogs                                                            	 21
-e01_t027 	 e01        	 e01_t026  	 4     	 29    	 Forms of Catalogs                                                               	 23
-e01_t028 	 e01        	 e01_t026  	 4     	 30    	 Arrangements Within Catalogs                                                    	 25
-e01_t029 	 e01        	 e01_t024  	 3     	 31    	 Indexes                                                                         	 27
-e01_t030 	 e01        	 e01_t024  	 3     	 32    	 Finding Aids                                                                    	 29
-e01_t031 	 e01        	 e01_t024  	 3     	 33    	 Registers                                                                       	 31
-e01_t032 	 e01        	 e01_t024  	 3     	 34    	 Databases                                                                       	 31
-e01_t033 	 e01        	 e01_t024  	 3     	 35    	 Bibliographic Utilities                                                         	 31
-e01_t034 	 e01        	 e01_t022  	 2     	 36    	 Conclusion                                                                      	 33
-e01_t035 	 e01        	 e01_t022  	 2     	 37    	 Notes                                                                           	 33
-e01_t036 	 e01        	 e01_t022  	 2     	 38    	 Suggested Readings                                                              	 34
-e01_t037 	 e01        	           	 1     	 39    	 Development of the Organization of Recorded Information in Western Civilization 	 37
-e01_t038 	 e01        	 e01_t037  	 2     	 40    	 Inventories, Bibliographies, Catalogs, and Codification                         	 37
-e01_t039 	 e01        	 e01_t038  	 3     	 41    	 Antiquity                                                                       	 37
-e01_t040 	 e01        	 e01_t038  	 3     	 42    	 Middle Ages                                                                     	 39
-e01_t041 	 e01        	 e01_t038  	 3     	 43    	 European Renaissance                                                            	 40
-e01_t042 	 e01        	 e01_t038  	 3     	 44    	 From Inventories to Collocating Devices                                         	 41
-e01_t043 	 e01        	 e01_t038  	 3     	 45    	 Period of Codification                                                          	 43
-e01_t044 	 e01        	 e01_t037  	 2     	 46    	 Twentieth Century                                                               	 45
-e01_t045 	 e01        	 e01_t044  	 3     	 47    	 Description                                                                     	 44
-e01_t046 	 e01        	 e01_t044  	 3     	 47    	 Subject Access                                                                  	 46
-e01_t047 	 e01        	 e01_t046  	 4     	 48    	 Verbal Subject Access                                                           	 46
-e01_t048 	 e01        	 e01_t046  	 4     	 48    	 Classification                                                                  	 47
-e01_t049 	 e01        	 e01_t044  	 3     	 49    	 Special Materials                                                               	 48
-e01_t050 	 e01        	 e01_t049  	 4     	 50    	 Archives                                                                        	 48
-e01_t051 	 e01        	 e01_t049  	 4     	 51    	 Museums and Art Galleries                                                       	 49
-e01_t052 	 e01        	 e01_t052  	 4     	 52    	 Subject Access to Special Materials                                             	 49
-e01_t053 	 e01        	 e01_t044  	 3     	 53    	 Mechanization of Bibliography                                                   	 50
-e01_t054 	 e01        	 e01_t053  	 4     	 54    	 The Documentation Movement                                                      	 50
-e01_t055 	 e01        	 e01_t053  	 4     	 55    	 Library Automation                                                              	 52
-e01_t056 	 e01        	 e01_t037  	 2     	 56    	 Conclusion                                                                      	 52
-e01_t057 	 e01        	 e01_t037  	 2     	 57    	 Notes                                                                           	 53
-e01_t058 	 e01        	 e01_t037  	 2     	 58    	 Suggested Readings                                                              	 54
-e01_t059 	 e01        	           	 1     	 59    	 Encoding Standards                                                              	 57
-e01_t060 	 e01        	 e01_t059  	 2     	 60    	 How Do We Encode Records?                                                       	 57
-e01_t061 	 e01        	 e01_t059  	 2     	 61    	 Why Do We Encode Records?                                                       	 58
-e01_t062 	 e01        	 e01_t059  	 2     	 62    	 What Are Examples of Standards for Coding Records That Are Currently in Use?    	 58
-e01_t063 	 e01        	 e01_t062  	 3     	 63    	 MARC (MAchine Readable Cataloging)                                              	 59
-e01_t064 	 e01        	 e01_t063  	 4     	 64    	 USMARC                                                                          	 63
-e01_t065 	 e01        	 e01_t063  	 4     	 65    	 UNIMARC                                                                         	 64
-e01_t066 	 e01        	 e01_t062  	 3     	 66    	 SGML (Standard Generalized Markup Language)                                     	 65
-e01_t067 	 e01        	 e01_t066  	 4     	 67    	 DTD (Document Type Definition)                                                  	 65
-e01_t068 	 e01        	 e01_t066  	 4     	 68    	 XML (Extensible Markup Language)                                                	 73
-e01_t069 	 e01        	 e01_t062  	 3     	 69    	 Warwick Framework                                                               	 73
-e01_t070 	 e01        	 e01_t059  	 2     	 70    	 Conclusion                                                                      	 74
-e01_t071 	 e01        	 e01_t059  	 2     	 71    	 Notes                                                                           	 74
-e01_t072 	 e01        	 e01_t059  	 2     	 72    	 Suggested Readings                                                              	 75
-
+entry_id 	 edition_id 	 parent_id 	 level 	 order 	 heading                                                                                   	 page 	 notes
+e01_t001 	 e01        	           	 1     	 1     	 Organization in Human Endeavors                                                           	 1
+e01_t002 	 e01        	 e01_t001  	 2     	 2     	 Is There a Basic Human Need to Organize?                                                  	 1
+e01_t003 	 e01        	 e01_t001  	 2     	 3     	 Why Do We Need to Organize?                                                               	 2
+e01_t004 	 e01        	 e01_t001  	 2     	 4     	 Why Do We Need to Organize Information?                                                   	 2
+e01_t005 	 e01        	 e01_t001  	 2     	 5     	 What Is Organization of Recorded Information?                                             	 2
+e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in                                      	 6
+e01_t007 	 e01        	 e01_t006  	 3     	 7     	 Different Environments                                                                    	 6
+e01_t008 	 e01        	 e01_t007  	 4     	 8     	 Libraries                                                                                 	 6
+e01_t009 	 e01        	 e01_t007  	 4     	 9     	 Archives                                                                                  	 8
+e01_t010 	 e01        	 e01_t007  	 4     	 10    	 Museums and Art Galleries                                                                 	 9
+e01_t010 	 e01        	 e01_t007  	 4     	 11    	 The Internet                                                                              	 11
+e01_t011 	 e01        	 e01_t007  	 4     	 12    	 Data Administration and Office Environments                                               	 13
+e01_t012 	 e01        	 e01_t001  	 2     	 13    	 Conclusion                                                                                	 14
+e01_t013 	 e01        	 e01_t001  	 2     	 14    	 Notes                                                                                     	 14
+e01_t014 	 e01        	 e01_t001  	 2     	 15    	 Suggested Readings                                                                        	 15
+e01_t015 	 e01        	 e01_t014  	 4     	 16    	 Organization in Information in Libraries                                                  	 15
+e01_t016 	 e01        	 e01_t014  	 4     	 17    	 Organization in Information in Archives/Manuscripts                                       	 15
+e01_t017 	 e01        	 e01_t014  	 4     	 18    	 Organization in Information in Museums/Art Galleries                                      	 15
+e01_t018 	 e01        	 e01_t014  	 4     	 19    	 Organization in Information in the Internet                                               	 15
+e01_t019 	 e01        	 e01_t014  	 4     	 20    	 Organization in Information in Data Administration                                        	 16
+e01_t020 	 e01        	 e01_t019  	 5     	 21    	 Offices                                                                                   	 16
+e01_t021 	 e01        	 e01_t019  	 5     	 22    	 Data Modeling                                                                             	 16
+e01_t022 	 e01        	           	 1     	 23    	 Retrieval Tools                                                                           	 17
+e01_t023 	 e01        	 e01_t022  	 2     	 24    	 Why Do We Need Retrieval Tools?                                                           	 17
+e01_t024 	 e01        	 e01_t022  	 2     	 25    	 What are the Basic Retrieval Tools, Their Formats, and Their Functions?                   	 18
+e01_t025 	 e01        	 e01_t024  	 3     	 26    	 Bibliographies                                                                            	 18
+e01_t026 	 e01        	 e01_t024  	 3     	 27    	 Catalogs                                                                                  	 20
+e01_t027 	 e01        	 e01_t026  	 4     	 28    	 Purposes of Catalogs                                                                      	 21
+e01_t027 	 e01        	 e01_t026  	 4     	 29    	 Forms of Catalogs                                                                         	 23
+e01_t028 	 e01        	 e01_t026  	 4     	 30    	 Arrangements Within Catalogs                                                              	 25
+e01_t029 	 e01        	 e01_t024  	 3     	 31    	 Indexes                                                                                   	 27
+e01_t030 	 e01        	 e01_t024  	 3     	 32    	 Finding Aids                                                                              	 29
+e01_t031 	 e01        	 e01_t024  	 3     	 33    	 Registers                                                                                 	 31
+e01_t032 	 e01        	 e01_t024  	 3     	 34    	 Databases                                                                                 	 31
+e01_t033 	 e01        	 e01_t024  	 3     	 35    	 Bibliographic Utilities                                                                   	 31
+e01_t034 	 e01        	 e01_t022  	 2     	 36    	 Conclusion                                                                                	 33
+e01_t035 	 e01        	 e01_t022  	 2     	 37    	 Notes                                                                                     	 33
+e01_t036 	 e01        	 e01_t022  	 2     	 38    	 Suggested Readings                                                                        	 34
+e01_t037 	 e01        	           	 1     	 39    	 Development of the Organization of Recorded Information in Western Civilization           	 37
+e01_t038 	 e01        	 e01_t037  	 2     	 40    	 Inventories, Bibliographies, Catalogs, and Codification                                   	 37
+e01_t039 	 e01        	 e01_t038  	 3     	 41    	 Antiquity                                                                                 	 37
+e01_t040 	 e01        	 e01_t038  	 3     	 42    	 Middle Ages                                                                               	 39
+e01_t041 	 e01        	 e01_t038  	 3     	 43    	 European Renaissance                                                                      	 40
+e01_t042 	 e01        	 e01_t038  	 3     	 44    	 From Inventories to Collocating Devices                                                   	 41
+e01_t043 	 e01        	 e01_t038  	 3     	 45    	 Period of Codification                                                                    	 43
+e01_t044 	 e01        	 e01_t037  	 2     	 46    	 Twentieth Century                                                                         	 45
+e01_t045 	 e01        	 e01_t044  	 3     	 47    	 Description                                                                               	 44
+e01_t046 	 e01        	 e01_t044  	 3     	 47    	 Subject Access                                                                            	 46
+e01_t047 	 e01        	 e01_t046  	 4     	 48    	 Verbal Subject Access                                                                     	 46
+e01_t048 	 e01        	 e01_t046  	 4     	 48    	 Classification                                                                            	 47
+e01_t049 	 e01        	 e01_t044  	 3     	 49    	 Special Materials                                                                         	 48
+e01_t050 	 e01        	 e01_t049  	 4     	 50    	 Archives                                                                                  	 48
+e01_t051 	 e01        	 e01_t049  	 4     	 51    	 Museums and Art Galleries                                                                 	 49
+e01_t052 	 e01        	 e01_t052  	 4     	 52    	 Subject Access to Special Materials                                                       	 49
+e01_t053 	 e01        	 e01_t044  	 3     	 53    	 Mechanization of Bibliography                                                             	 50
+e01_t054 	 e01        	 e01_t053  	 4     	 54    	 The Documentation Movement                                                                	 50
+e01_t055 	 e01        	 e01_t053  	 4     	 55    	 Library Automation                                                                        	 52
+e01_t056 	 e01        	 e01_t037  	 2     	 56    	 Conclusion                                                                                	 52
+e01_t057 	 e01        	 e01_t037  	 2     	 57    	 Notes                                                                                     	 53
+e01_t058 	 e01        	 e01_t037  	 2     	 58    	 Suggested Readings                                                                        	 54
+e01_t059 	 e01        	           	 1     	 59    	 Encoding Standards                                                                        	 57
+e01_t060 	 e01        	 e01_t059  	 2     	 60    	 How Do We Encode Records?                                                                 	 57
+e01_t061 	 e01        	 e01_t059  	 2     	 61    	 Why Do We Encode Records?                                                                 	 58
+e01_t062 	 e01        	 e01_t059  	 2     	 62    	 What Are Examples of Standards for Coding Records That Are Currently in Use?              	 58
+e01_t063 	 e01        	 e01_t062  	 3     	 63    	 MARC (MAchine Readable Cataloging)                                                        	 59
+e01_t064 	 e01        	 e01_t063  	 4     	 64    	 USMARC                                                                                    	 63
+e01_t065 	 e01        	 e01_t063  	 4     	 65    	 UNIMARC                                                                                   	 64
+e01_t066 	 e01        	 e01_t062  	 3     	 66    	 SGML (Standard Generalized Markup Language)                                               	 65
+e01_t067 	 e01        	 e01_t066  	 4     	 67    	 DTD (Document Type Definition)                                                            	 65
+e01_t068 	 e01        	 e01_t066  	 4     	 68    	 XML (Extensible Markup Language)                                                          	 73
+e01_t069 	 e01        	 e01_t062  	 3     	 69    	 Warwick Framework                                                                         	 73
+e01_t070 	 e01        	 e01_t059  	 2     	 70    	 Conclusion                                                                                	 74
+e01_t071 	 e01        	 e01_t059  	 2     	 71    	 Notes                                                                                     	 74
+e01_t072 	 e01        	 e01_t059  	 2     	 72    	 Suggested Readings                                                                        	 75
+e01_t073 	 e01        	           	 1     	 73    	 Metadata: Description                                                                     	 77
+e01_t074 	 e01        	 e01_t073  	 2     	 74    	 What Is a Bibliographic/Surrogate/Metadata Record?                                        	 78
+e01_t075 	 e01        	 e01_t073  	 2     	 75    	 How Are Surrogate Records Created?                                                        	 78
+e01_t076 	 e01        	 e01_t075  	 3     	 76    	 ISBD (International Standard Bibliographic Description)                                   	 80
+e01_t077 	 e01        	 e01_t075  	 3     	 77    	 Anglo-American Cataloging Rules, Second Edition, 1988 revision (AACR2r)                   	 82
+e01_t078 	 e01        	 e01_t075  	 3     	 78    	 Archival APPM (Archives, Personal Papers, and Manuscripts) Records                        	 85
+e01_t079 	 e01        	 e01_t075  	 3     	 79    	 TEI (Text Encoding Initiatives) Headers                                                   	 86
+e01_t080 	 e01        	 e01_t075  	 3     	 80    	 The Dublin Core                                                                           	 87
+e01_t081 	 e01        	 e01_t075  	 3     	 81    	 GILS (Government Information Locator Service) Records                                     	 89
+e01_t082 	 e01        	 e01_t075  	 3     	 82    	 FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata 	 93
+e01_t083 	 e01        	 e01_t075  	 3     	 83    	 VRA (Visual Resources Association) Core Categories for Visual Resources                   	 93
+e01_t084 	 e01        	 e01_t075  	 3     	 84    	 EAD (Encoded Archival Description)                                                        	 94
+e01_t085 	 e01        	 e01_t075  	 3     	 85    	 Crosswalks                                                                                	 95
+e01_t086 	 e01        	 e01_t075  	 3     	 86    	 Index Records                                                                             	 95
+e01_t087 	 e01        	 e01_t075  	 3     	 87    	 On-the-Fly Records                                                                        	 95
+e01_t088 	 e01        	 e01_t075  	 3     	 88    	 Museum Accession Records                                                                  	 97
+e01_t089 	 e01        	 e01_t073  	 2     	 89    	 How Does the Environment Affect the Way a Surrogate Record is Created?                    	 97
+e01_t090 	 e01        	 e01_t089  	 2     	 90    	 Conclusion                                                                                	 98
+e01_t091 	 e01        	 e01_t073  	 2     	 91    	 Notes                                                                                     	 98
+e01_t092 	 e01        	 e01_t073  	 2     	 92    	 Suggested Readings                                                                        	 99
