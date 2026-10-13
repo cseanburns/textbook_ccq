@@ -93,3 +93,67 @@ e01_t089 	 e01        	 e01_t073  	 2     	 89    	 How Does the Environment Aff
 e01_t090 	 e01        	 e01_t089  	 2     	 90    	 Conclusion                                                                                	 98
 e01_t091 	 e01        	 e01_t073  	 2     	 91    	 Notes                                                                                     	 98
 e01_t092 	 e01        	 e01_t073  	 2     	 92    	 Suggested Readings                                                                        	 99
+e01_t093 	 e01        	           	 1     	 93    	 Metadata: Access and Access Control                                                       	 103
+e01_t094 	 e01        	 e01_t093  	 2     	 94    	 Choice of Access Points                                                                   	 104
+e01_t095 	 e01        	 e01_t094  	 3     	 95    	 Primary Access Point                                                                      	 104
+e01_t096 	 e01        	 e01_t095  	 4     	 96    	 Main Entry Controversy                                                                    	 106
+e01_t097 	 e01        	 e01_t095  	 4     	 97    	 Justification for Main Entry                                                              	 107
+e01_t098 	 e01        	 e01_t095  	 4     	 98    	 AACR2 Principles for Choosing Main Entry                                                  	 114
+e01_t099 	 e01        	 e01_t093  	 3     	 99    	 Additional Access Points                                                                  	 117
+e01_t100 	 e01        	 e01_t093  	 2     	 100   	 Access (Authority) Control                                                                	 117
+e01_t101 	 e01        	 e01_t100  	 3     	 101   	 Headings for Access Points                                                                	 119
+e01_t102 	 e01        	 e01_t101  	 4     	 102   	 Principles for Choice of Personal Name                                                    	 120
+e01_t103 	 e01        	 e01_t101  	 4     	 103   	 Principles for Form of Personal Name                                                      	 121
+e01_t104 	 e01        	 e01_t101  	 4     	 104   	 Principles for Entry Word and Remaining Structure of Personal Name                        	 122
+e01_t105 	 e01        	 e01_t101  	 4     	 105   	 Principles for Choice of Corporate Name                                                   	 123
+e01_t106 	 e01        	 e01_t101  	 4     	 106   	 Principles for Entry Word and Form of Heading for Corporate Name                          	 123
+e01_t107 	 e01        	 e01_t101  	 4     	 107   	 Principles for Choice of Uniform Title                                                    	 125
+e01_t108 	 e01        	 e01_t101  	 4     	 108   	 Principles for Arrangement of Uniform Titles                                              	 125
+e01_t109 	 e01        	 e01_t100  	 3     	 109   	 International Access (Authority) Control                                                  	 126
+e01_t110 	 e01        	 e01_t093  	 2     	 110   	 Conclusion                                                                                	 128
+e01_t111 	 e01        	 e01_t093  	 2     	 111   	 Notes                                                                                     	 128
+e01_t112 	 e01        	 e01_t093  	 2     	 112   	 Suggested Reading                                                                         	 129
+e01_t113 	 e01        	           	 1     	 113   	 Verbal Subject Analysis                                                                   	 131
+e01_t114 	 e01        	 e01_t113  	 2     	 114   	 Subject Analysis Process                                                                  	 132
+e01_t115 	 e01        	 e01_t114  	 3     	 115   	 Exhaustivity                                                                              	 135
+e01_t116 	 e01        	 e01_t114  	 3     	 116   	 Identification of Concepts                                                                	 137
+e01_t117 	 e01        	 e01_t116  	 4     	 117   	 Topics Used As Subject Concepts                                                           	 137
+e01_t118 	 e01        	 e01_t116  	 4     	 118   	 Names Used As Subject Concepts                                                            	 140
+e01_t119 	 e01        	 e01_t116  	 4     	 119   	 Chronological Elements As Subject Concepts                                                	 141
+e01_t120 	 e01        	 e01_t116  	 4     	 120   	 The Concept of Form As Subject                                                            	 142
+e01_t121 	 e01        	 e01_t113  	 2     	 121   	 Translating Concepts into Index Terms                                                     	 143
+e01_t122 	 e01        	 e01_t113  	 2     	 122   	 Controlled Vocabulary                                                                     	 143
+e01_t123 	 e01        	 e01_t122  	 3     	 123   	 Controlled Vocabulary Problems                                                            	 144
+e01_t124 	 e01        	 e01_t123  	 4     	 124   	 Specific vs. General                                                                      	 145
+e01_t125 	 e01        	 e01_t123  	 4     	 125   	 Synonymous Concepts                                                                       	 145
+e01_t126 	 e01        	 e01_t123  	 4     	 126   	 Word Form for One-word Terms                                                              	 145
+e01_t127 	 e01        	 e01_t123  	 4     	 127   	 Sequence and Form for Multiword Terms and Phrases                                         	 146
+e01_t128 	 e01        	 e01_t123  	 4     	 128   	 Homographs and Homophones                                                                 	 147
+e01_t129 	 e01        	 e01_t123  	 4     	 129   	 Qualification of Terms                                                                    	 147
+e01_t130 	 e01        	 e01_t123  	 4     	 130   	 Abbreviations and Acronyms                                                                	 148
+e01_t131 	 e01        	 e01_t123  	 4     	 131   	 Popular vs. Technical                                                                     	 148
+e01_t132 	 e01        	 e01_t123  	 4     	 132   	 Subdivision of Terms                                                                      	 148
+e01_t133 	 e01        	 e01_t122  	 3     	 133   	 Precordination vs. Postcoordination                                                       	 149
+e01_t134 	 e01        	 e01_t122  	 3     	 134   	 General Principles for Applying Controlled Vocabulary Terms                               	 149
+e01_t135 	 e01        	 e01_t134  	 4     	 135   	 Literary Warrant                                                                          	 149
+e01_t136 	 e01        	 e01_t134  	 4     	 136   	 Specific Entry                                                                            	 150
+e01_t137 	 e01        	 e01_t134  	 4     	 137   	 Direct Entry                                                                              	 150
+e01_t138 	 e01        	 e01_t134  	 4     	 138   	 Number of Terms Assigned                                                                  	 151
+e01_t139 	 e01        	 e01_t134  	 4     	 139   	 Concept Not in Controlled Vocabulary                                                      	 151
+e01_t140 	 e01        	 e01_t122  	 3     	 140   	 Index Terms for Names                                                                     	 151
+e01_t141 	 e01        	 e01_t122  	 3     	 141   	 Kinds of Controlled Vocabularies                                                          	 141
+e01_t142 	 e01        	 e01_t141  	 4     	 142   	 Subject Heading Lists                                                                     	 152
+e01_t143 	 e01        	 e01_t141  	 4     	 143   	 Thesauri                                                                                  	 156
+e01_t144 	 e01        	 e01_t113  	 2     	 144   	 Natural Language Processing (NLP)                                                         	 158
+e01_t145 	 e01        	 e01_t144  	 3     	 145   	 Ontologies                                                                                	 160
+e01_t146 	 e01        	 e01_t144  	 3     	 146   	 Keywords                                                                                  	 163
+e01_t147 	 e01        	 e01_t144  	 3     	 147   	 WordNet                                                                                   	 164
+e01_t148 	 e01        	 e01_t113  	 2     	 148   	 Conclusion                                                                                	 166
+e01_t149 	 e01        	 e01_t113  	 2     	 149   	 Notes                                                                                     	 167
+e01_t150 	 e01        	 e01_t113  	 2     	 150   	 Suggested Readings                                                                        	 169
+e01_t151 	 e01        	 e01_t150  	 3     	 151   	 LCSH                                                                                      	 170
+e01_t152 	 e01        	 e01_t150  	 3     	 152   	 Sears                                                                                     	 170
+e01_t153 	 e01        	 e01_t150  	 3     	 153   	 MeSH                                                                                      	 170
+e01_t154 	 e01        	 e01_t150  	 3     	 154   	 AAT                                                                                       	 171
+e01_t155 	 e01        	 e01_t150  	 3     	 155   	 ERIC                                                                                      	 171
+e01_t155 	 e01        	 e01_t150  	 3     	 156   	 NLP and Ontologies                                                                        	 171
