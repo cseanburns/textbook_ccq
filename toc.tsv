@@ -1,159 +1,223 @@
-entry_id 	 edition_id 	 parent_id 	 level 	 order 	 heading                                                                                   	 page 	 notes
-e01_t001 	 e01        	           	 1     	 1     	 Organization in Human Endeavors                                                           	 1
-e01_t002 	 e01        	 e01_t001  	 2     	 2     	 Is There a Basic Human Need to Organize?                                                  	 1
-e01_t003 	 e01        	 e01_t001  	 2     	 3     	 Why Do We Need to Organize?                                                               	 2
-e01_t004 	 e01        	 e01_t001  	 2     	 4     	 Why Do We Need to Organize Information?                                                   	 2
-e01_t005 	 e01        	 e01_t001  	 2     	 5     	 What Is Organization of Recorded Information?                                             	 2
-e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in                                      	 6
-e01_t007 	 e01        	 e01_t006  	 3     	 7     	 Different Environments                                                                    	 6
-e01_t008 	 e01        	 e01_t007  	 4     	 8     	 Libraries                                                                                 	 6
-e01_t009 	 e01        	 e01_t007  	 4     	 9     	 Archives                                                                                  	 8
-e01_t010 	 e01        	 e01_t007  	 4     	 10    	 Museums and Art Galleries                                                                 	 9
-e01_t010 	 e01        	 e01_t007  	 4     	 11    	 The Internet                                                                              	 11
-e01_t011 	 e01        	 e01_t007  	 4     	 12    	 Data Administration and Office Environments                                               	 13
-e01_t012 	 e01        	 e01_t001  	 2     	 13    	 Conclusion                                                                                	 14
-e01_t013 	 e01        	 e01_t001  	 2     	 14    	 Notes                                                                                     	 14
-e01_t014 	 e01        	 e01_t001  	 2     	 15    	 Suggested Readings                                                                        	 15
-e01_t015 	 e01        	 e01_t014  	 4     	 16    	 Organization in Information in Libraries                                                  	 15
-e01_t016 	 e01        	 e01_t014  	 4     	 17    	 Organization in Information in Archives/Manuscripts                                       	 15
-e01_t017 	 e01        	 e01_t014  	 4     	 18    	 Organization in Information in Museums/Art Galleries                                      	 15
-e01_t018 	 e01        	 e01_t014  	 4     	 19    	 Organization in Information in the Internet                                               	 15
-e01_t019 	 e01        	 e01_t014  	 4     	 20    	 Organization in Information in Data Administration                                        	 16
-e01_t020 	 e01        	 e01_t019  	 5     	 21    	 Offices                                                                                   	 16
-e01_t021 	 e01        	 e01_t019  	 5     	 22    	 Data Modeling                                                                             	 16
-e01_t022 	 e01        	           	 1     	 23    	 Retrieval Tools                                                                           	 17
-e01_t023 	 e01        	 e01_t022  	 2     	 24    	 Why Do We Need Retrieval Tools?                                                           	 17
-e01_t024 	 e01        	 e01_t022  	 2     	 25    	 What are the Basic Retrieval Tools, Their Formats, and Their Functions?                   	 18
-e01_t025 	 e01        	 e01_t024  	 3     	 26    	 Bibliographies                                                                            	 18
-e01_t026 	 e01        	 e01_t024  	 3     	 27    	 Catalogs                                                                                  	 20
-e01_t027 	 e01        	 e01_t026  	 4     	 28    	 Purposes of Catalogs                                                                      	 21
-e01_t027 	 e01        	 e01_t026  	 4     	 29    	 Forms of Catalogs                                                                         	 23
-e01_t028 	 e01        	 e01_t026  	 4     	 30    	 Arrangements Within Catalogs                                                              	 25
-e01_t029 	 e01        	 e01_t024  	 3     	 31    	 Indexes                                                                                   	 27
-e01_t030 	 e01        	 e01_t024  	 3     	 32    	 Finding Aids                                                                              	 29
-e01_t031 	 e01        	 e01_t024  	 3     	 33    	 Registers                                                                                 	 31
-e01_t032 	 e01        	 e01_t024  	 3     	 34    	 Databases                                                                                 	 31
-e01_t033 	 e01        	 e01_t024  	 3     	 35    	 Bibliographic Utilities                                                                   	 31
-e01_t034 	 e01        	 e01_t022  	 2     	 36    	 Conclusion                                                                                	 33
-e01_t035 	 e01        	 e01_t022  	 2     	 37    	 Notes                                                                                     	 33
-e01_t036 	 e01        	 e01_t022  	 2     	 38    	 Suggested Readings                                                                        	 34
-e01_t037 	 e01        	           	 1     	 39    	 Development of the Organization of Recorded Information in Western Civilization           	 37
-e01_t038 	 e01        	 e01_t037  	 2     	 40    	 Inventories, Bibliographies, Catalogs, and Codification                                   	 37
-e01_t039 	 e01        	 e01_t038  	 3     	 41    	 Antiquity                                                                                 	 37
-e01_t040 	 e01        	 e01_t038  	 3     	 42    	 Middle Ages                                                                               	 39
-e01_t041 	 e01        	 e01_t038  	 3     	 43    	 European Renaissance                                                                      	 40
-e01_t042 	 e01        	 e01_t038  	 3     	 44    	 From Inventories to Collocating Devices                                                   	 41
-e01_t043 	 e01        	 e01_t038  	 3     	 45    	 Period of Codification                                                                    	 43
-e01_t044 	 e01        	 e01_t037  	 2     	 46    	 Twentieth Century                                                                         	 45
-e01_t045 	 e01        	 e01_t044  	 3     	 47    	 Description                                                                               	 44
-e01_t046 	 e01        	 e01_t044  	 3     	 47    	 Subject Access                                                                            	 46
-e01_t047 	 e01        	 e01_t046  	 4     	 48    	 Verbal Subject Access                                                                     	 46
-e01_t048 	 e01        	 e01_t046  	 4     	 48    	 Classification                                                                            	 47
-e01_t049 	 e01        	 e01_t044  	 3     	 49    	 Special Materials                                                                         	 48
-e01_t050 	 e01        	 e01_t049  	 4     	 50    	 Archives                                                                                  	 48
-e01_t051 	 e01        	 e01_t049  	 4     	 51    	 Museums and Art Galleries                                                                 	 49
-e01_t052 	 e01        	 e01_t052  	 4     	 52    	 Subject Access to Special Materials                                                       	 49
-e01_t053 	 e01        	 e01_t044  	 3     	 53    	 Mechanization of Bibliography                                                             	 50
-e01_t054 	 e01        	 e01_t053  	 4     	 54    	 The Documentation Movement                                                                	 50
-e01_t055 	 e01        	 e01_t053  	 4     	 55    	 Library Automation                                                                        	 52
-e01_t056 	 e01        	 e01_t037  	 2     	 56    	 Conclusion                                                                                	 52
-e01_t057 	 e01        	 e01_t037  	 2     	 57    	 Notes                                                                                     	 53
-e01_t058 	 e01        	 e01_t037  	 2     	 58    	 Suggested Readings                                                                        	 54
-e01_t059 	 e01        	           	 1     	 59    	 Encoding Standards                                                                        	 57
-e01_t060 	 e01        	 e01_t059  	 2     	 60    	 How Do We Encode Records?                                                                 	 57
-e01_t061 	 e01        	 e01_t059  	 2     	 61    	 Why Do We Encode Records?                                                                 	 58
-e01_t062 	 e01        	 e01_t059  	 2     	 62    	 What Are Examples of Standards for Coding Records That Are Currently in Use?              	 58
-e01_t063 	 e01        	 e01_t062  	 3     	 63    	 MARC (MAchine Readable Cataloging)                                                        	 59
-e01_t064 	 e01        	 e01_t063  	 4     	 64    	 USMARC                                                                                    	 63
-e01_t065 	 e01        	 e01_t063  	 4     	 65    	 UNIMARC                                                                                   	 64
-e01_t066 	 e01        	 e01_t062  	 3     	 66    	 SGML (Standard Generalized Markup Language)                                               	 65
-e01_t067 	 e01        	 e01_t066  	 4     	 67    	 DTD (Document Type Definition)                                                            	 65
-e01_t068 	 e01        	 e01_t066  	 4     	 68    	 XML (Extensible Markup Language)                                                          	 73
-e01_t069 	 e01        	 e01_t062  	 3     	 69    	 Warwick Framework                                                                         	 73
-e01_t070 	 e01        	 e01_t059  	 2     	 70    	 Conclusion                                                                                	 74
-e01_t071 	 e01        	 e01_t059  	 2     	 71    	 Notes                                                                                     	 74
-e01_t072 	 e01        	 e01_t059  	 2     	 72    	 Suggested Readings                                                                        	 75
-e01_t073 	 e01        	           	 1     	 73    	 Metadata: Description                                                                     	 77
-e01_t074 	 e01        	 e01_t073  	 2     	 74    	 What Is a Bibliographic/Surrogate/Metadata Record?                                        	 78
-e01_t075 	 e01        	 e01_t073  	 2     	 75    	 How Are Surrogate Records Created?                                                        	 78
-e01_t076 	 e01        	 e01_t075  	 3     	 76    	 ISBD (International Standard Bibliographic Description)                                   	 80
-e01_t077 	 e01        	 e01_t075  	 3     	 77    	 Anglo-American Cataloging Rules, Second Edition, 1988 revision (AACR2r)                   	 82
-e01_t078 	 e01        	 e01_t075  	 3     	 78    	 Archival APPM (Archives, Personal Papers, and Manuscripts) Records                        	 85
-e01_t079 	 e01        	 e01_t075  	 3     	 79    	 TEI (Text Encoding Initiatives) Headers                                                   	 86
-e01_t080 	 e01        	 e01_t075  	 3     	 80    	 The Dublin Core                                                                           	 87
-e01_t081 	 e01        	 e01_t075  	 3     	 81    	 GILS (Government Information Locator Service) Records                                     	 89
-e01_t082 	 e01        	 e01_t075  	 3     	 82    	 FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata 	 93
-e01_t083 	 e01        	 e01_t075  	 3     	 83    	 VRA (Visual Resources Association) Core Categories for Visual Resources                   	 93
-e01_t084 	 e01        	 e01_t075  	 3     	 84    	 EAD (Encoded Archival Description)                                                        	 94
-e01_t085 	 e01        	 e01_t075  	 3     	 85    	 Crosswalks                                                                                	 95
-e01_t086 	 e01        	 e01_t075  	 3     	 86    	 Index Records                                                                             	 95
-e01_t087 	 e01        	 e01_t075  	 3     	 87    	 On-the-Fly Records                                                                        	 95
-e01_t088 	 e01        	 e01_t075  	 3     	 88    	 Museum Accession Records                                                                  	 97
-e01_t089 	 e01        	 e01_t073  	 2     	 89    	 How Does the Environment Affect the Way a Surrogate Record is Created?                    	 97
-e01_t090 	 e01        	 e01_t089  	 2     	 90    	 Conclusion                                                                                	 98
-e01_t091 	 e01        	 e01_t073  	 2     	 91    	 Notes                                                                                     	 98
-e01_t092 	 e01        	 e01_t073  	 2     	 92    	 Suggested Readings                                                                        	 99
-e01_t093 	 e01        	           	 1     	 93    	 Metadata: Access and Access Control                                                       	 103
-e01_t094 	 e01        	 e01_t093  	 2     	 94    	 Choice of Access Points                                                                   	 104
-e01_t095 	 e01        	 e01_t094  	 3     	 95    	 Primary Access Point                                                                      	 104
-e01_t096 	 e01        	 e01_t095  	 4     	 96    	 Main Entry Controversy                                                                    	 106
-e01_t097 	 e01        	 e01_t095  	 4     	 97    	 Justification for Main Entry                                                              	 107
-e01_t098 	 e01        	 e01_t095  	 4     	 98    	 AACR2 Principles for Choosing Main Entry                                                  	 114
-e01_t099 	 e01        	 e01_t093  	 3     	 99    	 Additional Access Points                                                                  	 117
-e01_t100 	 e01        	 e01_t093  	 2     	 100   	 Access (Authority) Control                                                                	 117
-e01_t101 	 e01        	 e01_t100  	 3     	 101   	 Headings for Access Points                                                                	 119
-e01_t102 	 e01        	 e01_t101  	 4     	 102   	 Principles for Choice of Personal Name                                                    	 120
-e01_t103 	 e01        	 e01_t101  	 4     	 103   	 Principles for Form of Personal Name                                                      	 121
-e01_t104 	 e01        	 e01_t101  	 4     	 104   	 Principles for Entry Word and Remaining Structure of Personal Name                        	 122
-e01_t105 	 e01        	 e01_t101  	 4     	 105   	 Principles for Choice of Corporate Name                                                   	 123
-e01_t106 	 e01        	 e01_t101  	 4     	 106   	 Principles for Entry Word and Form of Heading for Corporate Name                          	 123
-e01_t107 	 e01        	 e01_t101  	 4     	 107   	 Principles for Choice of Uniform Title                                                    	 125
-e01_t108 	 e01        	 e01_t101  	 4     	 108   	 Principles for Arrangement of Uniform Titles                                              	 125
-e01_t109 	 e01        	 e01_t100  	 3     	 109   	 International Access (Authority) Control                                                  	 126
-e01_t110 	 e01        	 e01_t093  	 2     	 110   	 Conclusion                                                                                	 128
-e01_t111 	 e01        	 e01_t093  	 2     	 111   	 Notes                                                                                     	 128
-e01_t112 	 e01        	 e01_t093  	 2     	 112   	 Suggested Reading                                                                         	 129
-e01_t113 	 e01        	           	 1     	 113   	 Verbal Subject Analysis                                                                   	 131
-e01_t114 	 e01        	 e01_t113  	 2     	 114   	 Subject Analysis Process                                                                  	 132
-e01_t115 	 e01        	 e01_t114  	 3     	 115   	 Exhaustivity                                                                              	 135
-e01_t116 	 e01        	 e01_t114  	 3     	 116   	 Identification of Concepts                                                                	 137
-e01_t117 	 e01        	 e01_t116  	 4     	 117   	 Topics Used As Subject Concepts                                                           	 137
-e01_t118 	 e01        	 e01_t116  	 4     	 118   	 Names Used As Subject Concepts                                                            	 140
-e01_t119 	 e01        	 e01_t116  	 4     	 119   	 Chronological Elements As Subject Concepts                                                	 141
-e01_t120 	 e01        	 e01_t116  	 4     	 120   	 The Concept of Form As Subject                                                            	 142
-e01_t121 	 e01        	 e01_t113  	 2     	 121   	 Translating Concepts into Index Terms                                                     	 143
-e01_t122 	 e01        	 e01_t113  	 2     	 122   	 Controlled Vocabulary                                                                     	 143
-e01_t123 	 e01        	 e01_t122  	 3     	 123   	 Controlled Vocabulary Problems                                                            	 144
-e01_t124 	 e01        	 e01_t123  	 4     	 124   	 Specific vs. General                                                                      	 145
-e01_t125 	 e01        	 e01_t123  	 4     	 125   	 Synonymous Concepts                                                                       	 145
-e01_t126 	 e01        	 e01_t123  	 4     	 126   	 Word Form for One-word Terms                                                              	 145
-e01_t127 	 e01        	 e01_t123  	 4     	 127   	 Sequence and Form for Multiword Terms and Phrases                                         	 146
-e01_t128 	 e01        	 e01_t123  	 4     	 128   	 Homographs and Homophones                                                                 	 147
-e01_t129 	 e01        	 e01_t123  	 4     	 129   	 Qualification of Terms                                                                    	 147
-e01_t130 	 e01        	 e01_t123  	 4     	 130   	 Abbreviations and Acronyms                                                                	 148
-e01_t131 	 e01        	 e01_t123  	 4     	 131   	 Popular vs. Technical                                                                     	 148
-e01_t132 	 e01        	 e01_t123  	 4     	 132   	 Subdivision of Terms                                                                      	 148
-e01_t133 	 e01        	 e01_t122  	 3     	 133   	 Precordination vs. Postcoordination                                                       	 149
-e01_t134 	 e01        	 e01_t122  	 3     	 134   	 General Principles for Applying Controlled Vocabulary Terms                               	 149
-e01_t135 	 e01        	 e01_t134  	 4     	 135   	 Literary Warrant                                                                          	 149
-e01_t136 	 e01        	 e01_t134  	 4     	 136   	 Specific Entry                                                                            	 150
-e01_t137 	 e01        	 e01_t134  	 4     	 137   	 Direct Entry                                                                              	 150
-e01_t138 	 e01        	 e01_t134  	 4     	 138   	 Number of Terms Assigned                                                                  	 151
-e01_t139 	 e01        	 e01_t134  	 4     	 139   	 Concept Not in Controlled Vocabulary                                                      	 151
-e01_t140 	 e01        	 e01_t122  	 3     	 140   	 Index Terms for Names                                                                     	 151
-e01_t141 	 e01        	 e01_t122  	 3     	 141   	 Kinds of Controlled Vocabularies                                                          	 141
-e01_t142 	 e01        	 e01_t141  	 4     	 142   	 Subject Heading Lists                                                                     	 152
-e01_t143 	 e01        	 e01_t141  	 4     	 143   	 Thesauri                                                                                  	 156
-e01_t144 	 e01        	 e01_t113  	 2     	 144   	 Natural Language Processing (NLP)                                                         	 158
-e01_t145 	 e01        	 e01_t144  	 3     	 145   	 Ontologies                                                                                	 160
-e01_t146 	 e01        	 e01_t144  	 3     	 146   	 Keywords                                                                                  	 163
-e01_t147 	 e01        	 e01_t144  	 3     	 147   	 WordNet                                                                                   	 164
-e01_t148 	 e01        	 e01_t113  	 2     	 148   	 Conclusion                                                                                	 166
-e01_t149 	 e01        	 e01_t113  	 2     	 149   	 Notes                                                                                     	 167
-e01_t150 	 e01        	 e01_t113  	 2     	 150   	 Suggested Readings                                                                        	 169
-e01_t151 	 e01        	 e01_t150  	 3     	 151   	 LCSH                                                                                      	 170
-e01_t152 	 e01        	 e01_t150  	 3     	 152   	 Sears                                                                                     	 170
-e01_t153 	 e01        	 e01_t150  	 3     	 153   	 MeSH                                                                                      	 170
-e01_t154 	 e01        	 e01_t150  	 3     	 154   	 AAT                                                                                       	 171
-e01_t155 	 e01        	 e01_t150  	 3     	 155   	 ERIC                                                                                      	 171
-e01_t155 	 e01        	 e01_t150  	 3     	 156   	 NLP and Ontologies                                                                        	 171
+entry_id 	 edition_id 	 parent_id 	 level 	 order 	 heading                                                                                                                     	 page 	 notes
+e01_t001 	 e01        	           	 1     	 1     	 Organization in Human Endeavors                                                                                             	 1
+e01_t002 	 e01        	 e01_t001  	 2     	 2     	 Is There a Basic Human Need to Organize?                                                                                    	 1
+e01_t003 	 e01        	 e01_t001  	 2     	 3     	 Why Do We Need to Organize?                                                                                                 	 2
+e01_t004 	 e01        	 e01_t001  	 2     	 4     	 Why Do We Need to Organize Information?                                                                                     	 2
+e01_t005 	 e01        	 e01_t001  	 2     	 5     	 What Is Organization of Recorded Information?                                                                               	 2
+e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in                                                                        	 6
+e01_t007 	 e01        	 e01_t006  	 3     	 7     	 Different Environments                                                                                                      	 6
+e01_t008 	 e01        	 e01_t007  	 4     	 8     	 Libraries                                                                                                                   	 6
+e01_t009 	 e01        	 e01_t007  	 4     	 9     	 Archives                                                                                                                    	 8
+e01_t010 	 e01        	 e01_t007  	 4     	 10    	 Museums and Art Galleries                                                                                                   	 9
+e01_t010 	 e01        	 e01_t007  	 4     	 11    	 The Internet                                                                                                                	 11
+e01_t011 	 e01        	 e01_t007  	 4     	 12    	 Data Administration and Office Environments                                                                                 	 13
+e01_t012 	 e01        	 e01_t001  	 2     	 13    	 Conclusion                                                                                                                  	 14
+e01_t013 	 e01        	 e01_t001  	 2     	 14    	 Notes                                                                                                                       	 14
+e01_t014 	 e01        	 e01_t001  	 2     	 15    	 Suggested Readings                                                                                                          	 15
+e01_t015 	 e01        	 e01_t014  	 4     	 16    	 Organization in Information in Libraries                                                                                    	 15
+e01_t016 	 e01        	 e01_t014  	 4     	 17    	 Organization in Information in Archives/Manuscripts                                                                         	 15
+e01_t017 	 e01        	 e01_t014  	 4     	 18    	 Organization in Information in Museums/Art Galleries                                                                        	 15
+e01_t018 	 e01        	 e01_t014  	 4     	 19    	 Organization in Information in the Internet                                                                                 	 15
+e01_t019 	 e01        	 e01_t014  	 4     	 20    	 Organization in Information in Data Administration                                                                          	 16
+e01_t020 	 e01        	 e01_t019  	 5     	 21    	 Offices                                                                                                                     	 16
+e01_t021 	 e01        	 e01_t019  	 5     	 22    	 Data Modeling                                                                                                               	 16
+e01_t022 	 e01        	           	 1     	 23    	 Retrieval Tools                                                                                                             	 17
+e01_t023 	 e01        	 e01_t022  	 2     	 24    	 Why Do We Need Retrieval Tools?                                                                                             	 17
+e01_t024 	 e01        	 e01_t022  	 2     	 25    	 What are the Basic Retrieval Tools, Their Formats, and Their Functions?                                                     	 18
+e01_t025 	 e01        	 e01_t024  	 3     	 26    	 Bibliographies                                                                                                              	 18
+e01_t026 	 e01        	 e01_t024  	 3     	 27    	 Catalogs                                                                                                                    	 20
+e01_t027 	 e01        	 e01_t026  	 4     	 28    	 Purposes of Catalogs                                                                                                        	 21
+e01_t027 	 e01        	 e01_t026  	 4     	 29    	 Forms of Catalogs                                                                                                           	 23
+e01_t028 	 e01        	 e01_t026  	 4     	 30    	 Arrangements Within Catalogs                                                                                                	 25
+e01_t029 	 e01        	 e01_t024  	 3     	 31    	 Indexes                                                                                                                     	 27
+e01_t030 	 e01        	 e01_t024  	 3     	 32    	 Finding Aids                                                                                                                	 29
+e01_t031 	 e01        	 e01_t024  	 3     	 33    	 Registers                                                                                                                   	 31
+e01_t032 	 e01        	 e01_t024  	 3     	 34    	 Databases                                                                                                                   	 31
+e01_t033 	 e01        	 e01_t024  	 3     	 35    	 Bibliographic Utilities                                                                                                     	 31
+e01_t034 	 e01        	 e01_t022  	 2     	 36    	 Conclusion                                                                                                                  	 33
+e01_t035 	 e01        	 e01_t022  	 2     	 37    	 Notes                                                                                                                       	 33
+e01_t036 	 e01        	 e01_t022  	 2     	 38    	 Suggested Readings                                                                                                          	 34
+e01_t037 	 e01        	           	 1     	 39    	 Development of the Organization of Recorded Information in Western Civilization                                             	 37
+e01_t038 	 e01        	 e01_t037  	 2     	 40    	 Inventories, Bibliographies, Catalogs, and Codification                                                                     	 37
+e01_t039 	 e01        	 e01_t038  	 3     	 41    	 Antiquity                                                                                                                   	 37
+e01_t040 	 e01        	 e01_t038  	 3     	 42    	 Middle Ages                                                                                                                 	 39
+e01_t041 	 e01        	 e01_t038  	 3     	 43    	 European Renaissance                                                                                                        	 40
+e01_t042 	 e01        	 e01_t038  	 3     	 44    	 From Inventories to Collocating Devices                                                                                     	 41
+e01_t043 	 e01        	 e01_t038  	 3     	 45    	 Period of Codification                                                                                                      	 43
+e01_t044 	 e01        	 e01_t037  	 2     	 46    	 Twentieth Century                                                                                                           	 45
+e01_t045 	 e01        	 e01_t044  	 3     	 47    	 Description                                                                                                                 	 44
+e01_t046 	 e01        	 e01_t044  	 3     	 47    	 Subject Access                                                                                                              	 46
+e01_t047 	 e01        	 e01_t046  	 4     	 48    	 Verbal Subject Access                                                                                                       	 46
+e01_t048 	 e01        	 e01_t046  	 4     	 48    	 Classification                                                                                                              	 47
+e01_t049 	 e01        	 e01_t044  	 3     	 49    	 Special Materials                                                                                                           	 48
+e01_t050 	 e01        	 e01_t049  	 4     	 50    	 Archives                                                                                                                    	 48
+e01_t051 	 e01        	 e01_t049  	 4     	 51    	 Museums and Art Galleries                                                                                                   	 49
+e01_t052 	 e01        	 e01_t052  	 4     	 52    	 Subject Access to Special Materials                                                                                         	 49
+e01_t053 	 e01        	 e01_t044  	 3     	 53    	 Mechanization of Bibliography                                                                                               	 50
+e01_t054 	 e01        	 e01_t053  	 4     	 54    	 The Documentation Movement                                                                                                  	 50
+e01_t055 	 e01        	 e01_t053  	 4     	 55    	 Library Automation                                                                                                          	 52
+e01_t056 	 e01        	 e01_t037  	 2     	 56    	 Conclusion                                                                                                                  	 52
+e01_t057 	 e01        	 e01_t037  	 2     	 57    	 Notes                                                                                                                       	 53
+e01_t058 	 e01        	 e01_t037  	 2     	 58    	 Suggested Readings                                                                                                          	 54
+e01_t059 	 e01        	           	 1     	 59    	 Encoding Standards                                                                                                          	 57
+e01_t060 	 e01        	 e01_t059  	 2     	 60    	 How Do We Encode Records?                                                                                                   	 57
+e01_t061 	 e01        	 e01_t059  	 2     	 61    	 Why Do We Encode Records?                                                                                                   	 58
+e01_t062 	 e01        	 e01_t059  	 2     	 62    	 What Are Examples of Standards for Coding Records That Are Currently in Use?                                                	 58
+e01_t063 	 e01        	 e01_t062  	 3     	 63    	 MARC (MAchine Readable Cataloging)                                                                                          	 59
+e01_t064 	 e01        	 e01_t063  	 4     	 64    	 USMARC                                                                                                                      	 63
+e01_t065 	 e01        	 e01_t063  	 4     	 65    	 UNIMARC                                                                                                                     	 64
+e01_t066 	 e01        	 e01_t062  	 3     	 66    	 SGML (Standard Generalized Markup Language)                                                                                 	 65
+e01_t067 	 e01        	 e01_t066  	 4     	 67    	 DTD (Document Type Definition)                                                                                              	 65
+e01_t068 	 e01        	 e01_t066  	 4     	 68    	 XML (Extensible Markup Language)                                                                                            	 73
+e01_t069 	 e01        	 e01_t062  	 3     	 69    	 Warwick Framework                                                                                                           	 73
+e01_t070 	 e01        	 e01_t059  	 2     	 70    	 Conclusion                                                                                                                  	 74
+e01_t071 	 e01        	 e01_t059  	 2     	 71    	 Notes                                                                                                                       	 74
+e01_t072 	 e01        	 e01_t059  	 2     	 72    	 Suggested Readings                                                                                                          	 75
+e01_t073 	 e01        	           	 1     	 73    	 Metadata: Description                                                                                                       	 77
+e01_t074 	 e01        	 e01_t073  	 2     	 74    	 What Is a Bibliographic/Surrogate/Metadata Record?                                                                          	 78
+e01_t075 	 e01        	 e01_t073  	 2     	 75    	 How Are Surrogate Records Created?                                                                                          	 78
+e01_t076 	 e01        	 e01_t075  	 3     	 76    	 ISBD (International Standard Bibliographic Description)                                                                     	 80
+e01_t077 	 e01        	 e01_t075  	 3     	 77    	 Anglo-American Cataloging Rules, Second Edition, 1988 revision (AACR2r)                                                     	 82
+e01_t078 	 e01        	 e01_t075  	 3     	 78    	 Archival APPM (Archives, Personal Papers, and Manuscripts) Records                                                          	 85
+e01_t079 	 e01        	 e01_t075  	 3     	 79    	 TEI (Text Encoding Initiatives) Headers                                                                                     	 86
+e01_t080 	 e01        	 e01_t075  	 3     	 80    	 The Dublin Core                                                                                                             	 87
+e01_t081 	 e01        	 e01_t075  	 3     	 81    	 GILS (Government Information Locator Service) Records                                                                       	 89
+e01_t082 	 e01        	 e01_t075  	 3     	 82    	 FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata                                   	 93
+e01_t083 	 e01        	 e01_t075  	 3     	 83    	 VRA (Visual Resources Association) Core Categories for Visual Resources                                                     	 93
+e01_t084 	 e01        	 e01_t075  	 3     	 84    	 EAD (Encoded Archival Description)                                                                                          	 94
+e01_t085 	 e01        	 e01_t075  	 3     	 85    	 Crosswalks                                                                                                                  	 95
+e01_t086 	 e01        	 e01_t075  	 3     	 86    	 Index Records                                                                                                               	 95
+e01_t087 	 e01        	 e01_t075  	 3     	 87    	 On-the-Fly Records                                                                                                          	 95
+e01_t088 	 e01        	 e01_t075  	 3     	 88    	 Museum Accession Records                                                                                                    	 97
+e01_t089 	 e01        	 e01_t073  	 2     	 89    	 How Does the Environment Affect the Way a Surrogate Record is Created?                                                      	 97
+e01_t090 	 e01        	 e01_t089  	 2     	 90    	 Conclusion                                                                                                                  	 98
+e01_t091 	 e01        	 e01_t073  	 2     	 91    	 Notes                                                                                                                       	 98
+e01_t092 	 e01        	 e01_t073  	 2     	 92    	 Suggested Readings                                                                                                          	 99
+e01_t093 	 e01        	           	 1     	 93    	 Metadata: Access and Access Control                                                                                         	 103
+e01_t094 	 e01        	 e01_t093  	 2     	 94    	 Choice of Access Points                                                                                                     	 104
+e01_t095 	 e01        	 e01_t094  	 3     	 95    	 Primary Access Point                                                                                                        	 104
+e01_t096 	 e01        	 e01_t095  	 4     	 96    	 Main Entry Controversy                                                                                                      	 106
+e01_t097 	 e01        	 e01_t095  	 4     	 97    	 Justification for Main Entry                                                                                                	 107
+e01_t098 	 e01        	 e01_t095  	 4     	 98    	 AACR2 Principles for Choosing Main Entry                                                                                    	 114
+e01_t099 	 e01        	 e01_t093  	 3     	 99    	 Additional Access Points                                                                                                    	 117
+e01_t100 	 e01        	 e01_t093  	 2     	 100   	 Access (Authority) Control                                                                                                  	 117
+e01_t101 	 e01        	 e01_t100  	 3     	 101   	 Headings for Access Points                                                                                                  	 119
+e01_t102 	 e01        	 e01_t101  	 4     	 102   	 Principles for Choice of Personal Name                                                                                      	 120
+e01_t103 	 e01        	 e01_t101  	 4     	 103   	 Principles for Form of Personal Name                                                                                        	 121
+e01_t104 	 e01        	 e01_t101  	 4     	 104   	 Principles for Entry Word and Remaining Structure of Personal Name                                                          	 122
+e01_t105 	 e01        	 e01_t101  	 4     	 105   	 Principles for Choice of Corporate Name                                                                                     	 123
+e01_t106 	 e01        	 e01_t101  	 4     	 106   	 Principles for Entry Word and Form of Heading for Corporate Name                                                            	 123
+e01_t107 	 e01        	 e01_t101  	 4     	 107   	 Principles for Choice of Uniform Title                                                                                      	 125
+e01_t108 	 e01        	 e01_t101  	 4     	 108   	 Principles for Arrangement of Uniform Titles                                                                                	 125
+e01_t109 	 e01        	 e01_t100  	 3     	 109   	 International Access (Authority) Control                                                                                    	 126
+e01_t110 	 e01        	 e01_t093  	 2     	 110   	 Conclusion                                                                                                                  	 128
+e01_t111 	 e01        	 e01_t093  	 2     	 111   	 Notes                                                                                                                       	 128
+e01_t112 	 e01        	 e01_t093  	 2     	 112   	 Suggested Reading                                                                                                           	 129
+e01_t113 	 e01        	           	 1     	 113   	 Verbal Subject Analysis                                                                                                     	 131
+e01_t114 	 e01        	 e01_t113  	 2     	 114   	 Subject Analysis Process                                                                                                    	 132
+e01_t115 	 e01        	 e01_t114  	 3     	 115   	 Exhaustivity                                                                                                                	 135
+e01_t116 	 e01        	 e01_t114  	 3     	 116   	 Identification of Concepts                                                                                                  	 137
+e01_t117 	 e01        	 e01_t116  	 4     	 117   	 Topics Used As Subject Concepts                                                                                             	 137
+e01_t118 	 e01        	 e01_t116  	 4     	 118   	 Names Used As Subject Concepts                                                                                              	 140
+e01_t119 	 e01        	 e01_t116  	 4     	 119   	 Chronological Elements As Subject Concepts                                                                                  	 141
+e01_t120 	 e01        	 e01_t116  	 4     	 120   	 The Concept of Form As Subject                                                                                              	 142
+e01_t121 	 e01        	 e01_t113  	 2     	 121   	 Translating Concepts into Index Terms                                                                                       	 143
+e01_t122 	 e01        	 e01_t113  	 2     	 122   	 Controlled Vocabulary                                                                                                       	 143
+e01_t123 	 e01        	 e01_t122  	 3     	 123   	 Controlled Vocabulary Problems                                                                                              	 144
+e01_t124 	 e01        	 e01_t123  	 4     	 124   	 Specific vs. General                                                                                                        	 145
+e01_t125 	 e01        	 e01_t123  	 4     	 125   	 Synonymous Concepts                                                                                                         	 145
+e01_t126 	 e01        	 e01_t123  	 4     	 126   	 Word Form for One-word Terms                                                                                                	 145
+e01_t127 	 e01        	 e01_t123  	 4     	 127   	 Sequence and Form for Multiword Terms and Phrases                                                                           	 146
+e01_t128 	 e01        	 e01_t123  	 4     	 128   	 Homographs and Homophones                                                                                                   	 147
+e01_t129 	 e01        	 e01_t123  	 4     	 129   	 Qualification of Terms                                                                                                      	 147
+e01_t130 	 e01        	 e01_t123  	 4     	 130   	 Abbreviations and Acronyms                                                                                                  	 148
+e01_t131 	 e01        	 e01_t123  	 4     	 131   	 Popular vs. Technical                                                                                                       	 148
+e01_t132 	 e01        	 e01_t123  	 4     	 132   	 Subdivision of Terms                                                                                                        	 148
+e01_t133 	 e01        	 e01_t122  	 3     	 133   	 Precordination vs. Postcoordination                                                                                         	 149
+e01_t134 	 e01        	 e01_t122  	 3     	 134   	 General Principles for Applying Controlled Vocabulary Terms                                                                 	 149
+e01_t135 	 e01        	 e01_t134  	 4     	 135   	 Literary Warrant                                                                                                            	 149
+e01_t136 	 e01        	 e01_t134  	 4     	 136   	 Specific Entry                                                                                                              	 150
+e01_t137 	 e01        	 e01_t134  	 4     	 137   	 Direct Entry                                                                                                                	 150
+e01_t138 	 e01        	 e01_t134  	 4     	 138   	 Number of Terms Assigned                                                                                                    	 151
+e01_t139 	 e01        	 e01_t134  	 4     	 139   	 Concept Not in Controlled Vocabulary                                                                                        	 151
+e01_t140 	 e01        	 e01_t122  	 3     	 140   	 Index Terms for Names                                                                                                       	 151
+e01_t141 	 e01        	 e01_t122  	 3     	 141   	 Kinds of Controlled Vocabularies                                                                                            	 141
+e01_t142 	 e01        	 e01_t141  	 4     	 142   	 Subject Heading Lists                                                                                                       	 152
+e01_t143 	 e01        	 e01_t141  	 4     	 143   	 Thesauri                                                                                                                    	 156
+e01_t144 	 e01        	 e01_t113  	 2     	 144   	 Natural Language Processing (NLP)                                                                                           	 158
+e01_t145 	 e01        	 e01_t144  	 3     	 145   	 Ontologies                                                                                                                  	 160
+e01_t146 	 e01        	 e01_t144  	 3     	 146   	 Keywords                                                                                                                    	 163
+e01_t147 	 e01        	 e01_t144  	 3     	 147   	 WordNet                                                                                                                     	 164
+e01_t148 	 e01        	 e01_t113  	 2     	 148   	 Conclusion                                                                                                                  	 166
+e01_t149 	 e01        	 e01_t113  	 2     	 149   	 Notes                                                                                                                       	 167
+e01_t150 	 e01        	 e01_t113  	 2     	 150   	 Suggested Readings                                                                                                          	 169
+e01_t151 	 e01        	 e01_t150  	 3     	 151   	 LCSH                                                                                                                        	 170
+e01_t152 	 e01        	 e01_t150  	 3     	 152   	 Sears                                                                                                                       	 170
+e01_t153 	 e01        	 e01_t150  	 3     	 153   	 MeSH                                                                                                                        	 170
+e01_t154 	 e01        	 e01_t150  	 3     	 154   	 AAT                                                                                                                         	 171
+e01_t155 	 e01        	 e01_t150  	 3     	 155   	 ERIC                                                                                                                        	 171
+e01_t156 	 e01        	 e01_t150  	 3     	 156   	 NLP and Ontologies                                                                                                          	 171
+e01_t157 	 e01        	           	 1     	 157   	 Classification                                                                                                              	 173
+e01_t158 	 e01        	 e01_t157  	 2     	 158   	 Classification Theory                                                                                                       	 174
+e01_t159 	 e01        	 e01_t158  	 3     	 159   	 Classical Theory of Categories                                                                                              	 174
+e01_t160 	 e01        	 e01_t158  	 3     	 160   	 Prototype Theory                                                                                                            	 176
+e01_t161 	 e01        	 e01_t157  	 2     	 161   	 Hierarchical, Enumerative, and Faceted Classifications                                                                      	 176
+e01_t162 	 e01        	 e01_t157  	 2     	 162   	 Classification Schemes                                                                                                      	 181
+e01_t163 	 e01        	 e01_t157  	 2     	 163   	 Classification Concepts                                                                                                     	 181
+e01_t164 	 e01        	 e01_t163  	 3     	 164   	 Broad vs. Close Classification                                                                                              	 182
+e01_t165 	 e01        	 e01_t163  	 3     	 165   	 Classification of Knowledge vs. Classification of a Particular Collection                                                   	 183
+e01_t166 	 e01        	 e01_t163  	 3     	 166   	 Integrity of Numbers vs. Keeping Pace with Knowledge                                                                        	 184
+e01_t167 	 e01        	 e01_t163  	 3     	 167   	 Fixed vs. Relative Location                                                                                                 	 185
+e01_t168 	 e01        	 e01_t163  	 3     	 168   	 Closed vs. Open Stacks                                                                                                      	 186
+e01_t169 	 e01        	 e01_t163  	 3     	 169   	 Location Device vs. Collocation Device                                                                                      	 187
+e01_t170 	 e01        	 e01_t163  	 3     	 170   	 Classification of Serials vs. Alphabetic Order of Serials                                                                   	 187
+e01_t171 	 e01        	 e01_t163  	 3     	 171   	 Classification of Monographic Series                                                                                        	 189
+e01_t172 	 e01        	 e01_t157  	 2     	 172   	 Classification of the Internet                                                                                              	 189
+e01_t173 	 e01        	 e01_t157  	 2     	 173   	 Artificial Neural Networks (ANNs)                                                                                           	 192
+e01_t174 	 e01        	 e01_t157  	 2     	 174   	 Conclusion                                                                                                                  	 194
+e01_t175 	 e01        	 e01_t157  	 2     	 175   	 Notes                                                                                                                       	 194
+e01_t176 	 e01        	 e01_t157  	 2     	 176   	 Suggested Readings                                                                                                          	 195
+e01_t177 	 e01        	 e01_t176  	 3     	 177   	 Classification in General                                                                                                   	 195
+e01_t178 	 e01        	 e01_t176  	 3     	 178   	 Specific Classification Schemes                                                                                             	 196
+e01_t179 	 e01        	 e01_t178  	 4     	 179   	 Dewey Decimal Classification                                                                                                	 196
+e01_t180 	 e01        	 e01_t178  	 4     	 180   	 LC Classification                                                                                                           	 197
+e01_t181 	 e01        	 e01_t178  	 4     	 181   	 Universal Decimal Classification                                                                                            	 197
+e01_t182 	 e01        	 e01_t178  	 4     	 182   	 Colon Classification                                                                                                        	 197
+e01_t183 	 e01        	 e01_t178  	 4     	 183   	 Other                                                                                                                       	 197
+e01_t184 	 e01        	 e01_t176  	 3     	 184   	 Classification and the Internet                                                                                             	 198
+e01_t185 	 e01        	 e01_t176  	 3     	 185   	 Artificial Neural Networks (ANN)                                                                                            	 198
+e01_t186 	 e01        	           	 1     	 186   	 Arrangement and Display                                                                                                     	 199
+e01_t187 	 e01        	 e01_t186  	 2     	 187   	 Arrangement of Physical Information Packages                                                                                	 199
+e01_t188 	 e01        	 e01_t187  	 3     	 188   	 Libraries                                                                                                                   	 199
+e01_t189 	 e01        	 e01_t187  	 3     	 189   	 Archives                                                                                                                    	 201
+e01_t190 	 e01        	 e01_t186  	 2     	 190   	 Arrangement of Intangible Information Packages                                                                              	 202
+e01_t191 	 e01        	 e01_t186  	 2     	 191   	 Arrangement of Surrogates (Metadata)                                                                                        	 203
+e01_t192 	 e01        	 e01_t191  	 3     	 192   	 Filing History                                                                                                              	 203
+e01_t193 	 e01        	 e01_t191  	 3     	 193   	 General Rules for Arrangement                                                                                               	 204
+e01_t194 	 e01        	 e01_t191  	 3     	 194   	 Filing/Display Dilemmas                                                                                                     	 206
+e01_t195 	 e01        	 e01_t186  	 2     	 195   	 Conclusion                                                                                                                  	 208
+e01_t196 	 e01        	 e01_t186  	 2     	 196   	 Notes                                                                                                                       	 209
+e01_t197 	 e01        	 e01_t186  	 2     	 197   	 Suggested Readings                                                                                                          	 209
+e01_t198 	 e01        	 e01_t197  	 3     	 198   	 Arrangement of Information-Bearing Entities                                                                                 	 209
+e01_t199 	 e01        	 e01_t198  	 4     	 199   	 Libraries                                                                                                                   	 209
+e01_t200 	 e01        	 e01_t198  	 4     	 200   	 Archives                                                                                                                    	 210
+e01_t201 	 e01        	 e01_t198  	 4     	 201   	 Internet                                                                                                                    	 210
+e01_t202 	 e01        	 e01_t197  	 3     	 202   	 Arrangement of Bibliographic/Surrogate Records                                                                              	 210
+e01_t203 	 e01        	           	 1     	 203   	 System Design                                                                                                               	 211
+e01_t204 	 e01        	 e01_t203  	 2     	 204   	 How Does System Design Relate to the Organization of Information?                                                           	 211
+e01_t205 	 e01        	 e01_t203  	 2     	 205   	 How Can Existing Systems Be Used and Interpreted Effectively?                                                               	 212
+e01_t206 	 e01        	 e01_t203  	 2     	 206   	 What Suggestions for Improving Current Systems and What New Systems Have Been Proposed for the Organization of Information? 	 219
+e01_t207 	 e01        	 e01_t206  	 3     	 207   	 Standard Interfaces and Z39.50                                                                                              	 220
+e01_t208 	 e01        	 e01_t206  	 3     	 208   	 Labels and Brief Displays                                                                                                   	 221
+e01_t209 	 e01        	 e01_t206  	 3     	 209   	 Exploitation of MARC                                                                                                        	 222
+e01_t210 	 e01        	 e01_t206  	 3     	 210   	 Browsing                                                                                                                    	 222
+e01_t211 	 e01        	 e01_t206  	 3     	 211   	 Spelling Correction                                                                                                         	 223
+e01_t212 	 e01        	 e01_t206  	 3     	 212   	 Controlled Vocabulary and Classification                                                                                    	 223
+e01_t213 	 e01        	 e01_t203  	 2     	 213   	 Conclusion                                                                                                                  	 224
+e01_t214 	 e01        	 e01_t203  	 2     	 214   	 Notes                                                                                                                       	 224
+e01_t215 	 e01        	 e01_t203  	 2     	 215   	 Suggested Readings                                                                                                          	 225
+e01_t216 	 e01        	           	 1     	 216   	 Conclusion                                                                                                                  	 227
+e01_t217 	 e01        	 e01216    	 2     	 217   	 Notes                                                                                                                       	 228
+e01_t218 	 e01        	           	 1     	 218   	 Appendix: Subject Analysis Application                                                                                      	 229
+e01_t219 	 e01        	           	 1     	 219   	 Glossary                                                                                                                    	 233
+e01_t220 	 e01        	           	 1     	 220   	 Index                                                                                                                       	 255
