@@ -246,3 +246,20 @@ e02_t022 	 e02        	 e02_t021  	 4     	 242   	 Organization of Information 
 e02_t023 	 e02        	 e02_t021  	 4     	 243   	 Organization of Information in Information Architecture                                                                     	 27
 e02_t024 	 e02        	 e02_t016  	 3     	 244   	 Organization of Information in Data Administration                                                                          	 28
 e02_t025 	 e02        	 e02_t016  	 3     	 245   	 Organization of Information in Knowledge Management                                                                         	 28
+e02_t026 	 e02        	           	 1     	 246   	 Retrieval Tools                                                                                                             	 29
+e02_t027 	 e02        	 e02_t026  	 2     	 247   	 The Need for Retrieval Tools                                                                                                	 29
+e02_t028 	 e02        	 e02_t026  	 2     	 248   	 The Basic Retrieval Tools, Their Formats, and Their Functions                                                               	 30
+e02_t029 	 e02        	 e02_t028  	 3     	 249   	 Functions                                                                                                                   	 30
+e02_t030 	 e02        	 e02_t029  	 4     	 250   	 Bibliographies                                                                                                              	 30
+e02_t031 	 e02        	 e02_t030  	 5     	 251   	 Pathfinders                                                                                                                 	 33
+e02_t032 	 e02        	 e02_t029  	 4     	 252   	 Catalogs                                                                                                                    	 33
+e02_t033 	 e02        	 e02_t032  	 5     	 253   	 Purposes of Catalogs                                                                                                        	 34
+e02_t034 	 e02        	 e02_t032  	 5     	 254   	 Forms of Catalogs                                                                                                           	 36
+e02_t035 	 e02        	 e02_t033  	 5     	 255   	 Arrangements Within Catalogs                                                                                                	 38
+e02_t036 	 e02        	 e02_t029  	 4     	 256   	 Indexes                                                                                                                     	 40
+e02_t037 	 e02        	 e02_t029  	 4     	 257   	 Finding Aids                                                                                                                	 43
+e02_t038 	 e02        	 e02_t029  	 4     	 258   	 Registers                                                                                                                   	 44
+e02_t039 	 e02        	 e02_t029  	 4     	 259   	 Search Engines and Directories                                                                                              	 44
+e02_t040 	 e02        	 e02_t026  	 2     	 260   	 Conclusion                                                                                                                  	 45
+e02_t041 	 e02        	 e02_t026  	 2     	 261   	 Notes                                                                                                                       	 46
+e02_t042 	 e02        	 e02_t026  	 2     	 262   	 Suggested Readings                                                                                                          	 47
