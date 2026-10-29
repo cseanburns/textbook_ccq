@@ -285,4 +285,21 @@ e02_t061 	 e02        	 e02_t059  	 4     	 281   	 Library Automation          
 e02_t062 	 e02        	 e02_t043  	 2     	 282   	 Conclusion                                                                                                                  	 65
 e02_t063 	 e02        	 e02_t043  	 2     	 283   	 Notes                                                                                                                       	 66
 e02_t064 	 e02        	 e02_t043  	 2     	 284   	 Suggested Readings                                                                                                          	 67
-
+e02_t065 	 e02        	           	 1     	 285   	 Encoding Standards                                                                                                          	 69
+e02_t066 	 e02        	 e02_t065  	 2     	 286   	 Encoding of Characters                                                                                                      	 70
+e02_t066 	 e02        	 e02_t065  	 2     	 287   	 Encoding of Records (Syntax)                                                                                                	 70
+e02_t067 	 e02        	 e02_t065  	 2     	 288   	 Currently Used Examples of Standards for Encoding Records                                                                   	 71
+e02_t068 	 e02        	 e02_t067  	 3     	 289   	 MARC (MAchine-Readable Cataloging)                                                                                          	 72
+e02_t069 	 e02        	 e02_t068  	 4     	 290   	 MARC 21                                                                                                                     	 76
+e02_t070 	 e02        	 e02_t068  	 4     	 291   	 UNIMARC                                                                                                                     	 78
+e02_t071 	 e02        	 e02_t067  	 3     	 292   	 SGML (Standard Generalized Markup Language)                                                                                 	 78
+e02_t072 	 e02        	 e02_t071  	 4     	 293   	 XML (eXtensible Markup Language)                                                                                            	 79
+e02_t073 	 e02        	 e02_t071  	 4     	 294   	 DTDs (Document Type Definitions) and XMX Schemas                                                                            	 80
+e02_t075 	 e02        	 e02_t065  	 2     	 295   	 Frameworks                                                                                                                  	 90
+e02_t076 	 e02        	 e02_t075  	 3     	 296   	 Warwick Framework                                                                                                           	 90
+e02_t077 	 e02        	 e02_t075  	 3     	 297   	 RDF (Resource Description Framework)                                                                                        	 93
+e02_t078 	 e02        	 e02_t075  	 3     	 298   	 METS (Metadata Encoding & Transmission Standard)                                                                            	 95
+e02_t079 	 e02        	 e02_t075  	 3     	 299   	 Semantic Web                                                                                                                	 96
+e02_t080 	 e02        	 e02_t065  	 2     	 300   	 Conclusion                                                                                                                  	 97
+e02_t081 	 e02        	 e02_t065  	 2     	 301   	 Notes                                                                                                                       	 97
+e02_t082 	 e02        	 e02_t065  	 2     	 302   	 Suggested Readings                                                                                                          	 100
