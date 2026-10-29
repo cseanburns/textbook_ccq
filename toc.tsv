@@ -303,3 +303,28 @@ e02_t079 	 e02        	 e02_t075  	 3     	 299   	 Semantic Web                
 e02_t080 	 e02        	 e02_t065  	 2     	 300   	 Conclusion                                                                                                                  	 97
 e02_t081 	 e02        	 e02_t065  	 2     	 301   	 Notes                                                                                                                       	 97
 e02_t082 	 e02        	 e02_t065  	 2     	 302   	 Suggested Readings                                                                                                          	 100
+e02_t083 	 e02        	           	 1     	 303   	 Systems and System Design                                                                                                   	 103
+e02_t084 	 e02        	 e02_t083  	 2     	 304   	 Systems                                                                                                                     	 103
+e02_t085 	 e02        	 e02_t084  	 3     	 305   	 Databases                                                                                                                   	 104
+e02_t086 	 e02        	 e02_t085  	 4     	 306   	 Bibliographic Networks                                                                                                      	 106
+e02_t087 	 e02        	 e02_t085  	 4     	 307   	 Integrated Library Systems (ILSs)                                                                                           	 108
+e02_t088 	 e02        	 e02_t085  	 4     	 308   	 Development of Online Public Access Catalogs (OPACs)                                                                        	 109
+e02_t089 	 e02        	 e02_t083  	 2     	 309   	 System Design                                                                                                               	 111
+e02_t090 	 e02        	 e02_t089  	 3     	 310   	 Organization of Information and System Design                                                                               	 112
+e02_t091 	 e02        	 e02_t089  	 3     	 311   	 Searching Methods                                                                                                           	 113
+e02_t092 	 e02        	 e02_t089  	 3     	 312   	 Retrieval Models                                                                                                            	 114
+e02_t093 	 e02        	 e02_t089  	 3     	 313   	 Standardization and Systems                                                                                                 	 115
+e02_t094 	 e02        	 e02_t093  	 4     	 314   	 Display                                                                                                                     	 116
+e02_t095 	 e02        	 e02_t093  	 4     	 315   	 Basic Search Queries                                                                                                        	 119
+e02_t096 	 e02        	 e02_t093  	 4     	 316   	 Initial Articles                                                                                                            	 121
+e02_t097 	 e02        	 e02_t093  	 4     	 317   	 Truncation, Boolean Operators, and Proximity                                                                                	 121
+e02_t098 	 e02        	 e02_t093  	 4     	 318   	 Punctuation                                                                                                                 	 122
+e02_t099 	 e02        	 e02_t089  	 3     	 319   	 Meta-Searching and Z39.50                                                                                                   	 123
+e02_t100 	 e02        	 e02_t089  	 3     	 320   	 User-Centered System Design                                                                                                 	 125
+e02_t101 	 e02        	 e02_t100  	 4     	 321   	 Universal Design                                                                                                            	 126
+e02_t102 	 e02        	 e02_t100  	 4     	 322   	 Multiple Languages/Scripts                                                                                                  	 126
+e02_t103 	 e02        	 e02_t100  	 4     	 323   	 Other Aids for Users                                                                                                        	 127
+e02_t104 	 e02        	 e02_t089  	 3     	 324   	 Authority Control Integration                                                                                               	 129
+e02_t105 	 e02        	 e02_t083  	 2     	 325   	 Conclusion                                                                                                                  	 131
+e02_t106 	 e02        	 e02_t083  	 2     	 326   	 Notes                                                                                                                       	 132
+e02_t107 	 e02        	 e02_t083  	 2     	 327   	 Suggested Readings                                                                                                          	 135
