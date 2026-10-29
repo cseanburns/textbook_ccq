@@ -328,3 +328,25 @@ e02_t104 	 e02        	 e02_t089  	 3     	 324   	 Authority Control Integratio
 e02_t105 	 e02        	 e02_t083  	 2     	 325   	 Conclusion                                                                                                                  	 131
 e02_t106 	 e02        	 e02_t083  	 2     	 326   	 Notes                                                                                                                       	 132
 e02_t107 	 e02        	 e02_t083  	 2     	 327   	 Suggested Readings                                                                                                          	 135
+e02_t108 	 e02        	           	 1     	 328   	 Metadata                                                                                                                    	 139
+e02_t109 	 e02        	 e02_t108  	 2     	 329   	 The Basics of Metadata                                                                                                      	 141
+e02_t110 	 e02        	 e02_t108  	 2     	 330   	 Metadata Schemas                                                                                                            	 142
+e02_t111 	 e02        	 e02_t108  	 2     	 331   	 Metadata Characteristics                                                                                                    	 143
+e02_t112 	 e02        	 e02_t108  	 2     	 332   	 Metadata and Cataloging                                                                                                     	 144
+e02_t113 	 e02        	 e02_t108  	 2     	 333   	 Objectives of an Information System                                                                                         	 146
+e02_t114 	 e02        	 e02_t108  	 2     	 334   	 Types of Metadata                                                                                                           	 147
+e02_t115 	 e02        	 e02_t114  	 3     	 335   	 Administrative Metadata                                                                                                     	 147
+e02_t116 	 e02        	 e02_t115  	 4     	 336   	 Preservation Metadata                                                                                                       	 148
+e02_t117 	 e02        	 e02_t115  	 4     	 337   	 Rights and Access Metadata                                                                                                  	 149
+e02_t118 	 e02        	 e02_t115  	 4     	 338   	 Meta-Metadata                                                                                                               	 150
+e02_t119 	 e02        	 e02_t114  	 3     	 339   	 Structural Metadata                                                                                                         	 150
+e02_t120 	 e02        	 e02_t119  	 4     	 340   	 Implementations of Structural Metadata                                                                                      	 151
+e02_t121 	 e02        	 e02_t114  	 3     	 341   	 Descriptive Metadata                                                                                                        	 152
+e02_t122 	 e02        	 e02_t108  	 2     	 342   	 Management Tools                                                                                                            	 152
+e02_t123 	 e02        	 e02_t122  	 3     	 343   	 Application Profiles                                                                                                        	 152
+e02_t124 	 e02        	 e02_t122  	 3     	 344   	 Metadata Registries                                                                                                         	 153
+e02_t125 	 e02        	 e02_t122  	 3     	 345   	 Crosswalks                                                                                                                  	 154
+e02_t126 	 e02        	 e02_t122  	 3     	 346   	 Harvesting Tools and Templates                                                                                              	 155
+e02_t127 	 e02        	 e02_t108  	 2     	 347   	 Conclusion                                                                                                                  	 155
+e02_t128 	 e02        	 e02_t108  	 2     	 348   	 Notes                                                                                                                       	 156
+e02_t129 	 e02        	 e02_t108  	 2     	 349   	 Suggested Readings                                                                                                          	 158
