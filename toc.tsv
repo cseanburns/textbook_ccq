@@ -418,3 +418,48 @@ e02_t193 	 e02        	 e02_t179  	 2     	 414   	 Translating Concepts into Cl
 e02_t194 	 e02        	 e02_t179  	 2     	 415   	 Conclusion                                                                                                                  	 256
 e02_t195 	 e02        	 e02_t179  	 2     	 416   	 Notes                                                                                                                       	 256
 e02_t196 	 e02        	 e02_t179  	 2     	 417   	 Suggested Readings                                                                                                          	 258
+e02_t197 	 eo2        	           	 1     	 418   	 Systems for Vocabulary Control                                                                                              	 261
+e02_t198 	 e02        	 e02_t197  	 2     	 419   	 Controlled Vocabularly Challenges                                                                                           	 262
+e02_t199 	 e02        	 e02_t198  	 3     	 420   	 Specific vs. General Terms                                                                                                  	 262
+e02_t200 	 e02        	 e02_t198  	 3     	 421   	 Synonymous Concepts                                                                                                         	 262
+e02_t201 	 e02        	 e02_t198  	 3     	 422   	 Word Form for One-Word Terms                                                                                                	 263
+e02_t202 	 e02        	 e02_t198  	 3     	 423   	 Sequence and Form for Multiword Terms and Phrases                                                                           	 263
+e02_t203 	 e02        	 e02_t198  	 3     	 424   	 Homographs and Homophones                                                                                                   	 264
+e02_t204 	 e02        	 e02_t198  	 3     	 425   	 Qualification of Terms                                                                                                      	 265
+e02_t205 	 e02        	 e02_t198  	 3     	 426   	 Abbreviations and Acronyms                                                                                                  	 265
+e02_t206 	 e02        	 e02_t198  	 3     	 427   	 Popular vs. Technical Terms                                                                                                 	 265
+e02_t206 	 e02        	 e02_t198  	 3     	 428   	 Subdivision of Terms                                                                                                        	 266
+e02_t207 	 e02        	 e02_t197  	 2     	 429   	 Precoordination vs. Postcoordination                                                                                        	 266
+e02_t208 	 e02        	 e02_t197  	 2     	 430   	 General Principles for Creating Controlled Vocabularies                                                                     	 267
+e02_t209 	 e02        	 e02_t208  	 3     	 431   	 Specificity                                                                                                                 	 267
+e02_t210 	 e02        	 e02_t208  	 3     	 432   	 Literary Warrant                                                                                                            	 268
+e02_t211 	 e02        	 e02_t208  	 3     	 433   	 Direct Entry                                                                                                                	 268
+e02_t212 	 e02        	 e02_t197  	 2     	 434   	 General Principles for Applying Controlled Vocabulary Terms                                                                 	 268
+e02_t213 	 e02        	 e02_t212  	 3     	 435   	 Specific Entry                                                                                                              	 268
+e02_t214 	 e02        	 e02_t212  	 3     	 436   	 Number of Terms Assigned                                                                                                    	 269
+e02_t215 	 e02        	 e02_t212  	 3     	 437   	 Concept Not in Controlled Vocabulary                                                                                        	 269
+e02_t216 	 e02        	 e02_t197  	 2     	 438   	 Index Terms for Names                                                                                                       	 270
+e02_t217 	 e02        	 e02_t197  	 2     	 439   	 Controlled Vocabularies                                                                                                     	 270
+e02_t218 	 e02        	 e02_t217  	 3     	 440   	 Mechanics of Controlled Vocabularies                                                                                        	 271
+e02_t219 	 e02        	 e02_t217  	 3     	 441   	 Subject Heading Lists                                                                                                       	 274
+e02_t220 	 e02        	 e02_t219  	 4     	 442   	 Library of Congress Subject Headings (LCSH)                                                                                 	 274
+e02_t221 	 e02        	 e02_t219  	 4     	 443   	 Sears List of Subject Headings (Sears)                                                                                      	 275
+e02_t222 	 e02        	 e02_t219  	 4     	 444   	 Medical Subject Headings (MeSH)                                                                                             	 275
+e02_t223 	 e02        	 e02_t217  	 3     	 445   	 Thesauri                                                                                                                    	 277
+e02_t224 	 e02        	 e02_t223  	 4     	 446   	 Art & Architecture Thesaurus (AAT)                                                                                          	 278
+e02_t225 	 e02        	 e02_t223  	 4     	 447   	 Thesaurus of ERIC Descriptors                                                                                               	 278
+e02_t226 	 e02        	 e02_t223  	 4     	 448   	 INSPEC Thesaurus                                                                                                            	 281
+e02_t227 	 e02        	 e02_t217  	 3     	 449   	 Ontologies                                                                                                                  	 282
+e02_t228 	 e02        	 e02_t197  	 2     	 450   	 Natural Language Processing (NLP)                                                                                           	 284
+e02_t229 	 e02        	 e02_t228  	 3     	 451   	 Keywords                                                                                                                    	 286
+e02_t230 	 e02        	 e02_t228  	 3     	 452   	 WordNet                                                                                                                     	 287
+e02_t231 	 e02        	 e02_t197  	 2     	 453   	 Conclusion                                                                                                                  	 288
+e02_t232 	 e02        	 e02_t197  	 2     	 454   	 Notes                                                                                                                       	 290
+e02_t233 	 e02        	 e02_t197  	 2     	 455   	 Suggested Readings                                                                                                          	 292
+e02_t234 	 e02        	 e02_t233  	 3     	 456   	 LCSH                                                                                                                        	 293
+e02_t235 	 e02        	 e02_t233  	 3     	 457   	 Sears                                                                                                                       	 294
+e02_t236 	 e02        	 e02_t233  	 3     	 458   	 MeSH                                                                                                                        	 294
+e02_t237 	 e02        	 e02_t233  	 3     	 459   	 AAT                                                                                                                         	 294
+e02_t237 	 e02        	 e02_t233  	 3     	 460   	 ERIC                                                                                                                        	 294
+e02_t238 	 e02        	 e02_t233  	 3     	 461   	 Ontologies                                                                                                                  	 295
+e02_t239 	 e02        	 e02_t233  	 3     	 462   	 NLP                                                                                                                         	 295
