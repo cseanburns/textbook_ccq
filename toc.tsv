@@ -350,3 +350,31 @@ e02_t126 	 e02        	 e02_t122  	 3     	 346   	 Harvesting Tools and Templat
 e02_t127 	 e02        	 e02_t108  	 2     	 347   	 Conclusion                                                                                                                  	 155
 e02_t128 	 e02        	 e02_t108  	 2     	 348   	 Notes                                                                                                                       	 156
 e02_t129 	 e02        	 e02_t108  	 2     	 349   	 Suggested Readings                                                                                                          	 158
+e02_t130 	 e02        	           	 1     	 350   	 Metadata: Description                                                                                                       	 159
+e02_t131 	 e02        	 e02_t130  	 2     	 351   	 Units to Be Described                                                                                                       	 160
+e02_t132 	 e02        	 e02_t131  	 3     	 352   	 Finite vs. Continuing Resources                                                                                             	 161
+e02_t133 	 e02        	 e02_t131  	 3     	 353   	 FRBR's Entities                                                                                                             	 162
+e02_t134 	 e02        	 e02_t130  	 2     	 354   	 Creation of Surrogate Records                                                                                               	 163
+e02_t135 	 e02        	 e02_t134  	 3     	 355   	 Bibliographic and General Metadata Schemas                                                                                  	 165
+e02_t136 	 e02        	 e02_t135  	 4     	 356   	 ISBD (International Standard Bibliographic Description)                                                                     	 165
+e02_t137 	 e02        	 e02_t135  	 4     	 357   	 Anglo-American Cataloging Rules, Second Edition, 2002 Revision (AACR2R)                                                     	 168
+e02_t138 	 e02        	 e02_t135  	 4     	 358   	 The Dublin Core (DC)                                                                                                        	 171
+e02_t139 	 e02        	 e02_t135  	 4     	 359   	 MODS (Metadata Object Description Schema)                                                                                   	 176
+e02_t140 	 e02        	 e02_t134  	 3     	 360   	 Domain-Specific Metadata Schemas                                                                                            	 177
+e02_t141 	 e02        	 e02_t140  	 4     	 361   	 ISAD(G) (General International Standard Archival Description)                                                               	 177
+e02_t142 	 e02        	 e02_t140  	 4     	 362   	 Archival APPM (Archives, Personal Papers, and Manuscripts) Records                                                          	 180
+e02_t143 	 e02        	 e02_t140  	 4     	 363   	 EAD (Encoded Archival Description)                                                                                          	 180
+e02_t144 	 e02        	 e02_t140  	 4     	 364   	 TEI (Text Encoding Initiative) Headers                                                                                      	 181
+e02_t145 	 e02        	 e02_t140  	 4     	 365   	 GILS (Government [or Global] Information Locator Service) Records                                                           	 182
+e02_t146 	 e02        	 e02_t140  	 4     	 366   	 FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata                                   	 184
+e02_t147 	 e02        	 e02_t140  	 4     	 367   	 VRA (Visual Resources Association) Core Categories for Visual Resources                                                     	 185
+e02_t148 	 e02        	 e02_t140  	 4     	 368   	 CIMI XML Schema for SPECTRUM                                                                                                	 188
+e02_t149 	 e02        	 e02_t140  	 4     	 369   	 ONIX International                                                                                                          	 189
+e02_t150 	 e02        	 e02_t134  	 3     	 370   	 Other Surrogate Record Types                                                                                                	 189
+e02_t151 	 e02        	 e02_t150  	 4     	 371   	 Index Records                                                                                                               	 189
+e02_t152 	 e02        	 e02_t150  	 4     	 372   	 On-the-Fly Records                                                                                                          	 190
+e02_t153 	 e02        	 e02_t130  	 2     	 373   	 Environmental Influences in Descriptive Metadata Creation                                                                   	 190
+e02_t154 	 e02        	 e02_t130  	 2     	 374   	 Conclusion                                                                                                                  	 192
+e02_t155 	 e02        	 e02_t130  	 2     	 375   	 Notes                                                                                                                       	 192
+e02_t156 	 e02        	 e02_t130  	 2     	 376   	 Suggested Readings                                                                                                          	 196
+
