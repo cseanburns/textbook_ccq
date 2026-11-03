@@ -463,3 +463,36 @@ e02_t237 	 e02        	 e02_t233  	 3     	 459   	 AAT                         
 e02_t237 	 e02        	 e02_t233  	 3     	 460   	 ERIC                                                                                                                        	 294
 e02_t238 	 e02        	 e02_t233  	 3     	 461   	 Ontologies                                                                                                                  	 295
 e02_t239 	 e02        	 e02_t233  	 3     	 462   	 NLP                                                                                                                         	 295
+e02_t240 	 eo2        	           	 1     	 463   	 Systems for Categorization                                                                                                  	 297
+e02_t241 	 e02        	 e02_t240  	 2     	 464   	 Theory of Categorization                                                                                                    	 297
+e02_t242 	 e02        	 e02_t241  	 3     	 465   	 Classical Theory of Categories                                                                                              	 298
+e02_t243 	 e02        	 e02_t241  	 3     	 466   	 Prototype Theory                                                                                                            	 300
+e02_t244 	 e02        	 e02_t240  	 2     	 467   	 Bibliographic Classification                                                                                                	 301
+e02_t245 	 e02        	 e02_t244  	 3     	 468   	 Hierarchical, Enumerative, and Faceted Classifications                                                                      	 302
+e02_t246 	 e02        	 e02_t244  	 3     	 469   	 Major Bibliographic Classification Schemes                                                                                  	 305
+e02_t247 	 e02        	 e02_t240  	 2     	 470   	 Classification Concepts                                                                                                     	 307
+e02_t248 	 e02        	 e02_t247  	 3     	 471   	 Broad vs. Close Classification                                                                                              	 307
+e02_t249 	 e02        	 e02_t247  	 3     	 472   	 Classification of Knowledge vs. Classification of a Particular Collection                                                   	 308
+e02_t250 	 e02        	 e02_t247  	 3     	 473   	 Integretiy of Numbers vs. Keeping Pace With Knowledge                                                                       	 309
+e02_t251 	 e02        	 e02_t247  	 3     	 474   	 Fixed vs. Relative Location                                                                                                 	 311
+e02_t252 	 e02        	 e02_t247  	 3     	 475   	 Closed vs. Open Stacks                                                                                                      	 311
+e02_t253 	 e02        	 e02_t247  	 3     	 476   	 Location Device vs. Collocation Device                                                                                      	 312
+e02_t254 	 e02        	 e02_t247  	 3     	 477   	 Classification of Serials vs. Alphabetic Order of Serials                                                                   	 313
+e02_t255 	 e02        	 e02_t247  	 3     	 478   	 Classification of Monographic Series (Classified Separately vs. Classified as a Set)                                        	 314
+e02_t256 	 e02        	 e02_t240  	 2     	 479   	 Taxonomies                                                                                                                  	 315
+e02_t257 	 e02        	 e02_t240  	 2     	 480   	 Classification on the Internet                                                                                              	 316
+e02_t258 	 e02        	 e02_t240  	 2     	 481   	 Artificial Neural Networks (ANNs)                                                                                           	 320
+e02_t259 	 e02        	 e02_t240  	 2     	 482   	 Conclusion                                                                                                                  	 322
+e02_t260 	 e02        	 e02_t240  	 2     	 483   	 Notes                                                                                                                       	 322
+e02_t261 	 e02        	 e02_t240  	 2     	 484   	 Suggested Readings                                                                                                          	 324
+e02_t262 	 e02        	 e02_t261  	 3     	 485   	 Classification in General                                                                                                   	 324
+e02_t263 	 e02        	 e02_t261  	 3     	 486   	 Specific Classification Schemes                                                                                             	 326
+e02_t264 	 e02        	 e02_t263  	 4     	 487   	 Dewey Decimal Classification                                                                                                	 326
+e02_t265 	 e02        	 e02_t263  	 4     	 488   	 Universal Decimal Classification                                                                                            	 326
+e02_t266 	 e02        	 e02_t263  	 4     	 489   	 LC Classification                                                                                                           	 327
+e02_t267 	 e02        	 e02_t263  	 4     	 490   	 Colon Classification                                                                                                        	 327
+e02_t268 	 e02        	 e02_t263  	 4     	 491   	 Other Classification Schemes                                                                                                	 327
+e02_t269 	 e02        	 e02_t261  	 3     	 492   	 Taxonomies                                                                                                                  	 328
+e02_t270 	 e02        	 e02_t261  	 3     	 493   	 Classification and the Internet                                                                                             	 328
+e02_t271 	 e02        	 e02_t261  	 3     	 494   	 Artificial Neural Networks (ANNs)                                                                                           	 329
+e02_t272 	 e02
