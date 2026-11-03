@@ -217,7 +217,7 @@ e01_t213 	 e01        	 e01_t203  	 2     	 213   	 Conclusion                  
 e01_t214 	 e01        	 e01_t203  	 2     	 214   	 Notes                                                                                                                       	 224
 e01_t215 	 e01        	 e01_t203  	 2     	 215   	 Suggested Readings                                                                                                          	 225
 e01_t216 	 e01        	           	 1     	 216   	 Conclusion                                                                                                                  	 227
-e01_t217 	 e01        	 e01216    	 2     	 217   	 Notes                                                                                                                       	 228
+e01_t217 	 e01        	 e01_t216  	 2     	 217   	 Notes                                                                                                                       	 228
 e01_t218 	 e01        	           	 1     	 218   	 Appendix: Subject Analysis Application                                                                                      	 229
 e01_t219 	 e01        	           	 1     	 219   	 Glossary                                                                                                                    	 233
 e01_t220 	 e01        	           	 1     	 220   	 Index                                                                                                                       	 255
@@ -495,4 +495,26 @@ e02_t268 	 e02        	 e02_t263  	 4     	 491   	 Other Classification Schemes
 e02_t269 	 e02        	 e02_t261  	 3     	 492   	 Taxonomies                                                                                                                  	 328
 e02_t270 	 e02        	 e02_t261  	 3     	 493   	 Classification and the Internet                                                                                             	 328
 e02_t271 	 e02        	 e02_t261  	 3     	 494   	 Artificial Neural Networks (ANNs)                                                                                           	 329
-e02_t272 	 e02
+e02_t272 	 e02        	           	 1     	 494   	 Arrangement and Display                                                                                                     	 331
+e02_t273 	 e02        	 e02_t272  	 2     	 495   	 Arrangement of Physical Information Packages                                                                                	 331
+e02_t274 	 e02        	 e02_t273  	 3     	 496   	 Libraries                                                                                                                   	 331
+e02_t275 	 e02        	 e02_t273  	 3     	 497   	 Archives                                                                                                                    	 333
+e02_t276 	 e02        	 e02_t272  	 2     	 498   	 Arrangement of Intangible Information Packages                                                                              	 334
+e02_t277 	 e02        	 e02_t272  	 2     	 499   	 Arrangement of Surrogates (Metadata)                                                                                        	 335
+e02_t278 	 e02        	 e02_t277  	 3     	 500   	 Filing History                                                                                                              	 336
+e02_t279 	 e02        	 e02_t277  	 3     	 501   	 General Rules for Arrangement                                                                                               	 337
+e02_t280 	 e02        	 e02_t277  	 3     	 502   	 Filing/Display Dilemmas                                                                                                     	 338
+e02_t281 	 e02        	 e02_t272  	 2     	 503   	 Conclusion                                                                                                                  	 341
+e02_t282 	 e02        	 e02_t272  	 2     	 504   	 Notes                                                                                                                       	 341
+e02_t283 	 e02        	 e02_t272  	 2     	 505   	 Suggested Readings                                                                                                          	 342
+e02_t284 	 e02        	 e02_t283  	 3     	 506   	 Arrangement of Information Packages                                                                                         	 342
+e02_t285 	 e02        	 e02_t284  	 4     	 507   	 Libraries                                                                                                                   	 342
+e02_t286 	 e02        	 e02_t284  	 4     	 508   	 Archives                                                                                                                    	 342
+e02_t287 	 e02        	 e02_t284  	 4     	 509   	 Internet                                                                                                                    	 342
+e02_t288 	 e02        	 e02_t283  	 3     	 510   	 Arrangement of Bibliographic/Surrogate Records                                                                              	 343
+e02_t289 	 e02        	 e02_t272  	 2     	 511   	 Conclusion                                                                                                                  	 345
+e02_t290 	 e02        	 e02_t289  	 3     	 512   	 Note                                                                                                                        	 346
+e02_t291 	 e02        	           	 1     	 513   	 Appendix: Subject-Analysis Application                                                                                      	 347
+e02_t292 	 e02        	           	 1     	 514   	 Glossary                                                                                                                    	 353
+e02_t293 	 e02        	           	 1     	 515   	 Selected Bibliography                                                                                                       	 385
+e02_t294 	 e02        	           	 1     	 516   	 Index                                                                                                                       	 407
