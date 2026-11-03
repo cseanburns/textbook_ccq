@@ -537,3 +537,26 @@ e03_t016 	 e03        	 e03_t005  	 3     	 532   	 Knowledge Management        
 e03_t017 	 e03        	 e03_t001  	 2     	 533   	 Conclusion                                                                                                                  	 29
 e03_t018 	 e03        	 e03_t001  	 2     	 534   	 Notes                                                                                                                       	 29
 e03_t019 	 e03        	 e03_t001  	 2     	 535   	 Suggested Readings                                                                                                          	 33
+e03_t020 	 e03        	           	 1     	 536   	 Retrieval Tools                                                                                                             	 39
+e03_t021 	 e03        	 e03_t020  	 2     	 537   	 The Need for Retrieval Tools                                                                                                	 39
+e03_t022 	 e03        	 e03_t020  	 2     	 538   	 The Basic Retrieval Tools, Their Formats, and Their Functions                                                               	 40
+e03_t023 	 e03        	 e03_t022  	 3     	 539   	 Bibliographies                                                                                                              	 40
+e03_t024 	 e03        	 e03_t023  	 4     	 540   	 Pathfinders                                                                                                                 	 43
+e03_t025 	 e03        	 e03_t022  	 3     	 541   	 Catalogs                                                                                                                    	 43
+e03_t026 	 e03        	 e03_t025  	 4     	 542   	 Purposes of Catalogs                                                                                                        	 44
+e03_t027 	 e03        	 e03_t025  	 4     	 543   	 Forms of Catalogs                                                                                                           	 47
+e03_t028 	 e03        	 e03_t027  	 5     	 544   	 Book Catalogs                                                                                                               	 47
+e03_t029 	 e03        	 e03_t027  	 5     	 545   	 Card Catalogs                                                                                                               	 48
+e03_t030 	 e03        	 e03_t027  	 5     	 546   	 Microform Catalogs                                                                                                          	 49
+e03_t031 	 e03        	 e03_t027  	 5     	 547   	 OPACs                                                                                                                       	 49
+e03_t032 	 e03        	 e03_t025  	 4     	 548   	 Arrangement within Catalogs                                                                                                 	 49
+e03_t033 	 e03        	 e03_t032  	 5     	 549   	 Classified                                                                                                                  	 50
+e03_t034 	 e03        	 e03_t032  	 5     	 550   	 Alphabetical                                                                                                                	 51
+e03_t035 	 e03        	 e03_t032  	 5     	 551   	 Chronological and Other                                                                                                     	 52
+e03_t035 	 e03        	 e03_t022  	 3     	 552   	 Indexes                                                                                                                     	 52
+e03_t036 	 e03        	 e03_t022  	 3     	 553   	 Finding Aids                                                                                                                	 57
+e03_t037 	 e03        	 e03_t022  	 3     	 554   	 Registers and Other Museum Databases                                                                                        	 59
+e03_t038 	 e03        	 e03_t022  	 3     	 555   	 Search Engines and Directories                                                                                              	 60
+e03_t039 	 e03        	 e03_t020  	 2     	 556   	 Conclusion                                                                                                                  	 62
+e03_t040 	 e03        	 e03_t020  	 2     	 557   	 Notes                                                                                                                       	 62
+e03_t041 	 e03        	 e03_t020  	 2     	 558   	 Suggested Readings                                                                                                          	 65
