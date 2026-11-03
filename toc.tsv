@@ -518,3 +518,22 @@ e02_t291 	 e02        	           	 1     	 513   	 Appendix: Subject-Analysis A
 e02_t292 	 e02        	           	 1     	 514   	 Glossary                                                                                                                    	 353
 e02_t293 	 e02        	           	 1     	 515   	 Selected Bibliography                                                                                                       	 385
 e02_t294 	 e02        	           	 1     	 516   	 Index                                                                                                                       	 407
+e03_t001 	 e03        	           	 1     	 517   	 Organization of Recorded Information                                                                                        	 1
+e03_t002 	 e03        	 e03_t001  	 2     	 518   	 The Need to Organize                                                                                                        	 1
+e03_t003 	 e03        	 e03_t001  	 2     	 519   	 The Nature of Information                                                                                                   	 3
+e03_t004 	 e03        	 e03_t003  	 3     	 520   	 The Nature of the Organization of Recorded Information                                                                      	 4
+e03_t005 	 e03        	 e03_t001  	 2     	 521   	 Organization of Information in Different Contexts                                                                           	 8
+e03_t006 	 e03        	 e03_t005  	 3     	 522   	 Libraries                                                                                                                   	 8
+e03_t007 	 e03        	 e03_t005  	 3     	 523   	 Archives                                                                                                                    	 11
+e03_t008 	 e03        	 e03_t005  	 3     	 524   	 Museums (Art and Object Collections)                                                                                        	 13
+e03_t009 	 e03        	 e03_t005  	 3     	 525   	 The Internet                                                                                                                	 15
+e03_t010 	 e03        	 e03_t005  	 3     	 526   	 Digital Libraries and Archives                                                                                              	 17
+e03_t011 	 e03        	 e03_t005  	 3     	 527   	 Information Architecture                                                                                                    	 20
+e03_t012 	 e03        	 e03_t005  	 3     	 528   	 Indexing and Abstracting                                                                                                    	 21
+e03_t013 	 e03        	 e03_t012  	 4     	 529   	 Indexing                                                                                                                    	 22
+e03_t014 	 e03        	 e03_t012  	 4     	 530   	 Abstracting                                                                                                                 	 23
+e03_t015 	 e03        	 e03_t005  	 3     	 531   	 Records Management                                                                                                          	 24
+e03_t016 	 e03        	 e03_t005  	 3     	 532   	 Knowledge Management                                                                                                        	 27
+e03_t017 	 e03        	 e03_t001  	 2     	 533   	 Conclusion                                                                                                                  	 29
+e03_t018 	 e03        	 e03_t001  	 2     	 534   	 Notes                                                                                                                       	 29
+e03_t019 	 e03        	 e03_t001  	 2     	 535   	 Suggested Readings                                                                                                          	 33
