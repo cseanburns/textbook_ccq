@@ -582,4 +582,33 @@ e03_t060 	 e03        	 e03_t058  	 4     	 577   	 Library Automation          
 e03_t061 	 e03        	 e03_t042  	 2     	 578   	 Conclusion                                                                                                                  	 84
 e03_t062 	 e03        	 e03_t042  	 2     	 579   	 Notes                                                                                                                       	 84
 e03_t063 	 e03        	 e03_t042  	 2     	 580   	 Suggested Readings                                                                                                          	 85
-
+e03_t064 	 e03        	           	 1     	 581   	 Metadata                                                                                                                    	 89
+e03_t065 	 e03        	 e03_t064  	 2     	 582   	 The Basics of Metadata                                                                                                      	 91
+e03_t066 	 e03        	 e03_t064  	 2     	 583   	 Metadata Schemas                                                                                                            	 94
+e03_t067 	 e03        	 e03_t064  	 2     	 584   	 Metadata Characteristics                                                                                                    	 95
+e03_t068 	 e03        	 e03_t064  	 2     	 585   	 Categories of Metadata                                                                                                      	 96
+e03_t069 	 e03        	 e03_t068  	 3     	 586   	 Administrative Metadata                                                                                                     	 96
+e03_t070 	 e03        	 e03_t069  	 4     	 587   	 Technical Metadata                                                                                                          	 98
+e03_t071 	 e03        	 e03_t069  	 4     	 588   	 Preservation Metadata                                                                                                       	 98
+e03_t072 	 e03        	 e03_t069  	 4     	 589   	 Rights and Access Metadata                                                                                                  	 99
+e03_t073 	 e03        	 e03_t069  	 4     	 590   	 Meta-Metadata                                                                                                               	 99
+e03_t074 	 e03        	 e03_t068  	 3     	 591   	 Structural Metadata                                                                                                         	 100
+e03_t075 	 e03        	 e03_t074  	 4     	 592   	 Implementation of Structural Metadata                                                                                       	 101
+e03_t076 	 e03        	 e03_t075  	 5     	 593   	 METS (Metadata Encoding & Transmission Standard)                                                                            	 101
+e03_t077 	 e03        	 e03_t068  	 3     	 594   	 Descriptive Metadata                                                                                                        	 102
+e03_t078 	 e03        	 e03_t064  	 2     	 595   	 Metadata Models                                                                                                             	 103
+e03_t079 	 e03        	 e03_t078  	 3     	 596   	 Functional Requirements for Bibliographic Records (FRBR)                                                                    	 103
+e03_t080 	 e03        	 e03_t079  	 4     	 597   	 User Tasks                                                                                                                  	 104
+e03_t081 	 e03        	 e03_t079  	 4     	 598   	 FRBR Entities and Attributes                                                                                                	 106
+e03_t082 	 e03        	 e03_t079  	 4     	 599   	 FRBR Relationships                                                                                                          	 107
+e03_t083 	 e03        	 e03_t078  	 3     	 600   	 Resource Description Framework (RDF)                                                                                        	 109
+e03_t084 	 e03        	 e03_t078  	 3     	 601   	 DCMI Abstract Model (DCAM)                                                                                                  	 113
+e03_t085 	 e03        	 e03_t064  	 2     	 602   	 Metadata Management Tools                                                                                                   	 114
+e03_t086 	 e03        	 e03_t085  	 3     	 603   	 Application Profiles                                                                                                        	 114
+e03_t087 	 e03        	 e03_t085  	 3     	 604   	 Metadata Registries                                                                                                         	 116
+e03_t088 	 e03        	 e03_t085  	 3     	 605   	 Crosswalks                                                                                                                  	 116
+e03_t089 	 e03        	 e03_t085  	 3     	 606   	 Harvesting Tools and Templates                                                                                              	 117
+e03_t090 	 e03        	 e03_t064  	 2     	 607   	 Metadata and Cataloging                                                                                                     	 117
+e03_t091 	 e03        	 e03_t064  	 2     	 608   	 Conclusion                                                                                                                  	 120
+e03_t092 	 e03        	 e03_t064  	 2     	 609   	 Notes                                                                                                                       	 121
+e03_t093 	 e03        	 e03_t064  	 2     	 610   	 Suggested Readings                                                                                                          	 125
