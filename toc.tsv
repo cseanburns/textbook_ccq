@@ -660,3 +660,29 @@ e03_t138 	 e03        	 e03_t119  	 3     	 654   	 Authority Control Integratio
 e03_t139 	 e03        	 e03_t111  	 2     	 655   	 Conclusion                                                                                                                  	 190
 e03_t140 	 e03        	 e03_t111  	 2     	 656   	 Notes                                                                                                                       	 191
 e03_t141 	 e03        	 e03_t111  	 2     	 657   	 Suggested Readings                                                                                                          	 196
+e03_t142 	 e03        	           	 1     	 658   	 Metadata: Description                                                                                                       	 199
+e03_t143 	 e03        	 e03_t142  	 2     	 659   	 Units to be Described                                                                                                       	 200
+e03_t144 	 e03        	 e03_t143  	 3     	 660   	 Finite versus Continuing Resources                                                                                          	 201
+e03_t145 	 e03        	 e03_t143  	 3     	 661   	 FRBR's Entities                                                                                                             	 202
+e03_t146 	 e03        	 e03_t142  	 2     	 662   	 Creation of Surrogate Records                                                                                               	 203
+e03_t147 	 e03        	 e03_t146  	 3     	 663   	 Bibliographic and General Metadata Schemas                                                                                  	 205
+e03_t148 	 e03        	 e03_t147  	 4     	 664   	 International Standard Bibliographic Description (ISBD)                                                                     	 205
+e03_t149 	 e03        	 e03_t147  	 4     	 665   	 Anglo-American Cataloguing Rules, Second Edition, 2002 Revision (AACR2R)                                                    	 209
+e03_t150 	 e03        	 e03_t147  	 4     	 666   	 The Dublin Core (DC)                                                                                                        	 213
+e03_t151 	 e03        	 e03_t147  	 4     	 667   	 Metadata Object Description Schema (MODS)                                                                                   	 219
+e03_t152 	 e03        	 e03_t146  	 3     	 668   	 Domain-Specific Metadata Schemas                                                                                            	 220
+e03_t153 	 e03        	 e03_t152  	 4     	 669   	 General International Standard Archival Description (ISAD(G))                                                               	 220
+e03_t154 	 e03        	 e03_t152  	 4     	 670   	 Describing Archives: A Content Standard (DACS)                                                                              	 222
+e03_t155 	 e03        	 e03_t152  	 4     	 671   	 Encoded Archival Description (EAD)                                                                                          	 224
+e03_t156 	 e03        	 e03_t152  	 4     	 672   	 TEI (Text Encoding Initiative) Headers                                                                                      	 225
+e03_t157 	 e03        	 e03_t152  	 4     	 673   	 FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata (CSDGM)                           	 225
+e03_t158 	 e03        	 e03_t152  	 4     	 674   	 VRA (Visual Resources Association) Core                                                                                     	 227
+e03_t159 	 e03        	 e03_t152  	 4     	 675   	 Categories for the Description of Works of Art (CDWA)                                                                       	 229
+e03_t160 	 e03        	 e03_t152  	 4     	 676   	 Cataloging Cultural Objects (CCO)                                                                                           	 230
+e03_t161 	 e03        	 e03_t152  	 4     	 677   	 ONIX (ONline Informatino eXchange)                                                                                          	 231
+e03_t162 	 e03        	 e03_t146  	 3     	 678   	 Other Surrogate Record Types                                                                                                	 232
+e03_t163 	 e03        	 e03_t162  	 4     	 679   	 Index and Bibliography Records                                                                                              	 232
+e03_t164 	 e03        	 e03_t162  	 4     	 680   	 On-the-Fly Records                                                                                                          	 232
+e03_t165 	 e03        	 e03_t142  	 2     	 681   	 Conclusion                                                                                                                  	 233
+e03_t166 	 e03        	 e03_t142  	 2     	 682   	 Notes                                                                                                                       	 235
+e03_t167 	 e03        	 e03_t142  	 2     	 683   	 Suggested Readings                                                                                                          	 240
