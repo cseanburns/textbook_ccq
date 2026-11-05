@@ -686,3 +686,33 @@ e03_t164 	 e03        	 e03_t162  	 4     	 680   	 On-the-Fly Records          
 e03_t165 	 e03        	 e03_t142  	 2     	 681   	 Conclusion                                                                                                                  	 233
 e03_t166 	 e03        	 e03_t142  	 2     	 682   	 Notes                                                                                                                       	 235
 e03_t167 	 e03        	 e03_t142  	 2     	 683   	 Suggested Readings                                                                                                          	 240
+e03_t168 	 e03        	           	 1     	 684   	 Metadata: Access and Authority Control                                                                                      	 245
+e03_t169 	 e03        	 e03_t168  	 2     	 685   	 Access                                                                                                                      	 245
+e03_t170 	 e03        	 e03_t168  	 2     	 686   	 Bibliographic Relationships                                                                                                 	 246
+e03_t171 	 e03        	 e03_t168  	 2     	 687   	 Authority Control                                                                                                           	 249
+e03_t172 	 e03        	 e03_t171  	 3     	 688   	 Authority Work                                                                                                              	 252
+e03_t173 	 e03        	 e03_t171  	 3     	 689   	 Authority Files                                                                                                             	 254
+e03_t174 	 e03        	 e03_t171  	 3     	 690   	 International Authority Control                                                                                             	 256
+e03_t175 	 e03        	 e03_t168  	 2     	 691   	 Models and Standards for Authority Control                                                                                  	 258
+e03_t176 	 e03        	 e03_t175  	 3     	 692   	 General Bibliographic Models and Standards                                                                                  	 258
+e03_t177 	 e03        	 e03_t176  	 4     	 693   	 Functional Requirements for Bibliographic Records (FRBR)                                                                    	 259
+e03_t178 	 e03        	 e03_t176  	 4     	 694   	 Functional Requirements for Authority Data (FRAD)                                                                           	 259
+e03_t179 	 e03        	 e03_t176  	 4     	 695   	 Anglo-American Cataloguing Rules, Second Edition, 2002 Revision (AACR2R)                                                    	 262
+e03_t189 	 e03        	 e03_t179  	 5     	 696   	 Primary Access Point                                                                                                        	 262
+e03_t190 	 e03        	 e03_t179  	 5     	 697   	 Additional Access Points                                                                                                    	 273
+e03_t191 	 e03        	 e03_t179  	 5     	 698   	 Headings for Access Points                                                                                                  	 274
+e03_t192 	 e03        	 e03_t176  	 4     	 699   	 Statement of International Cataloguing Principles and RDA: Resource Description and Access                                  	 281
+e03_t193 	 e03        	 e03_t176  	 4     	 700   	 Dublin Core Agents                                                                                                          	 285
+e03_t194 	 e03        	 e03_t176  	 4     	 701   	 Metadata Authority Description Schema (MADS)                                                                                	 285
+e03_t195 	 e03        	 e03_t175  	 3     	 702   	 Standards for Archives                                                                                                      	 285
+e03_t196 	 e03        	 e03_t195  	 4     	 703   	 International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR (CPF))                  	 286
+e03_t197 	 e03        	 e03_t195  	 4     	 704   	 Encoded Archival Context (EAC)                                                                                              	 287
+e03_t198 	 e03        	 e03_t195  	 4     	 705   	 Describing Archives: A Content Standard (DACS)                                                                              	 287
+e03_t199 	 e03        	 e03_t175  	 3     	 706   	 Standards for Art and Museums                                                                                               	 288
+e03_t200 	 e03        	 e03_t199  	 4     	 707   	 Cataloging Cultural Objects (CCO)                                                                                           	 288
+e03_t201 	 e03        	 e03_t199  	 4     	 708   	 Categories for the Description of Works of Art (CDWA)                                                                       	 291
+e03_t202 	 e03        	 e03_t199  	 4     	 709   	 VRA (Visual Resources Association) Core                                                                                     	 292
+e03_t203 	 e03        	 e03_t168  	 2     	 710   	 Semantic Web                                                                                                                	 293
+e03_t204 	 e03        	 e03_t168  	 2     	 711   	 Conclusion                                                                                                                  	 293
+e03_t205 	 e03        	 e03_t168  	 2     	 712   	 Notes                                                                                                                       	 294
+e03_t206 	 e03        	 e03_t168  	 2     	 713   	 Suggested Readings                                                                                                          	 299
