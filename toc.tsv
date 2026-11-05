@@ -746,3 +746,81 @@ e03_t233 	 e03        	 e03_t207  	 2     	 740   	 Next Steps in Subject Analys
 e03_t234 	 e03        	 e03_t207  	 2     	 741   	 Conclusion                                                                                                                  	 328
 e03_t235 	 e03        	 e03_t207  	 2     	 742   	 Notes                                                                                                                       	 328
 e03_t236 	 e03        	 e03_t207  	 2     	 743   	 Suggested Readings                                                                                                          	 331
+e03_t237 	 e03        	           	 1     	 744   	 Systems for Vocabularly Control                                                                                             	 333
+e03_t238 	 e03        	 e03_t237  	 2     	 745   	 Controlled Vocabularies                                                                                                     	 334
+e03_t239 	 e03        	 e03_t237  	 2     	 746   	 Controlled Vocabularies Challenges                                                                                          	 336
+e03_t240 	 e03        	 e03_t239  	 3     	 747   	 Specific vs. General Terms                                                                                                  	 336
+e03_t241 	 e03        	 e03_t239  	 3     	 748   	 Synonymous Concepts                                                                                                         	 337
+e03_t242 	 e03        	 e03_t239  	 3     	 749   	 Word Form for One-Word Terms                                                                                                	 337
+e03_t243 	 e03        	 e03_t239  	 3     	 750   	 Sequence and Form for Multiword Terms and Phrases                                                                           	 338
+e03_t244 	 e03        	 e03_t239  	 3     	 751   	 Homographs and Homophones                                                                                                   	 338
+e03_t245 	 e03        	 e03_t239  	 3     	 752   	 Qualification of Terms                                                                                                      	 339
+e03_t246 	 e03        	 e03_t239  	 3     	 753   	 Abbreviations and Acronyms                                                                                                  	 339
+e03_t247 	 e03        	 e03_t239  	 3     	 754   	 Popular vs. Technical Terms                                                                                                 	 340
+e03_t248 	 e03        	 e03_t239  	 3     	 755   	 Subdivision of Terms                                                                                                        	 340
+e03_t249 	 e03        	 e03_t237  	 2     	 756   	 Precoordination vs. Postcoordination                                                                                        	 340
+e03_t250 	 e03        	 e03_t237  	 2     	 757   	 General Principles for Creating Controlled Vocabularies                                                                     	 341
+e03_t251 	 e03        	 e03_t250  	 3     	 758   	 Specificity                                                                                                                 	 341
+e03_t252 	 e03        	 e03_t250  	 3     	 759   	 Literary Warrant                                                                                                            	 342
+e03_t253 	 e03        	 e03_t250  	 3     	 760   	 Direct Entry                                                                                                                	 342
+e03_t254 	 e03        	 e03_t237  	 2     	 761   	 General Principles for Applying Controlled Vocabulary Terms                                                                 	 342
+e03_t255 	 e03        	 e03_t254  	 3     	 762   	 Specific Entry and Coextensive Entry                                                                                        	 343
+e03_t256 	 e03        	 e03_t254  	 3     	 763   	 Number of Terms Assigned                                                                                                    	 344
+e03_t257 	 e03        	 e03_t254  	 3     	 764   	 Concepts Not in Controlled Vocabulary                                                                                       	 345
+e03_t258 	 e03        	 e03_t237  	 2     	 765   	 Index Terms for Names                                                                                                       	 345
+e03_t259 	 e03        	 e03_t237  	 2     	 766   	 Mechanics of Controlled Vocabularies                                                                                        	 345
+e03_t260 	 e03        	 e03_t237  	 2     	 767   	 Types of Controlled Vocabularies                                                                                            	 349
+e03_t261 	 e03        	 e03_t260  	 3     	 768   	 Subject Heading Lists                                                                                                       	 349
+e03_t262 	 e03        	 e03_t261  	 4     	 769   	 Library of Congress Subject Headings (LCSH)                                                                                 	 349
+e03_t263 	 e03        	 e03_t261  	 4     	 770   	 Sears List of Subject Headings (Sears)                                                                                      	 349
+e03_t264 	 e03        	 e03_t261  	 4     	 771   	 Medical Subject Headings (MeSH)                                                                                             	 352
+e03_t265 	 e03        	 e03_t260  	 3     	 772   	 Thesauri                                                                                                                    	 354
+e03_t266 	 e03        	 e03_t265  	 4     	 773   	 Art & Architecture Thesaurus (AAT)                                                                                          	 354
+e03_t267 	 e03        	 e03_t265  	 4     	 774   	 Thesaurus of ERIC Descriptors                                                                                               	 356
+e03_t268 	 e03        	 e03_t260  	 3     	 775   	 Ontologies                                                                                                                  	 357
+e03_t269 	 e03        	 e03_t237  	 2     	 776   	 Natural Language Approaches to Subjects                                                                                     	 359
+e03_t270 	 e03        	 e03_t269  	 3     	 777   	 Natural Language Processingn (NLP)                                                                                          	 360
+e03_t271 	 e03        	 e03_t269  	 3     	 778   	 Keywords                                                                                                                    	 363
+e03_t272 	 e03        	 e03_t269  	 3     	 779   	 Tagging and Folksonomies                                                                                                    	 364
+e03_t273 	 e03        	 e03_t237  	 2     	 780   	 Conclusion                                                                                                                  	 367
+e03_t274 	 e03        	 e03_t237  	 2     	 781   	 Notes                                                                                                                       	 368
+e03_t275 	 e03        	 e03_t237  	 2     	 782   	 Suggested Readings                                                                                                          	 371
+e03_t276 	 e03        	           	 1     	 783   	 Systems for Categorization                                                                                                  	 375
+e03_t277 	 e03        	 e03_t276  	 2     	 784   	 What Are Categories, Classifications, and Taxonomies?                                                                       	 376
+e03_t278 	 e03        	 e03_t276  	 2     	 785   	 Theory of Categorization                                                                                                    	 379
+e03_t279 	 e03        	 e03_t278  	 3     	 786   	 The Rise and Fall of the Classical Theory of Categories                                                                     	 380
+e03_t280 	 e03        	 e03_t279  	 4     	 787   	 Cracks in the Classical Theory                                                                                              	 380
+e03_t281 	 e03        	 e03_t279  	 4     	 788   	 Prototype Theory                                                                                                            	 382
+e03_t282 	 e03        	 e03_t276  	 2     	 789   	 Bibliographic Classification                                                                                                	 383
+e03_t283 	 e03        	 e03_t282  	 3     	 790   	 Hierarchical, Enumerative, and Faceted Classifications                                                                      	 384
+e03_t284 	 e03        	 e03_t282  	 3     	 791   	 Major Bibliographic Classification Schemes                                                                                  	 388
+e03_t285 	 e03        	 e03_t276  	 2     	 792   	 Classification Concepts                                                                                                     	 390
+e03_t286 	 e03        	 e03_t285  	 3     	 793   	 Broad vs. Close Classification                                                                                              	 390
+e03_t287 	 e03        	 e03_t285  	 3     	 794   	 Classification of Knowledge vs. Classification of a Particular Collection                                                   	 391
+e03_t288 	 e03        	 e03_t285  	 3     	 795   	 Integrity of Numbers vs. Keeping Pace with Knowledge                                                                        	 392
+e03_t289 	 e03        	 e03_t285  	 3     	 796   	 Fixed vs. Relative Location                                                                                                 	 394
+e03_t290 	 e03        	 e03_t285  	 3     	 797   	 Closed vs. Open Stacks                                                                                                      	 394
+e03_t291 	 e03        	 e03_t285  	 3     	 798   	 Location Device vs. Collocation Device                                                                                      	 395
+e03_t292 	 e03        	 e03_t285  	 3     	 799   	 Classification of Serials vs. Alphabetical Order of Serials                                                                 	 396
+e03_t293 	 e03        	 e03_t285  	 3     	 800   	 Classification of Monographic Series (Classified Separately vs. Classified as a Set)                                        	 397
+e03_t294 	 e03        	 e03_t276  	 2     	 801   	 Systems for Categorization and the Internet                                                                                 	 398
+e03_t295 	 e03        	 e03_t294  	 3     	 802   	 Categories and Taxonomies on the Web                                                                                        	 399
+e03_t296 	 e03        	 e03_t294  	 3     	 803   	 Classification on the Internet                                                                                              	 402
+e03_t297 	 e03        	 e03_t294  	 3     	 804   	 Clustering Search Results                                                                                                   	 404
+e03_t298 	 e03        	 e03_t276  	 2     	 805   	 Conclusion                                                                                                                  	 405
+e03_t299 	 e03        	 e03_t276  	 2     	 806   	 Notes                                                                                                                       	 407
+e03_t300 	 e03        	 e03_t276  	 2     	 807   	 Suggested Readings                                                                                                          	 410
+e03_t301 	 e03        	           	 1     	 808   	 Conclusion                                                                                                                  	 417
+e03_t302 	 e03        	 e03_t301  	 2     	 809   	 Note                                                                                                                        	 418
+e03_t303 	 e03        	           	 1     	 809   	 Appendix A: An Approach to Subject Analysis                                                                                 	 419
+e03_t304 	 e03        	 e03_t303  	 2     	 810   	 Example                                                                                                                     	 420
+e03_t305 	 e03        	           	 1     	 811   	 Appendix B: Arrangement of Physical Information Resources in Libraries                                                      	 429
+e03_t306 	 e03        	 e03_t305  	 2     	 812   	 Notes                                                                                                                       	 432
+e03_t307 	 e03        	           	 1     	 813   	 Appendix C: Arrangement of Metadata Displays                                                                                	 433
+e03_t308 	 e03        	 e03_t307  	 2     	 814   	 Filing History                                                                                                              	 434
+e03_t309 	 e03        	 e03_t307  	 2     	 815   	 General Rules for Arrangement                                                                                               	 435
+e03_t310 	 e03        	 e03_t307  	 2     	 816   	 Filing/Display Dilemmas                                                                                                     	 436
+e03_t311 	 e03        	 e03_t307  	 2     	 817   	 Notes                                                                                                                       	 439
+e03_t312 	 e03        	           	 1     	 818   	 Glossary                                                                                                                    	 441
+e03_t313 	 e03        	           	 1     	 819   	 Selected Bibliography                                                                                                       	 479
+e03_t314 	 e03        	           	 1     	 820   	 Index                                                                                                                       	 499
