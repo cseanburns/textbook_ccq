@@ -629,3 +629,34 @@ e03_t107 	 e03        	 e03_t103  	 5     	 624   	 MARCXML Schema and MODS     
 e03_t108 	 e03        	 e03_t094  	 2     	 625   	 Conclusion                                                                                                                  	 153
 e03_t109 	 e03        	 e03_t094  	 2     	 626   	 Notes                                                                                                                       	 155
 e03_t110 	 e03        	 e03_t094  	 2     	 627   	 Suggested Readings                                                                                                          	 157
+e03_t111 	 e03        	           	 1     	 628   	 Systems and System Design                                                                                                   	 159
+e03_t112 	 e03        	 e03_t111  	 2     	 629   	 Systems                                                                                                                     	 159
+e03_t113 	 e03        	 e03_t112  	 3     	 630   	 Databases                                                                                                                   	 161
+e03_t114 	 e03        	 e03_t112  	 3     	 631   	 Bibliographic Networks                                                                                                      	 163
+e03_t115 	 e03        	 e03_t112  	 3     	 632   	 Integrated Library Systems (ILSs)                                                                                           	 164
+e03_t116 	 e03        	 e03_t115  	 4     	 633   	 History of ILS                                                                                                              	 164
+e03_t117 	 e03        	 e03_t115  	 4     	 634   	 ILS Developments                                                                                                            	 165
+e03_t118 	 e03        	 e03_t115  	 4     	 634   	 Development of Online Public Access Catalogs (OPACs)                                                                        	 166
+e03_t119 	 e03        	 e03_t111  	 2     	 635   	 System Design                                                                                                               	 169
+e03_t120 	 e03        	 e03_t119  	 3     	 636   	 Organization of Information and System Design                                                                               	 169
+e03_t121 	 e03        	 e03_t119  	 3     	 637   	 Searching Methods                                                                                                           	 170
+e03_t122 	 e03        	 e03_t119  	 3     	 638   	 Retrieval Models                                                                                                            	 171
+e03_t123 	 e03        	 e03_t119  	 3     	 639   	 Standardization and Systems                                                                                                 	 172
+e03_t124 	 e03        	 e03_t123  	 4     	 640   	 Display                                                                                                                     	 173
+e03_t125 	 e03        	 e03_t124  	 5     	 641   	 Display of Retrieved Results                                                                                                	 173
+e03_t126 	 e03        	 e03_t124  	 5     	 642   	 Display of Records                                                                                                          	 174
+e03_t127 	 e03        	 e03_t124  	 5     	 643   	 Display Guidelines                                                                                                          	 176
+e03_t128 	 e03        	 e03_t123  	 4     	 644   	 Basic Search Queries                                                                                                        	 177
+e03_t129 	 e03        	 e03_t123  	 4     	 645   	 Initial Articles                                                                                                            	 179
+e03_t130 	 e03        	 e03_t123  	 4     	 646   	 Truncation, Boolean Operators, and Proximity                                                                                	 179
+e03_t131 	 e03        	 e03_t123  	 4     	 647   	 Punctuation                                                                                                                 	 180
+e03_t132 	 e03        	 e03_t119  	 3     	 648   	 Federated Searching and Z30.50                                                                                              	 181
+e03_t133 	 e03        	 e03_t132  	 4     	 649   	 Z30.50                                                                                                                      	 183
+e03_t134 	 e03        	 e03_t119  	 3     	 650   	 User-Centered System Design                                                                                                 	 184
+e03_t135 	 e03        	 e03_t134  	 4     	 651   	 Universal Design                                                                                                            	 185
+e03_t136 	 e03        	 e03_t134  	 4     	 652   	 Multiple Languages/Scripts                                                                                                  	 185
+e03_t137 	 e03        	 e03_t134  	 4     	 653   	 Other Aids for Users                                                                                                        	 186
+e03_t138 	 e03        	 e03_t119  	 3     	 654   	 Authority Control Integration                                                                                               	 187
+e03_t139 	 e03        	 e03_t111  	 2     	 655   	 Conclusion                                                                                                                  	 190
+e03_t140 	 e03        	 e03_t111  	 2     	 656   	 Notes                                                                                                                       	 191
+e03_t141 	 e03        	 e03_t111  	 2     	 657   	 Suggested Readings                                                                                                          	 196
