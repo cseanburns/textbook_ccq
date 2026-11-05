@@ -612,3 +612,20 @@ e03_t090 	 e03        	 e03_t064  	 2     	 607   	 Metadata and Cataloging     
 e03_t091 	 e03        	 e03_t064  	 2     	 608   	 Conclusion                                                                                                                  	 120
 e03_t092 	 e03        	 e03_t064  	 2     	 609   	 Notes                                                                                                                       	 121
 e03_t093 	 e03        	 e03_t064  	 2     	 610   	 Suggested Readings                                                                                                          	 125
+e03_t094 	 e03        	           	 1     	 611   	 Encoding Standards                                                                                                          	 129
+e03_t095 	 e03        	 e03_t094  	 2     	 612   	 Encoding of Characters                                                                                                      	 130
+e03_t096 	 e03        	 e03_t094  	 2     	 613   	 Encoding of Records                                                                                                         	 131
+e03_t097 	 e03        	 e03_t096  	 3     	 614   	 MARC (MAchine-Readable Cataloging)                                                                                          	 132
+e03_t098 	 e03        	 e03_t097  	 4     	 615   	 MARC 21                                                                                                                     	 137
+e03_t099 	 e03        	 e03_t097  	 4     	 616   	 UNIMARC                                                                                                                     	 140
+e03_t100 	 e03        	 e03_t097  	 4     	 617   	 The Future of MARC                                                                                                          	 141
+e03_t101 	 e03        	 e03_t096  	 3     	 618   	 SGML (Standard Generalized Markup Language)                                                                                 	 142
+e03_t102 	 e03        	 e03_t101  	 4     	 619   	 HTML (HyperText Markup Language)                                                                                            	 143
+e03_t103 	 e03        	 e03_t101  	 4     	 620   	 XML (Extensible Markup Language)                                                                                            	 144
+e03_t104 	 e03        	 e03_t103  	 5     	 621   	 TEI (Text Encoding Initiative) Schema                                                                                       	 147
+e03_t105 	 e03        	 e03_t103  	 5     	 622   	 EAD (Encoded Archival Description) DTD and Schema                                                                           	 147
+e03_t106 	 e03        	 e03_t103  	 5     	 623   	 ONIX (Online Information eXchange) DTD and Schema                                                                           	 149
+e03_t107 	 e03        	 e03_t103  	 5     	 624   	 MARCXML Schema and MODS                                                                                                     	 153
+e03_t108 	 e03        	 e03_t094  	 2     	 625   	 Conclusion                                                                                                                  	 153
+e03_t109 	 e03        	 e03_t094  	 2     	 626   	 Notes                                                                                                                       	 155
+e03_t110 	 e03        	 e03_t094  	 2     	 627   	 Suggested Readings                                                                                                          	 157
