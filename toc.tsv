@@ -996,3 +996,36 @@ e04_t169 	 e04        	 e04_t164  	 4     	 971   	 ONIX (Online Information Exc
 e04_t170 	 e04        	 e04_t139  	 2     	 972   	 Conclusion                                                                                                                  	 357
 e04_t171 	 e04        	 e04_t139  	 2     	 973   	 Notes                                                                                                                       	 359
 e04_t172 	 e04        	 e04_t139  	 2     	 974   	 Suggested Readings                                                                                                          	 365
+e04_t173 	 e04        	           	 1     	 975   	 Access and Authority Control                                                                                                	 369
+e04_t174 	 e04        	 e04_t173  	 2     	 976   	 Access                                                                                                                      	 369
+e04_t175 	 e04        	 e04_t173  	 2     	 977   	 Bibliographic Relationships                                                                                                 	 370
+e04_t176 	 e04        	 e04_t173  	 2     	 978   	 Authority Control                                                                                                           	 373
+e04_t177 	 e04        	 e04_t176  	 3     	 979   	 Authority Work                                                                                                              	 377
+e04_t178 	 e04        	 e04_t176  	 3     	 980   	 Authority Files                                                                                                             	 381
+e04_t179 	 e04        	 e04_t176  	 3     	 981   	 International Authority Control Efforts                                                                                     	 383
+e04_t180 	 e04        	 e04_t173  	 2     	 982   	 General Bibliographic Standards for Access and Authority Control                                                            	 384
+e04_t181 	 e04        	 e04_t180  	 3     	 983   	 IFLA's "Functional Requirements" Family of Standards                                                                        	 385
+e04_t182 	 e04        	 e04_t181  	 4     	 984   	 Functional Requirements for Authority (FRAD)                                                                                	 386
+e04_t183 	 e04        	 e04_t181  	 4     	 985   	 IFLA Library Reference Model (LRM)                                                                                          	 388
+e04_t184 	 e04        	 e04_t180  	 3     	 986   	 Statement of International Cataloguing Principles                                                                           	 390
+e04_t185 	 e04        	 e04_t180  	 3     	 987   	 RDA: Resource Description & Access                                                                                          	 392
+e04_t186 	 e04        	 e04_t185  	 4     	 988   	 Describing and Establishing Access Points for Agents                                                                        	 393
+e04_t187 	 e04        	 e04_t185  	 4     	 989   	 Describing and Creating Access Points for Works and Expressions                                                             	 398
+e04_t188 	 e04        	 e04_t185  	 4     	 990   	 Describing Relationships                                                                                                    	 403
+e04_t189 	 e04        	 e04_t185  	 4     	 991   	 The Use of Access Points in Bibliographic Records                                                                           	 405
+e04_t190 	 e04        	 e04_t180  	 3     	 992   	 Anglo-American Cataloguing Rules, Second Edition (AACR2)                                                                    	 408
+e04_t191 	 e04        	 e04_t190  	 4     	 993   	 Main Entry, or, Primary Access Point                                                                                        	 408
+e04_t192 	 e04        	 e04_t190  	 4     	 994   	 Establishing Headings                                                                                                       	 410
+e04_t193 	 e04        	 e04_t180  	 3     	 995   	 Metadata Authority Description Schemas (MADS)                                                                               	 411
+e04_t194 	 e04        	 e04_t173  	 2     	 996   	 Standards for Archives                                                                                                      	 412
+e04_t195 	 e04        	 e04_t194  	 3     	 997   	 International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR(CPF))                   	 414
+e04_t196 	 e04        	 e04_t194  	 3     	 998   	 Describing Archives: A Content Standard (DACS)                                                                              	 415
+e04_t197 	 e04        	 e04_t194  	 3     	 999   	 Encoded Archival Context-Corporate Bodies, Persons, and Families (EAC-CPF)                                                  	 416
+e04_t198 	 e04        	 e04_t173  	 2     	 1000  	 Standards for Art and Museums                                                                                               	 418
+e04_t199 	 e04        	 e04_t198  	 3     	 1001  	 Cataloging Cultural Objects (CCO)                                                                                           	 418
+e04_t200 	 e04        	 e04_t198  	 3     	 1002  	 Categories for the Description of Works of Art (CDWA)                                                                       	 422
+e04_t201 	 e04        	 e04_t198  	 3     	 1003  	 VRA (Visual Resource Association) Core                                                                                      	 424
+e04_t202 	 e04        	 e04_t173  	 2     	 1004  	 Standards and Projects in Online Settings                                                                                   	 424
+e04_t203 	 e04        	 e04_t173  	 2     	 1005  	 Conclusion                                                                                                                  	 427
+e04_t204 	 e04        	 e04_t173  	 2     	 1006  	 Notes                                                                                                                       	 429
+e04_t205 	 e04        	 e04_t173  	 2     	 1007  	 Suggested Readings                                                                                                          	 434
