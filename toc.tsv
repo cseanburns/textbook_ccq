@@ -912,3 +912,35 @@ e04_t085 	 e04        	 e04_t070  	 3     	 905   	 Authority Control Integratio
 e04_t086 	 e04        	 e04_t062  	 2     	 906   	 Conclusion                                                                                                                  	 172
 e04_t087 	 e04        	 e04_t062  	 2     	 907   	 Notes                                                                                                                       	 174
 e04_t088 	 e04        	 e04_t062  	 2     	 908   	 Suggested Readings                                                                                                          	 179
+e04_t089 	 e04        	           	 1     	 909   	 Introduction to Metadata                                                                                                    	 181
+e04_t090 	 e04        	 e04_t089  	 2     	 910   	 The Basics of Metadata                                                                                                      	 182
+e04_t091 	 e04        	 e04_t089  	 2     	 911   	 Metadata Schemas                                                                                                            	 187
+e04_t092 	 e04        	 e04_t089  	 2     	 912   	 Metadata Characteristics                                                                                                    	 189
+e04_t093 	 e04        	 e04_t089  	 2     	 913   	 Categories of Metadata                                                                                                      	 190
+e04_t094 	 e04        	 e04_t093  	 3     	 914   	 Descriptive Metadata                                                                                                        	 190
+e04_t095 	 e04        	 e04_t093  	 3     	 915   	 Administrative Metadata                                                                                                     	 191
+e04_t096 	 e04        	 e04_t095  	 4     	 916   	 Technical Metadata                                                                                                          	 192
+e04_t097 	 e04        	 e04_t095  	 4     	 917   	 Preservation Metadata                                                                                                       	 193
+e04_t098 	 e04        	 e04_t095  	 4     	 918   	 Rights and Access Metadata                                                                                                  	 195
+e04_t099 	 e04        	 e04_t095  	 4     	 919   	 Meta-Metadata                                                                                                               	 196
+e04_t100 	 e04        	 e04_t093  	 3     	 920   	 Structural Metadata                                                                                                         	 196
+e04_t101 	 e04        	 e04_t100  	 4     	 921   	 METS (Metadata Encoding & Transmission Standard)                                                                            	 198
+e04_t102 	 e04        	 e04_t089  	 2     	 922   	 Metadata Management Tools                                                                                                   	 199
+e04_t103 	 e04        	 e04_t102  	 3     	 923   	 Application Profiles                                                                                                        	 200
+e04_t104 	 e04        	 e04_t102  	 3     	 924   	 Metadata Registries                                                                                                         	 201
+e04_t105 	 e04        	 e04_t102  	 3     	 925   	 Crosswalks                                                                                                                  	 201
+e04_t106 	 e04        	 e04_t102  	 3     	 926   	 Other Tools                                                                                                                 	 202
+e04_t107 	 e04        	 e04_t089  	 2     	 927   	 Metadata Models                                                                                                             	 203
+e04_t108 	 e04        	 e04_t107  	 3     	 928   	 IFLA's "Functional Requirements" Family of Standards                                                                        	 204
+e04_t109 	 e04        	 e04_t108  	 4     	 929   	 User Tasks                                                                                                                  	 206
+e04_t110 	 e04        	 e04_t108  	 4     	 930   	 FRBR Entities and Attributes                                                                                                	 209
+e04_t111 	 e04        	 e04_t108  	 4     	 931   	 FRBR Relationships                                                                                                          	 212
+e04_t112 	 e04        	 e04_t108  	 4     	 932   	 IFLA Library Reference Model                                                                                                	 214
+e04_t113 	 e04        	 e04_t107  	 3     	 933   	 Archives: EGAD's Records in Contexts (RiC)                                                                                  	 221
+e04_t114 	 e04        	 e04_t107  	 3     	 934   	 Museums: CIDOC Conceptual Reference Model (CRM)                                                                             	 222
+e04_t115 	 e04        	 e04_t107  	 3     	 935   	 W3C's Resource Description Framework (RDF)                                                                                  	 225
+e04_t116 	 e04        	 e04_t107  	 3     	 936   	 DCMI Abstract Model (DCAM)                                                                                                  	 232
+e04_t117 	 e04        	 e04_t089  	 2     	 937   	 Metadata and Cataloging                                                                                                     	 234
+e04_t118 	 e04        	 e04_t089  	 2     	 938   	 Conclusion                                                                                                                  	 237
+e04_t119 	 e04        	 e04_t089  	 2     	 939   	 Notes                                                                                                                       	 238
+e04_t120 	 e04        	 e04_t089  	 2     	 940   	 Suggested Readings                                                                                                          	 245
