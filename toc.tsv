@@ -885,4 +885,30 @@ e04_t058 	 e04        	 e04_t045  	 2     	 878   	 The Need for Retrieval Tools
 e04_t059 	 e04        	 e04_t045  	 2     	 879   	 Conclusion                                                                                                                  	 132
 e04_t060 	 e04        	 e04_t045  	 2     	 880   	 Notes                                                                                                                       	 134
 e04_t061 	 e04        	 e04_t045  	 2     	 881   	 Suggested Readings                                                                                                          	 137
-
+e04_t062 	 e04        	           	 1     	 882   	 Systems and System Design                                                                                                   	 139
+e04_t063 	 e04        	 e04_t062  	 2     	 883   	 Systems                                                                                                                     	 139
+e04_t064 	 e04        	 e04_t063  	 3     	 884   	 Databases                                                                                                                   	 141
+e04_t065 	 e04        	 e04_t063  	 3     	 885   	 Bibliographic Networks                                                                                                      	 143
+e04_t066 	 e04        	 e04_t063  	 3     	 886   	 Integrated Library Systems (ILSs)                                                                                           	 144
+e04_t067 	 e04        	 e04_t066  	 4     	 887   	 History of Library Systems                                                                                                  	 146
+e04_t068 	 e04        	 e04_t066  	 4     	 888   	 Developments in Library Systems                                                                                             	 146
+e04_t069 	 e04        	 e04_t066  	 4     	 889   	 Development of Online Public Access Catalogs                                                                                	 148
+e04_t070 	 e04        	 e04_t062  	 2     	 890   	 System Design                                                                                                               	 151
+e04_t071 	 e04        	 e04_t070  	 3     	 891   	 Organization of Information and System Design                                                                               	 151
+e04_t072 	 e04        	 e04_t070  	 3     	 892   	 Searching Methods                                                                                                           	 152
+e04_t073 	 e04        	 e04_t070  	 3     	 893   	 Retrieval Models                                                                                                            	 153
+e04_t074 	 e04        	 e04_t070  	 3     	 894   	 Standardization and Systems                                                                                                 	 154
+e04_t075 	 e04        	 e04_t074  	 4     	 895   	 Display                                                                                                                     	 155
+e04_t076 	 e04        	 e04_t074  	 4     	 896   	 Basic Search Queries                                                                                                        	 160
+e04_t077 	 e04        	 e04_t074  	 4     	 897   	 Initial Arcticles                                                                                                           	 162
+e04_t078 	 e04        	 e04_t074  	 4     	 898   	 Truncation, Boolean Operators, and Proximity                                                                                	 162
+e04_t079 	 e04        	 e04_t074  	 4     	 899   	 Punctuation                                                                                                                 	 163
+e04_t080 	 e04        	 e04_t070  	 3     	 900   	 Federated Searching and Z30.50                                                                                              	 164
+e04_t081 	 e04        	 e04_t070  	 3     	 901   	 User-Centered System Design                                                                                                 	 166
+e04_t082 	 e04        	 e04_t081  	 4     	 902   	 Universal Design                                                                                                            	 167
+e04_t083 	 e04        	 e04_t081  	 4     	 903   	 Multiple Languages/Scripts                                                                                                  	 168
+e04_t084 	 e04        	 e04_t081  	 4     	 904   	 Other Aids for Users                                                                                                        	 168
+e04_t085 	 e04        	 e04_t070  	 3     	 905   	 Authority Control Integration                                                                                               	 169
+e04_t086 	 e04        	 e04_t062  	 2     	 906   	 Conclusion                                                                                                                  	 172
+e04_t087 	 e04        	 e04_t062  	 2     	 907   	 Notes                                                                                                                       	 174
+e04_t088 	 e04        	 e04_t062  	 2     	 908   	 Suggested Readings                                                                                                          	 179
