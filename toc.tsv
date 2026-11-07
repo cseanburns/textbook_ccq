@@ -962,3 +962,37 @@ e04_t135 	 e04        	 e04_t121  	 2     	 946   	 BIBFRAME: A Future Standard?
 e04_t136 	 e04        	 e04_t121  	 2     	 947   	 Conclusion                                                                                                                  	 284
 e04_t137 	 e04        	 e04_t121  	 2     	 948   	 Notes                                                                                                                       	 286
 e04_t138 	 e04        	 e04_t121  	 2     	 940   	 Suggested Readings                                                                                                          	 289
+e04_t139 	 e04        	           	 1     	 941   	 Resource Description                                                                                                        	 291
+e04_t140 	 e04        	 e04_t139  	 2     	 942   	 Some Preliminary Considerations                                                                                             	 293
+e04_t141 	 e04        	 e04_t140  	 3     	 943   	 Resource Types                                                                                                              	 293
+e04_t142 	 e04        	 e04_t140  	 3     	 944   	 FRBR Entities                                                                                                               	 294
+e04_t143 	 e04        	 e04_t140  	 3     	 945   	 Mode of Issuance and Level of Description                                                                                   	 295
+e04_t144 	 e04        	 e04_t140  	 3     	 946   	 Sources                                                                                                                     	 299
+e04_t145 	 e04        	 e04_t140  	 3     	 947   	 Relationships                                                                                                               	 300
+e04_t146 	 e04        	 e04_t140  	 3     	 948   	 Common Attributes across Resource Types                                                                                     	 302
+e04_t147 	 e04        	 e04_t146  	 4     	 949   	 Titles, or, What Is It Called?                                                                                              	 302
+e04_t148 	 e04        	 e04_t146  	 4     	 950   	 Editions, or, Which Version Is It?                                                                                          	 304
+e04_t149 	 e04        	 e04_t146  	 4     	 951   	 Dissemination Information, or, Where Did It Come From and When?                                                             	 305
+e04_t150 	 e04        	 e04_t146  	 4     	 952   	 Physical Description, or, What Does It Look Like?                                                                           	 307
+e04_t151 	 e04        	 e04_t146  	 4     	 953   	 Creators, or, Who Is Responsible for It?                                                                                    	 308
+e04_t152 	 e04        	 e04_t146  	 4     	 954   	 Other Common Characteristics                                                                                                	 310
+e04_t153 	 e04        	 e04_t139  	 2     	 955   	 Creation of Metadata Descriptions                                                                                           	 310
+e04_t154 	 e04        	 e04_t153  	 3     	 956   	 Bibliographic and General Metadata Schemas                                                                                  	 312
+e04_t155 	 e04        	 e04_t154  	 4     	 957   	 RDA: Resource Description & Access                                                                                          	 314
+e04_t156 	 e04        	 e04_t154  	 4     	 958   	 International Standard Bibliographic Description (ISBD)                                                                     	 326
+e04_t157 	 e04        	 e04_t154  	 4     	 959   	 Anglo-American Cataloguing Rules, Second Edition (AACR2)                                                                    	 331
+e04_t158 	 e04        	 e04_t154  	 4     	 960   	 The Dublin Core (DC)                                                                                                        	 331
+e04_t159 	 e04        	 e04_t154  	 4     	 961   	 Metadata Object Description Schema (MODS)                                                                                   	 337
+e04_t160 	 e04        	 e04_t153  	 3     	 962   	 Archives Metadata Standards                                                                                                 	 341
+e04_t161 	 e04        	 e04_t160  	 4     	 963   	 General International Standard Archival Description (ISAD(G))                                                               	 341
+e04_t162 	 e04        	 e04_t160  	 4     	 964   	 Describing Archives: A Content Standard (DACS)                                                                              	 343
+e04_t163 	 e04        	 e04_t160  	 4     	 965   	 Encoded Archival Description (EAD)                                                                                          	 346
+e04_t164 	 e04        	 e04_t153  	 3     	 966   	 Other Domain-Specific Metadata Schemas                                                                                      	 347
+e04_t165 	 e04        	 e04_t164  	 4     	 967   	 TEI (Text Encoding Initiative) Headers                                                                                      	 347
+e04_t166 	 e04        	 e04_t164  	 4     	 968   	 Cataloging Cultural Objects (CCO)                                                                                           	 348
+e04_t167 	 e04        	 e04_t164  	 4     	 969   	 VRA (Visual Resources Association) Core                                                                                     	 351
+e04_t168 	 e04        	 e04_t164  	 4     	 970   	 Categories for the Description of Works of Art (CDWA)                                                                       	 353
+e04_t169 	 e04        	 e04_t164  	 4     	 971   	 ONIX (Online Information Exchange)                                                                                          	 355
+e04_t170 	 e04        	 e04_t139  	 2     	 972   	 Conclusion                                                                                                                  	 357
+e04_t171 	 e04        	 e04_t139  	 2     	 973   	 Notes                                                                                                                       	 359
+e04_t172 	 e04        	 e04_t139  	 2     	 974   	 Suggested Readings                                                                                                          	 365
