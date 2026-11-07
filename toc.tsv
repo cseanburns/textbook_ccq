@@ -824,3 +824,25 @@ e03_t311 	 e03        	 e03_t307  	 2     	 817   	 Notes                       
 e03_t312 	 e03        	           	 1     	 818   	 Glossary                                                                                                                    	 441
 e03_t313 	 e03        	           	 1     	 819   	 Selected Bibliography                                                                                                       	 479
 e03_t314 	 e03        	           	 1     	 820   	 Index                                                                                                                       	 499
+e04_t001 	 e04        	           	 1     	 821   	 Organization of Recorded Information                                                                                        	 1
+e04_t002 	 e04        	 e04_t001  	 2     	 822   	 The Need to Organize                                                                                                        	 2
+e04_t003 	 e04        	 e04_t001  	 2     	 823   	 The Nature of Information                                                                                                   	 5
+e04_t004 	 e04        	 e04_t003  	 3     	 824   	 The Nature of the Organization of Recorded Information                                                                      	 6
+e04_t005 	 e04        	 e04_t001  	 2     	 825   	 Organization of Information in Different Contexts                                                                           	 12
+e04_t006 	 e04        	 e04_t005  	 3     	 826   	 Libraries                                                                                                                   	 12
+e04_t007 	 e04        	 e04_t005  	 3     	 827   	 Archives                                                                                                                    	 20
+e04_t008 	 e04        	 e04_t005  	 3     	 828   	 Museums (Art and Object Collections)                                                                                        	 22
+e04_t009 	 e04        	 e04_t005  	 3     	 829   	 Online Settings                                                                                                             	 25
+e04_t010 	 e04        	 e04_t009  	 4     	 830   	 The Internet                                                                                                                	 25
+e04_t011 	 e04        	 e04_t009  	 4     	 831   	 Semantic Web and Linked Data                                                                                                	 28
+e04_t012 	 e04        	 e04_t009  	 4     	 832   	 Digital Collections                                                                                                         	 36
+e04_t013 	 e04        	 e04_t009  	 4     	 833   	 Information Architecture                                                                                                    	 40
+e04_t014 	 e04        	 e04_t005  	 3     	 834   	 Indexing and Abstracting                                                                                                    	 43
+e04_t015 	 e04        	 e04_t014  	 4     	 835   	 Indexing                                                                                                                    	 43
+e04_t016 	 e04        	 e04_t014  	 4     	 836   	 Abstracting                                                                                                                 	 45
+e04_t017 	 e04        	 e04_t005  	 3     	 837   	 Records Management                                                                                                          	 46
+e04_t018 	 e04        	 e04_t005  	 3     	 838   	 Personal Information Management                                                                                             	 48
+e04_t019 	 e04        	 e04_t005  	 3     	 839   	 Knowledge Management                                                                                                        	 49
+e04_t020 	 e04        	 e04_t001  	 2     	 840   	 Conclusion                                                                                                                  	 52
+e04_t021 	 e04        	 e04_t001  	 2     	 841   	 Notes                                                                                                                       	 55
+e04_t022 	 e04        	 e04_t001  	 2     	 842   	 Suggested Readings                                                                                                          	 62
