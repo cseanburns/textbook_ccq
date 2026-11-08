@@ -1142,3 +1142,33 @@ e04_t314 	 e04        	           	 1     	 1117  	 Appendix E: BIBFRAME 2.0 Rec
 e04_t315 	 e04        	           	 1     	 1118  	 Glossary                                                                                                                    	 617
 e04_t316 	 e04        	           	 1     	 1119  	 Selected Bibliography                                                                                                       	 675
 e04_t317 	 e04        	           	 1     	 1120  	 Index                                                                                                                       	 697
+e05_t001 	 e05        	           	 1     	 1121  	 Organization of Recorded Information                                                                                        	 1
+e05_t002 	 e05        	 e05_t001  	 2     	 1122  	 The Need to Organize                                                                                                        	 2
+e05_t003 	 e05        	 e05_t001  	 2     	 1123  	 The Nature of Information                                                                                                   	 5
+e05_t004 	 e05        	 e05_t003  	 3     	 1124  	 The Nature of Information Organization                                                                                      	 7
+e05_t005 	 e05        	 e05_t001  	 2     	 1125  	 Organization of Information in Different Contexts                                                                           	 11
+e05_t006 	 e05        	 e05_t005  	 3     	 1126  	 Libraries                                                                                                                   	 11
+e05_t007 	 e05        	 e05_t006  	 4     	 1127  	 Collections and Acquisitions                                                                                                	 12
+e05_t008 	 e05        	 e05_t006  	 4     	 1128  	 Cataloging                                                                                                                  	 13
+e05_t009 	 e05        	 e05_t006  	 4     	 1129  	 Physical Processing                                                                                                         	 15
+e05_t010 	 e05        	 e05_t006  	 4     	 1130  	 The Catalog                                                                                                                 	 15
+e05_t011 	 e05        	 e05_t005  	 3     	 1131  	 Archives                                                                                                                    	 16
+e05_t012 	 e05        	 e05_t005  	 3     	 1132  	 Museums                                                                                                                     	 18
+e05_t013 	 e05        	 e05_t005  	 3     	 1133  	 Online Settings and Contexts                                                                                                	 22
+e05_t014 	 e05        	 e05_t013  	 4     	 1134  	 The Internet and the Semantic Web                                                                                           	 23
+e05_t015 	 e05        	 e05_t013  	 4     	 1135  	 Digital Collections                                                                                                         	 27
+e05_t016 	 e05        	 e05_t013  	 4     	 1136  	 Information Architecture                                                                                                    	 29
+e05_t017 	 e05        	 e05_t005  	 3     	 1137  	 Indexing and Abstracting                                                                                                    	 31
+e05_t018 	 e05        	 e05_t017  	 4     	 1138  	 Indexing                                                                                                                    	 31
+e05_t019 	 e05        	 e05_t018  	 5     	 1139  	 Back-of-the-Book Indexing                                                                                                   	 31
+e05_t020 	 e05        	 e05_t018  	 5     	 1140  	 Database Indexing                                                                                                           	 32
+e05_t021 	 e05        	 e05_t018  	 5     	 1141  	 Periodical Indexing                                                                                                         	 32
+e05_t022 	 e05        	 e05_t018  	 5     	 1142  	 Web Indexing                                                                                                                	 33
+e05_t023 	 e05        	 e05_t017  	 4     	 1143  	 Abstracting                                                                                                                 	 34
+e05_t024 	 e05        	 e05_t005  	 3     	 1144  	 Records Management                                                                                                          	 35
+e05_t025 	 e05        	 e05_t005  	 3     	 1145  	 Personal Information Management                                                                                             	 37
+e05_t026 	 e05        	 e05_t005  	 3     	 1146  	 Knowledge Management                                                                                                        	 37
+e05_t027 	 e05        	 e05_t001  	 2     	 1147  	 Conclusion                                                                                                                  	 39
+e05_t028 	 e05        	 e05_t001  	 2     	 1148  	 Discussion Questions and Exercises                                                                                          	 41
+e05_t029 	 e05        	 e05_t001  	 2     	 1149  	 Suggested Readings                                                                                                          	 42
+e05_t030 	 e05        	 e05_t001  	 2     	 1150  	 Notes                                                                                                                       	 45
