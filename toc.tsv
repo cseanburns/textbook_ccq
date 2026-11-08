@@ -1219,3 +1219,33 @@ e05_t074 	 e05        	 e05_t053  	 2     	 1195  	 Conclusion                  
 e05_t075 	 e05        	 e05_t053  	 2     	 1196  	 Discussion Questions and Exercises                                                                                          	 130
 e05_t076 	 e05        	 e05_t053  	 2     	 1197  	 Suggested Readings                                                                                                          	 130
 e05_t077 	 e05        	 e05_t053  	 2     	 1198  	 Notes                                                                                                                       	 130
+e05_t078 	 e05        	           	 1     	 1199  	 Information Systems, Retrieval, and Other Technology Concerns                                                               	 133
+e05_t079 	 e05        	 e05_t078  	 2     	 1200  	 Systems and System Design                                                                                                   	 134
+e05_t080 	 e05        	 e05_t079  	 3     	 1201  	 What Is a System?                                                                                                           	 134
+e05_t081 	 e05        	 e05_t079  	 3     	 1202  	 System Design                                                                                                               	 134
+e05_t082 	 e05        	 e05_t079  	 3     	 1203  	 Databases and Query Languages                                                                                               	 136
+e05_t083 	 e05        	 e05_t079  	 3     	 1204  	 Retrieval Models                                                                                                            	 138
+e05_t084 	 e05        	 e05_t079  	 3     	 1205  	 Searching Information Systems                                                                                               	 138
+e05_t085 	 e05        	 e05_t084  	 4     	 1206  	 Querying                                                                                                                    	 139
+e05_t086 	 e05        	 e05_t084  	 4     	 1207  	 Browsing                                                                                                                    	 140
+e05_t087 	 e05        	 e05_t084  	 4     	 1208  	 Federated Searching                                                                                                         	 141
+e05_t088 	 e05        	 e05_t078  	 2     	 1209  	 Standardization Issues                                                                                                      	 143
+e05_t089 	 e05        	 e05_t088  	 3     	 1210  	 Display                                                                                                                     	 144
+e05_t090 	 e05        	 e05_t089  	 4     	 1211  	 Display of Retrieved Results                                                                                                	 144
+e05_t091 	 e05        	 e05_t089  	 4     	 1212  	 Display of Records                                                                                                          	 146
+e05_t092 	 e05        	 e05_t088  	 3     	 1213  	 Basic Search Queries                                                                                                        	 147
+e05_t093 	 e05        	 e05_t088  	 3     	 1214  	 Initial Arcticles                                                                                                           	 149
+e05_t094 	 e05        	 e05_t088  	 3     	 1215  	 Truncation, Boolean Operators, and Proximity                                                                                	 149
+e05_t095 	 e05        	 e05_t088  	 3     	 1216  	 Punctuation                                                                                                                 	 150
+e05_t096 	 e05        	 e05_t088  	 3     	 1217  	 Authority Control Integration                                                                                               	 151
+e05_t097 	 e05        	 e05_t088  	 3     	 1218  	 The Z30.50 Communication Protocol                                                                                           	 154
+e05_t098 	 e05        	 e05_t078  	 2     	 1219  	 Systems Used in the LIS Professions                                                                                         	 155
+e05_t099 	 e05        	 e05_t098  	 3     	 1220  	 Bibliographic Networks                                                                                                      	 155
+e05_t100 	 e05        	 e05_t098  	 3     	 1221  	 Resource Management Systems                                                                                                 	 155
+e05_t101 	 e05        	 e05_t100  	 4     	 1222  	 Integrated Library Systems or Library Service Platforms?                                                                    	 156
+e05_t102 	 e05        	 e05_t100  	 4     	 1223  	 Developments in Resource Management Systems                                                                                 	 157
+e05_t103 	 e05        	 e05_t098  	 3     	 1224  	 Systems in Archives and Museums                                                                                             	 159
+e05_t104 	 e05        	 e05_t078  	 2     	 1225  	 Conclusion                                                                                                                  	 160
+e05_t105 	 e05        	 e05_t078  	 2     	 1226  	 Discussion Questions and Exercises                                                                                          	 162
+e05_t106 	 e05        	 e05_t078  	 2     	 1227  	 Suggested Readings                                                                                                          	 162
+e05_t107 	 e05        	 e05_t078  	 2     	 1228  	 Notes                                                                                                                       	 163
