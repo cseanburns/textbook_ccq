@@ -1249,3 +1249,24 @@ e05_t104 	 e05        	 e05_t078  	 2     	 1225  	 Conclusion                  
 e05_t105 	 e05        	 e05_t078  	 2     	 1226  	 Discussion Questions and Exercises                                                                                          	 162
 e05_t106 	 e05        	 e05_t078  	 2     	 1227  	 Suggested Readings                                                                                                          	 162
 e05_t107 	 e05        	 e05_t078  	 2     	 1228  	 Notes                                                                                                                       	 163
+e05_t108 	 e05        	           	 1     	 1229  	 Encoding Standards                                                                                                          	 167
+e05_t109 	 e05        	 e05_t108  	 2     	 1230  	 Introduction to Encoding                                                                                                    	 167
+e05_t110 	 e05        	 e05_t108  	 2     	 1231  	 Encoding Records                                                                                                            	 169
+e05_t111 	 e05        	 e05_t108  	 2     	 1232  	 MARC (Machine-Readable Cataloging)                                                                                          	 170
+e05_t112 	 e05        	 e05_t111  	 3     	 1233  	 MARC 21                                                                                                                     	 170
+e05_t113 	 e05        	 e05_t112  	 4     	 1234  	 Components of MARC Records                                                                                                  	 171
+e05_t114 	 e05        	 e05_t112  	 4     	 1235  	 Components of MARC Fields                                                                                                   	 173
+e05_t115 	 e05        	 e05_t111  	 3     	 1236  	 UNIMARC                                                                                                                     	 180
+e05_t116 	 e05        	 e05_t111  	 3     	 1237  	 The Future of MARC                                                                                                          	 180
+e05_t117 	 e05        	 e05_t108  	 2     	 1238  	 Markup Languages                                                                                                            	 181
+e05_t118 	 e05        	 e05_t117  	 3     	 1239  	 SGML (Standard Generalized Markup Language)                                                                                 	 181
+e05_t119 	 e05        	 e05_t117  	 3     	 1240  	 HTML (Hypertext Markup Language)                                                                                            	 183
+e05_t120 	 e05        	 e05_t117  	 3     	 1241  	 XML (Extensible Markup Language)                                                                                            	 186
+e05_t121 	 e05        	 e05_t120  	 4     	 1242  	 TEI (Text Encoding Initiative)                                                                                              	 188
+e05_t122 	 e05        	 e05_t120  	 4     	 1243  	 EAD (Encoded Archival Description)                                                                                          	 191
+e05_t123 	 e05        	 e05_t120  	 4     	 1244  	 MARCXML                                                                                                                     	 192
+e05_t124 	 e05        	 e05_t108  	 2     	 1245  	 BIBFRAME: A Future Standard?                                                                                                	 194
+e05_t125 	 e05        	 e05_t108  	 2     	 1246  	 Conclusion                                                                                                                  	 197
+e05_t126 	 e05        	 e05_t108  	 2     	 1247  	 Discussion Questions and Exercises                                                                                          	 199
+e05_t127 	 e05        	 e05_t108  	 2     	 1248  	 Suggested Readings                                                                                                          	 199
+e05_t127 	 e05        	 e05_t108  	 2     	 1249  	 Notes                                                                                                                       	 199
