@@ -1378,3 +1378,26 @@ e05_t233 	 e05        	 e05_t210  	 2     	 1352  	 Conclusion                  
 e05_t234 	 e05        	 e05_t210  	 2     	 1353  	 Discussion Questions and Exercises                                                                                          	 359
 e05_t235 	 e05        	 e05_t210  	 2     	 1354  	 Suggested Readings                                                                                                          	 360
 e05_t236 	 e05        	 e05_t210  	 2     	 1355  	 Notes                                                                                                                       	 360
+e05_t237 	 e05        	           	 1     	 1356  	 Authority Control                                                                                                           	 365
+e05_t238 	 e05        	 e05_t237  	 2     	 1357  	 Authority Control                                                                                                           	 365
+e05_t239 	 e05        	 e05_t238  	 3     	 1358  	 Authority Control of Names                                                                                                  	 366
+e05_t240 	 e05        	 e05_t238  	 3     	 1359  	 Authority Control of Works and Expressions                                                                                  	 369
+e05_t241 	 e05        	 e05_t238  	 3     	 1360  	 Authority Work                                                                                                              	 370
+e05_t242 	 e05        	 e05_t238  	 3     	 1361  	 Authority Files                                                                                                             	 373
+e05_t243 	 e05        	 e05_t238  	 3     	 1362  	 International Authority Control Efforts                                                                                     	 377
+e05_t244 	 e05        	 e05_t237  	 2     	 1363  	 Bibliographic Standards for Authority Control                                                                               	 377
+e05_t245 	 e05        	 e05_t244  	 3     	 1364  	 IFLA's Library Reference Model (LRM) and Its Presursors                                                                     	 378
+e05_t246 	 e05        	 e05_t245  	 4     	 1365  	 Functional Requirements for Bibliographic Records (FRBR)                                                                    	 378
+e05_t247 	 e05        	 e05_t245  	 4     	 1366  	 Functional Requirements for Authority Files (FRAD)                                                                          	 379
+e05_t248 	 e05        	 e05_t245  	 4     	 1367  	 IFLA's Library Reference Model (LRM)                                                                                        	 380
+e05_t248 	 e05        	 e05_t244  	 3     	 1368  	 IFLA's Statement of International Cataloguing Principles (ICP)                                                              	 382
+e05_t249 	 e05        	 e05_t244  	 3     	 1369  	 RDA: Resource Description & Access (2020)                                                                                   	 383
+e05_t250 	 e05        	 e05_t249  	 4     	 1370  	 Nomens and Appellations                                                                                                     	 384
+e05_t251 	 e05        	 e05_t249  	 4     	 1371  	 Describing Agents                                                                                                           	 386
+e05_t252 	 e05        	 e05_t251  	 5     	 1372  	 Persons: Appellation Elements                                                                                               	 387
+e05_t253 	 e05        	 e05_t251  	 5     	 1373  	 Persons: Relationship Elements                                                                                              	 388
+e05_t254 	 e05        	 e05_t251  	 5     	 1374  	 Persons: Attribute Elements                                                                                                 	 389
+e05_t255 	 e05        	 e05_t249  	 4     	 1375  	 Describing Works and Expressions                                                                                            	 390
+e05_t256 	 e05        	 e05_t255  	 5     	 1376  	 Works and Expressions: Appellation Elements                                                                                 	 391
+e05_t257 	 e05        	 e05_t255  	 5     	 1377  	 Works and Expressions: Relationship Elements                                                                                	 392
+e05_t258 	 e05        	 e05_t255  	 5     	 1378  	 Works and Expressions: Attribute Elements                                                                                   	 393
