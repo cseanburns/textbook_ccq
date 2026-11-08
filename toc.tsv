@@ -1351,3 +1351,30 @@ e05_t206 	 e05        	 e05_t179  	 2     	 1325  	 Conclusion                  
 e05_t207 	 e05        	 e05_t179  	 2     	 1326  	 Discussion Questions and Exercises                                                                                          	 302
 e05_t208 	 e05        	 e05_t179  	 2     	 1327  	 Suggested Readings                                                                                                          	 302
 e05_t209 	 e05        	 e05_t179  	 2     	 1328  	 Notes                                                                                                                       	 303
+e05_t210 	 e05        	           	 1     	 1329  	 Standards for Description and Access                                                                                        	 305
+e05_t211 	 e05        	 e05_t210  	 2     	 1330  	 Bibliographic and General Metadata Standards                                                                                	 305
+e05_t212 	 e05        	 e05_t211  	 3     	 1331  	 RDA: Resource Description & Access (2020)                                                                                   	 306
+e05_t213 	 e05        	 e05_t212  	 4     	 1332  	 Entities                                                                                                                    	 308
+e05_t214 	 e05        	 e05_t212  	 4     	 1333  	 Elements                                                                                                                    	 309
+e05_t215 	 e05        	 e05_t212  	 4     	 1334  	 Data Recording Methods                                                                                                      	 311
+e05_t216 	 e05        	 e05_t212  	 4     	 1335  	 Conditions and Options                                                                                                      	 313
+e05_t217 	 e05        	 e05_t212  	 4     	 1336  	 Levels of Description                                                                                                       	 315
+e05_t218 	 e05        	 e05_t212  	 4     	 1337  	 Supplementary Materials and Implementation Considerations                                                                   	 315
+e05_t219 	 e05        	 e05_t211  	 3     	 1338  	 RDA: Resource Description & Access (2010)                                                                                   	 321
+e05_t220 	 e05        	 e05_t211  	 3     	 1339  	 International Standard Bibliographic Description (ISBD)                                                                     	 329
+e05_t221 	 e05        	 e05_t211  	 3     	 1340  	 Anglo-American Cataloguing Rules, Second Edition (AACR2)                                                                    	 333
+e05_t222 	 e05        	 e05_t211  	 3     	 1341  	 The Dublin Core (DC)                                                                                                        	 336
+e05_t223 	 e05        	 e05_t211  	 3     	 1342  	 Metadata Object Description Schema (MODS)                                                                                   	 339
+e05_t224 	 e05        	 e05_t210  	 2     	 1343  	 Archives Metadata Standards                                                                                                 	 342
+e05_t225 	 e05        	 e05_t224  	 3     	 1344  	 General International Standard Archival Description (ISAD(G))                                                               	 342
+e05_t226 	 e05        	 e05_t224  	 3     	 1345  	 Describing Archives: A Content Standard (DACS)                                                                              	 345
+e05_t227 	 e05        	 e05_t210  	 2     	 1346  	 Other Domain-Specific Metadata Schemas                                                                                      	 347
+e05_t228 	 e05        	 e05_t227  	 3     	 1347  	 Cataloging Cultural Objects (CCO)                                                                                           	 347
+e05_t229 	 e05        	 e05_t227  	 3     	 1348  	 VRA Core                                                                                                                    	 348
+e05_t230 	 e05        	 e05_t227  	 3     	 1349  	 Categories for the Description of Works of Art (CDWA)                                                                       	 350
+e05_t231 	 e05        	 e05_t227  	 3     	 1350  	 ONIX (Online Information Exchange)                                                                                          	 351
+e05_t232 	 e05        	 e05_t227  	 3     	 1351  	 Index and Bibliography Records                                                                                              	 356
+e05_t233 	 e05        	 e05_t210  	 2     	 1352  	 Conclusion                                                                                                                  	 357
+e05_t234 	 e05        	 e05_t210  	 2     	 1353  	 Discussion Questions and Exercises                                                                                          	 359
+e05_t235 	 e05        	 e05_t210  	 2     	 1354  	 Suggested Readings                                                                                                          	 360
+e05_t236 	 e05        	 e05_t210  	 2     	 1355  	 Notes                                                                                                                       	 360
