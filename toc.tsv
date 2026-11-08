@@ -1293,3 +1293,30 @@ e05_t148 	 e05        	 e05_t129  	 2     	 1268  	 Conclusion                  
 e05_t149 	 e05        	 e05_t129  	 2     	 1269  	 Discussion Questions and Exercises                                                                                          	 223
 e05_t150 	 e05        	 e05_t129  	 2     	 1270  	 Suggested Readings                                                                                                          	 223
 e05_t151 	 e05        	 e05_t129  	 2     	 1271  	 Notes                                                                                                                       	 223
+e05_t152 	 e05        	           	 1     	 1272  	 Conceptual Models                                                                                                           	 225
+e05_t153 	 e05        	 e05_t152  	 2     	 1273  	 What is a Model?                                                                                                            	 225
+e05_t154 	 e05        	 e05_t152  	 2     	 1274  	 Entity-Relationship Models                                                                                                  	 226
+e05_t155 	 e05        	 e05_t152  	 2     	 1275  	 Specific Conceptual Models                                                                                                  	 227
+e05_t156 	 e05        	 e05_t155  	 3     	 1276  	 Libraries: IFLA's Library Reference Model (LRM)                                                                             	 227
+e05_t157 	 e05        	 e05_t156  	 4     	 1277  	 History of LRM                                                                                                              	 227
+e05_t158 	 e05        	 e05_t156  	 4     	 1278  	 User Tasks                                                                                                                  	 228
+e05_t159 	 e05        	 e05_t156  	 4     	 1279  	 Entities                                                                                                                    	 230
+e05_t160 	 e05        	 e05_t159  	 5     	 1280  	 Resource Entities (WEMI)                                                                                                    	 232
+e05_t161 	 e05        	 e05_t159  	 5     	 1281  	 Agent Entities                                                                                                              	 233
+e05_t162 	 e05        	 e05_t159  	 5     	 1282  	 Other Entities                                                                                                              	 234
+e05_t163 	 e05        	 e05_t156  	 4     	 1283  	 Attributes and Relationships                                                                                                	 236
+e05_t164 	 e05        	 e05_t163  	 5     	 1284  	 Attributes                                                                                                                  	 236
+e05_t165 	 e05        	 e05_t155  	 3     	 1285  	 Archives: Records in Contexts (RiC)                                                                                         	 241
+e05_t166 	 e05        	 e05_t165  	 4     	 1286  	 Entities                                                                                                                    	 243
+e05_t167 	 e05        	 e05_t165  	 4     	 1287  	 Attributes                                                                                                                  	 244
+e05_t168 	 e05        	 e05_t165  	 4     	 1288  	 Relationships                                                                                                               	 246
+e05_t169 	 e05        	 e05_t155  	 3     	 1289  	 Museums: CIDOC Conceptual Reference Model (CRM)                                                                             	 248
+e05_t170 	 e05        	 e05_t155  	 3     	 1290  	 The Semantic Web and Linked Data                                                                                            	 250
+e05_t171 	 e05        	 e05_t170  	 4     	 1291  	 Resource Description Framework (RDF)                                                                                        	 253
+e05_t172 	 e05        	 e05_t170  	 4     	 1292  	 Microdata                                                                                                                   	 259
+e05_t173 	 e05        	 e05_t170  	 4     	 1293  	 The Future of the Semantic Web                                                                                              	 260
+e05_t174 	 e05        	 e05_t155  	 3     	 1294  	 DCMI Abstract Model (DCAM)                                                                                                  	 261
+e05_t175 	 e05        	 e05_t152  	 2     	 1295  	 Conclusion                                                                                                                  	 262
+e05_t176 	 e05        	 e05_t152  	 2     	 1295  	 Discussion Questions and Exercises                                                                                          	 264
+e05_t177 	 e05        	 e05_t152  	 2     	 1296  	 Suggested Readings                                                                                                          	 264
+e05_t178 	 e05        	 e05_t152  	 2     	 1297  	 Notes                                                                                                                       	 265
