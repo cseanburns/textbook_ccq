@@ -1320,3 +1320,34 @@ e05_t175 	 e05        	 e05_t152  	 2     	 1295  	 Conclusion                  
 e05_t176 	 e05        	 e05_t152  	 2     	 1295  	 Discussion Questions and Exercises                                                                                          	 264
 e05_t177 	 e05        	 e05_t152  	 2     	 1296  	 Suggested Readings                                                                                                          	 264
 e05_t178 	 e05        	 e05_t152  	 2     	 1297  	 Notes                                                                                                                       	 265
+e05_t179 	 e05        	           	 1     	 1298  	 Description and Access                                                                                                      	 259
+e05_t180 	 e05        	 e05_t179  	 2     	 1299  	 Creation of Metadata Descriptions                                                                                           	 270
+e05_t181 	 e05        	 e05_t179  	 2     	 1300  	 Principles of Description and Access                                                                                        	 271
+e05_t182 	 e05        	 e05_t181  	 3     	 1301  	 IFLA's Statement of International Cataloguing Principles (ICP)                                                              	 271
+e05_t183 	 e05        	 e05_t181  	 3     	 1302  	 General International Standard Archival Description (ISA(G))                                                                	 273
+e05_t184 	 e05        	 e05_t181  	 3     	 1303  	 Describing Archives: A Content Standard (DACS)                                                                              	 273
+e05_t185 	 e05        	 e05_t181  	 3     	 1304  	 Cataloging Cultural Objects (CCO)                                                                                           	 275
+e05_t186 	 e05        	 e05_t181  	 3     	 1305  	 Cataloguing Code of Ethics                                                                                                  	 276
+e05_t187 	 e05        	 e05_t179  	 2     	 1306  	 Some Preliminary Considerations                                                                                             	 277
+e05_t188 	 e05        	 e05_t187  	 3     	 1307  	 Resource Types                                                                                                              	 277
+e05_t189 	 e05        	 e05_t187  	 3     	 1308  	 Resource Entities from LRM                                                                                                  	 278
+e05_t190 	 e05        	 e05_t187  	 3     	 1309  	 Mode of Issuance                                                                                                            	 279
+e05_t191 	 e05        	 e05_t187  	 3     	 1310  	 Level of Description                                                                                                        	 282
+e05_t192 	 e05        	 e05_t187  	 3     	 1311  	 Sources                                                                                                                     	 283
+e05_t193 	 e05        	 e05_t187  	 3     	 1312  	 Relationships                                                                                                               	 285
+e05_t194 	 e05        	 e05_t179  	 2     	 1313  	 Access                                                                                                                      	 285
+e05_t195 	 e05        	 e05_t194  	 3     	 1314  	 Types of Access Points                                                                                                      	 287
+e05_t196 	 e05        	 e05_t194  	 3     	 1315  	 Relationsips between Agents and Resources                                                                                   	 288
+e05_t197 	 e05        	 e05_t194  	 3     	 1316  	 Relationships between Resources                                                                                             	 288
+e05_t198 	 e05        	 e05_t194  	 3     	 1317  	 Describing Relationships                                                                                                    	 290
+e05_t199 	 e05        	 e05_t179  	 2     	 1318  	 Common Attributes across Resource Types                                                                                     	 293
+e05_t200 	 e05        	 e05_t199  	 3     	 1319  	 Title, or, What Is It Called?                                                                                               	 293
+e05_t201 	 e05        	 e05_t199  	 3     	 1320  	 Edition, or, Which Version Is It?                                                                                           	 294
+e05_t202 	 e05        	 e05_t199  	 3     	 1321  	 Dissemination Information, or, Where Did It Come from and When?                                                             	 295
+e05_t203 	 e05        	 e05_t199  	 3     	 1322  	 Physical Description, or, What Does It Look Like?                                                                           	 297
+e05_t204 	 e05        	 e05_t199  	 3     	 1323  	 Creator, or, Who Is Responsible for It?                                                                                     	 297
+e05_t205 	 e05        	 e05_t199  	 3     	 1324  	 Other Common Characteristics                                                                                                	 299
+e05_t206 	 e05        	 e05_t179  	 2     	 1325  	 Conclusion                                                                                                                  	 299
+e05_t207 	 e05        	 e05_t179  	 2     	 1326  	 Discussion Questions and Exercises                                                                                          	 302
+e05_t208 	 e05        	 e05_t179  	 2     	 1327  	 Suggested Readings                                                                                                          	 302
+e05_t209 	 e05        	 e05_t179  	 2     	 1328  	 Notes                                                                                                                       	 303
