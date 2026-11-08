@@ -1269,4 +1269,27 @@ e05_t124 	 e05        	 e05_t108  	 2     	 1245  	 BIBFRAME: A Future Standard?
 e05_t125 	 e05        	 e05_t108  	 2     	 1246  	 Conclusion                                                                                                                  	 197
 e05_t126 	 e05        	 e05_t108  	 2     	 1247  	 Discussion Questions and Exercises                                                                                          	 199
 e05_t127 	 e05        	 e05_t108  	 2     	 1248  	 Suggested Readings                                                                                                          	 199
-e05_t127 	 e05        	 e05_t108  	 2     	 1249  	 Notes                                                                                                                       	 199
+e05_t128 	 e05        	 e05_t108  	 2     	 1249  	 Notes                                                                                                                       	 199
+e05_t129 	 e05        	           	 1     	 1250  	 Introduction to Metadata                                                                                                    	 203
+e05_t130 	 e05        	 e05_t129  	 2     	 1251  	 Metadata? What's That?                                                                                                      	 203
+e05_t131 	 e05        	 e05_t129  	 2     	 1252  	 The Basics of Metadata                                                                                                      	 205
+e05_t132 	 e05        	 e05_t129  	 2     	 1253  	 Metadata Schemas                                                                                                            	 208
+e05_t133 	 e05        	 e05_t129  	 2     	 1254  	 Metadata Characteristics                                                                                                    	 209
+e05_t134 	 e05        	 e05_t129  	 2     	 1255  	 Categories of Metadata                                                                                                      	 210
+e05_t135 	 e05        	 e05_t134  	 3     	 1256  	 Descriptive Metadata                                                                                                        	 211
+e05_t136 	 e05        	 e05_t134  	 3     	 1257  	 Administrative Metadata                                                                                                     	 211
+e05_t137 	 e05        	 e05_t136  	 4     	 1258  	 Technical Metadata                                                                                                          	 213
+e05_t138 	 e05        	 e05_t136  	 4     	 1259  	 Preservation Metadata                                                                                                       	 214
+e05_t139 	 e05        	 e05_t136  	 4     	 1260  	 Rights and Access Metadata                                                                                                  	 214
+e05_t140 	 e05        	 e05_t136  	 4     	 1261  	 Meta-Metadata                                                                                                               	 215
+e05_t141 	 e05        	 e05_t134  	 3     	 1262  	 Structural Metadata                                                                                                         	 216
+e05_t142 	 e05        	 e05_t141  	 4     	 1263  	 METS (Metadata Encoding & Transmission Standard)                                                                            	 217
+e05_t143 	 e05        	 e05_t129  	 2     	 1263  	 Metadata Management Tools                                                                                                   	 218
+e05_t144 	 e05        	 e05_t143  	 3     	 1264  	 Application Profiles                                                                                                        	 218
+e05_t145 	 e05        	 e05_t143  	 3     	 1265  	 Metadata Registries                                                                                                         	 219
+e05_t146 	 e05        	 e05_t143  	 3     	 1266  	 Crosswalks                                                                                                                  	 220
+e05_t147 	 e05        	 e05_t143  	 3     	 1267  	 Other Tools                                                                                                                 	 221
+e05_t148 	 e05        	 e05_t129  	 2     	 1268  	 Conclusion                                                                                                                  	 221
+e05_t149 	 e05        	 e05_t129  	 2     	 1269  	 Discussion Questions and Exercises                                                                                          	 223
+e05_t150 	 e05        	 e05_t129  	 2     	 1270  	 Suggested Readings                                                                                                          	 223
+e05_t151 	 e05        	 e05_t129  	 2     	 1271  	 Notes                                                                                                                       	 223
