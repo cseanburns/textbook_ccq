@@ -16,7 +16,6 @@ The `toc.tsv` file contains the following fields:
 - level: Depth within the hierarchy
 - order: The entry's position in the TOC
 - heading: The exact heading, transcribed verbatim
-- section_number: The printed chapter or section number
 - page: The printed page number
 - notes: Transcription notes, including uncertainties
 
