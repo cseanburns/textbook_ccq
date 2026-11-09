@@ -1401,3 +1401,25 @@ e05_t255 	 e05        	 e05_t249  	 4     	 1375  	 Describing Works and Express
 e05_t256 	 e05        	 e05_t255  	 5     	 1376  	 Works and Expressions: Appellation Elements                                                                                 	 391
 e05_t257 	 e05        	 e05_t255  	 5     	 1377  	 Works and Expressions: Relationship Elements                                                                                	 392
 e05_t258 	 e05        	 e05_t255  	 5     	 1378  	 Works and Expressions: Attribute Elements                                                                                   	 393
+e05_t259 	 e05        	 e05_t244  	 3     	 1379  	 RDA: Resource & Description & Access (2010)                                                                                 	 394
+e05_t260 	 e05        	 e05_t259  	 4     	 1380  	 Describing and Establishing Access Points for Agents                                                                        	 395
+e05_t261 	 e05        	 e05_t260  	 5     	 1381  	 Describing Persons: Names                                                                                                   	 395
+e05_t262 	 e05        	 e05_t260  	 5     	 1382  	 Creating Access Points for Persons                                                                                          	 396
+e05_t263 	 e05        	 e05_t260  	 5     	 1383  	 Other Attributes for Describing Persons                                                                                     	 398
+e05_t264 	 e05        	 e05_t259  	 4     	 1384  	 Describing and Creating Access Points for Works and Expressions                                                             	 399
+e05_t265 	 e05        	 e05_t259  	 4     	 1385  	 Describing Relationships                                                                                                    	 402
+e05_t266 	 e05        	 e05_t244  	 3     	 1386  	 Anglo-American Cataloguing Rules, Second Edition (AACR2)                                                                    	 405
+e05_t267 	 e05        	 e05_t244  	 3     	 1387  	 Metadata Authority Description Schema (MADS)                                                                                	 407
+e05_t268 	 e05        	 e05_t237  	 2     	 1388  	 Standards for Archives                                                                                                      	 408
+e05_t269 	 e05        	 e05_t268  	 3     	 1389  	 International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR(CPF))                   	 409
+e05_t270 	 e05        	 e05_t268  	 3     	 1390  	 Describing Archives: A Content Standard (DACS)                                                                              	 410
+e05_t271 	 e05        	 e05_t268  	 3     	 1391  	 Encoded Archival Context for Corporate Bodies, Persons, and Families (EAC-CPF)                                              	 410
+e05_t272 	 e05        	 e05_t237  	 2     	 1392  	 Standards for Art and Museums                                                                                               	 411
+e05_t273 	 e05        	 e05_t272  	 3     	 1393  	 Cataloging Cultural Objects (CCO)                                                                                           	 412
+e05_t274 	 e05        	 e05_t272  	 3     	 1394  	 Categories for the Description of Works of Art (CDWA)                                                                       	 415
+e05_t275 	 e05        	 e05_t272  	 3     	 1395  	 VRA Core                                                                                                                    	 416
+e05_t276 	 e05        	 e05_t237  	 2     	 1396  	 Standards and Projects in Online Settings                                                                                   	 417
+e05_t277 	 e05        	 e05_t237  	 2     	 1397  	 Conclusion                                                                                                                  	 418
+e05_t278 	 e05        	 e05_t237  	 2     	 1398  	 Discussion Questions and Exercises                                                                                          	 420
+e05_t279 	 e05        	 e05_t237  	 2     	 1399  	 Suggested Readings                                                                                                          	 421
+e05_t280 	 e05        	 e05_t237  	 2     	 1400  	 Notes                                                                                                                       	 422
