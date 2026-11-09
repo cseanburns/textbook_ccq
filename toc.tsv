@@ -1464,3 +1464,55 @@ e05_t318 	 e05        	 e05_t281  	 2     	 1439  	 Conclusion                  
 e05_t319 	 e05        	 e05_t281  	 2     	 1440  	 Discussion Questions and Excercises                                                                                         	 452
 e05_t320 	 e05        	 e05_t281  	 2     	 1441  	 Suggested Readings                                                                                                          	 452
 e05_t321 	 e05        	 e05_t281  	 2     	 1442  	 Notes                                                                                                                       	 453
+e05_t322 	 e05        	           	 1     	 1443  	 Systems for Vocabulary Control                                                                                              	 455
+e05_t323 	 e05        	 e05_t322  	 2     	 1444  	 What are Controlled Vocabularies?                                                                                           	 456
+e05_t324 	 e05        	 e05_t322  	 2     	 1445  	 Types of Controlled Vocabularies                                                                                            	 458
+e05_t325 	 e05        	 e05_t324  	 3     	 1446  	 Simple Term Lists                                                                                                           	 458
+e05_t326 	 e05        	 e05_t324  	 3     	 1447  	 Synonym Rings                                                                                                               	 458
+e05_t327 	 e05        	 e05_t324  	 3     	 1448  	 Taxonomies                                                                                                                  	 459
+e05_t328 	 e05        	 e05_t324  	 3     	 1449  	 Thesauri and Subject Heading Lists                                                                                          	 460
+e05_t329 	 e05        	 e05_t322  	 2     	 1450  	 Relationships in Controlled Vocabularies                                                                                    	 461
+e05_t330 	 e05        	 e05_t329  	 3     	 1451  	 Equivalence Relationships                                                                                                   	 462
+e05_t331 	 e05        	 e05_t329  	 3     	 1452  	 Hierarchical Relationships                                                                                                  	 464
+e05_t332 	 e05        	 e05_t329  	 3     	 1453  	 Associative Relationships                                                                                                   	 465
+e05_t333 	 e05        	 e05_t329  	 3     	 1454  	 Displaying Relationships                                                                                                    	 465
+e05_t334 	 e05        	 e05_t329  	 3     	 1455  	 Lexical Relationships                                                                                                       	 466
+e05_t335 	 e05        	 e05_t322  	 2     	 1456  	 Controlled Vocabulary Challenges                                                                                            	 467
+e05_t336 	 e05        	 e05_t335  	 3     	 1457  	 Specific versus General Terms                                                                                               	 467
+e05_t337 	 e05        	 e05_t335  	 3     	 1458  	 Synonymous Concepts                                                                                                         	 468
+e05_t338 	 e05        	 e05_t335  	 3     	 1459  	 Inclusive Terms                                                                                                             	 468
+e05_t339 	 e05        	 e05_t335  	 3     	 1460  	 Word Form for One-Word Terms                                                                                                	 469
+e05_t340 	 e05        	 e05_t335  	 3     	 1461  	 Sequence and Form for Multi-word Terms and Phrases                                                                          	 470
+e05_t341 	 e05        	 e05_t335  	 3     	 1462  	 Compound Headings                                                                                                           	 470
+e05_t342 	 e05        	 e05_t335  	 3     	 1464  	 Homographs and Homophones                                                                                                   	 471
+e05_t343 	 e05        	 e05_t335  	 3     	 1465  	 Qualification of Terms                                                                                                      	 471
+e05_t344 	 e05        	 e05_t335  	 3     	 1466  	 Abbreviations, Acronyms, and Initialisms                                                                                    	 472
+e05_t345 	 e05        	 e05_t335  	 3     	 1467  	 Popular versus Technical Terms                                                                                              	 472
+e05_t346 	 e05        	 e05_t335  	 3     	 1468  	 Pre-Coordination versus Post-Coordination (Subdivision of Terms)                                                            	 473
+e05_t347 	 e05        	 e05_t322  	 2     	 1469  	 Principles for Creating Controlled Vocabularies                                                                             	 475
+e05_t348 	 e05        	 e05_t347  	 3     	 1470  	 Specificity                                                                                                                 	 475
+e05_t349 	 e05        	 e05_t347  	 3     	 1471  	 Literary Warrant                                                                                                            	 476
+e05_t350 	 e05        	 e05_t347  	 3     	 1472  	 Direct Entry                                                                                                                	 477
+e05_t351 	 e05        	 e05_t322  	 2     	 1473  	 Principles for Applying Vocabulary Terms                                                                                    	 477
+e05_t352 	 e05        	 e05_t351  	 3     	 1474  	 Specific Entry and Coextensive Entry                                                                                        	 478
+e05_t353 	 e05        	 e05_t351  	 3     	 1475  	 Number of Terms Assigned                                                                                                    	 478
+e05_t354 	 e05        	 e05_t351  	 3     	 1476  	 Concepts Not in the Controlled Vocabulary                                                                                   	 479
+e05_t355 	 e05        	 e05_t322  	 2     	 1477  	 Controlled Vocabulary Standards                                                                                             	 479
+e05_t356 	 e05        	 e05_t355  	 3     	 1478  	 Library of Congress Subject Headings (LCSH)                                                                                 	 479
+e05_t357 	 e05        	 e05_t355  	 3     	 1479  	 Sears List of Subject Headings (Sears)                                                                                      	 482
+e05_t358 	 e05        	 e05_t355  	 3     	 1480  	 Medical Subject Headings (MeSH)                                                                                             	 483
+e05_t359 	 e05        	 e05_t355  	 3     	 1481  	 Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT)                                             	 484
+e05_t360 	 e05        	 e05_t355  	 3     	 1482  	 Library of Congress Demographic Group Terms (LCDGT)                                                                         	 487
+e05_t361 	 e05        	 e05_t355  	 3     	 1483  	 Art & Architecture Thesaurus (AAT)                                                                                          	 488
+e05_t362 	 e05        	 e05_t355  	 3     	 1484  	 Thesaurus of ERIC Descriptors                                                                                               	 491
+e05_t363 	 e05        	 e05_t355  	 3     	 1485  	 Faceted Application of Subject Terminology (FAST)                                                                           	 492
+e05_t364 	 e05        	 e05_t355  	 3     	 1486  	 Homosaurus                                                                                                                  	 493
+e05_t365 	 e05        	 e05_t322  	 2     	 1487  	 Ontologies                                                                                                                  	 494
+e05_t366 	 e05        	 e05_t322  	 2     	 1488  	 Natural Language Approaches to Subjects                                                                                     	 498
+e05_t367 	 e05        	 e05_t366  	 3     	 1489  	 Keywords                                                                                                                    	 498
+e05_t368 	 e05        	 e05_t366  	 3     	 1490  	 Natural Language Processing                                                                                                 	 499
+e05_t369 	 e05        	 e05_t366  	 3     	 1491  	 Tagging and Folksonomies                                                                                                    	 501
+e05_t370 	 e05        	 e05_t322  	 2     	 1492  	 Conclusion                                                                                                                  	 505
+e05_t371 	 e05        	 e05_t322  	 2     	 1493  	 Discussion Questions and Exercises                                                                                          	 507
+e05_t372 	 e05        	 e05_t322  	 2     	 1494  	 Suggested Readings                                                                                                          	 507
+e05_t373 	 e05        	 e05_t322  	 2     	 1495  	 Notes                                                                                                                       	 508
