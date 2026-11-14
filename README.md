@@ -17,7 +17,13 @@ The `toc.tsv` file contains the following fields:
 - order: The entry's position in the TOC
 - heading: The exact heading, transcribed verbatim
 - page: The printed page number
-- notes: Transcription notes, including uncertainties
+- content_type: The type of section
+    - chapter: a chapter and its sections
+    - appendix: an appendix and its sections
+    - glossary
+    - bibliography
+    - index
+    - author_bio
 
 ### editions.tsv
 
