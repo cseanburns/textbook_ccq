@@ -4,23 +4,22 @@ e01_t002 	 e01        	 e01_t001  	 2     	 2     	 Is There a Basic Human Need 
 e01_t003 	 e01        	 e01_t001  	 2     	 3     	 Why Do We Need to Organize?                                                                                                 	 2
 e01_t004 	 e01        	 e01_t001  	 2     	 4     	 Why Do We Need to Organize Information?                                                                                     	 2
 e01_t005 	 e01        	 e01_t001  	 2     	 5     	 What Is Organization of Recorded Information?                                                                               	 2
-e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in                                                                        	 6
-e01_t007 	 e01        	 e01_t006  	 3     	 7     	 Different Environments                                                                                                      	 6
-e01_t008 	 e01        	 e01_t007  	 4     	 8     	 Libraries                                                                                                                   	 6
-e01_t009 	 e01        	 e01_t007  	 4     	 9     	 Archives                                                                                                                    	 8
-e01_t010 	 e01        	 e01_t007  	 4     	 10    	 Museums and Art Galleries                                                                                                   	 9
-e01_t010 	 e01        	 e01_t007  	 4     	 11    	 The Internet                                                                                                                	 11
-e01_t011 	 e01        	 e01_t007  	 4     	 12    	 Data Administration and Office Environments                                                                                 	 13
+e01_t006 	 e01        	 e01_t001  	 2     	 6     	 How is the Organization of Information Approached in Different Environments?                                                	 6
+e01_t008 	 e01        	 e01_t006  	 3     	 8     	 Libraries                                                                                                                   	 6
+e01_t009 	 e01        	 e01_t006  	 3     	 9     	 Archives                                                                                                                    	 8
+e01_t010 	 e01        	 e01_t006  	 3     	 10    	 Museums and Art Galleries                                                                                                   	 9
+e01_t010 	 e01        	 e01_t006  	 3     	 11    	 The Internet                                                                                                                	 11
+e01_t011 	 e01        	 e01_t006  	 3     	 12    	 Data Administration and Office Environments                                                                                 	 13
 e01_t012 	 e01        	 e01_t001  	 2     	 13    	 Conclusion                                                                                                                  	 14
 e01_t013 	 e01        	 e01_t001  	 2     	 14    	 Notes                                                                                                                       	 14
 e01_t014 	 e01        	 e01_t001  	 2     	 15    	 Suggested Readings                                                                                                          	 15
-e01_t015 	 e01        	 e01_t014  	 4     	 16    	 Organization in Information in Libraries                                                                                    	 15
-e01_t016 	 e01        	 e01_t014  	 4     	 17    	 Organization in Information in Archives/Manuscripts                                                                         	 15
-e01_t017 	 e01        	 e01_t014  	 4     	 18    	 Organization in Information in Museums/Art Galleries                                                                        	 15
-e01_t018 	 e01        	 e01_t014  	 4     	 19    	 Organization in Information in the Internet                                                                                 	 15
-e01_t019 	 e01        	 e01_t014  	 4     	 20    	 Organization in Information in Data Administration                                                                          	 16
-e01_t020 	 e01        	 e01_t019  	 5     	 21    	 Offices                                                                                                                     	 16
-e01_t021 	 e01        	 e01_t019  	 5     	 22    	 Data Modeling                                                                                                               	 16
+e01_t015 	 e01        	 e01_t014  	 3     	 16    	 Organization in Information in Libraries                                                                                    	 15
+e01_t016 	 e01        	 e01_t014  	 3     	 17    	 Organization in Information in Archives/Manuscripts                                                                         	 15
+e01_t017 	 e01        	 e01_t014  	 3     	 18    	 Organization in Information in Museums/Art Galleries                                                                        	 15
+e01_t018 	 e01        	 e01_t014  	 3     	 19    	 Organization in Information in the Internet                                                                                 	 15
+e01_t019 	 e01        	 e01_t014  	 3     	 20    	 Organization in Information in Data Administration                                                                          	 16
+e01_t020 	 e01        	 e01_t019  	 4     	 21    	 Offices                                                                                                                     	 16
+e01_t021 	 e01        	 e01_t019  	 4     	 22    	 Data Modeling                                                                                                               	 16
 e01_t022 	 e01        	           	 1     	 23    	 Retrieval Tools                                                                                                             	 17
 e01_t023 	 e01        	 e01_t022  	 2     	 24    	 Why Do We Need Retrieval Tools?                                                                                             	 17
 e01_t024 	 e01        	 e01_t022  	 2     	 25    	 What are the Basic Retrieval Tools, Their Formats, and Their Functions?                                                     	 18
@@ -418,7 +417,7 @@ e02_t193 	 e02        	 e02_t179  	 2     	 414   	 Translating Concepts into Cl
 e02_t194 	 e02        	 e02_t179  	 2     	 415   	 Conclusion                                                                                                                  	 256
 e02_t195 	 e02        	 e02_t179  	 2     	 416   	 Notes                                                                                                                       	 256
 e02_t196 	 e02        	 e02_t179  	 2     	 417   	 Suggested Readings                                                                                                          	 258
-e02_t197 	 eo2        	           	 1     	 418   	 Systems for Vocabulary Control                                                                                              	 261
+e02_t197 	 e02        	           	 1     	 418   	 Systems for Vocabulary Control                                                                                              	 261
 e02_t198 	 e02        	 e02_t197  	 2     	 419   	 Controlled Vocabularly Challenges                                                                                           	 262
 e02_t199 	 e02        	 e02_t198  	 3     	 420   	 Specific vs. General Terms                                                                                                  	 262
 e02_t200 	 e02        	 e02_t198  	 3     	 421   	 Synonymous Concepts                                                                                                         	 262
@@ -463,7 +462,7 @@ e02_t237 	 e02        	 e02_t233  	 3     	 459   	 AAT                         
 e02_t237 	 e02        	 e02_t233  	 3     	 460   	 ERIC                                                                                                                        	 294
 e02_t238 	 e02        	 e02_t233  	 3     	 461   	 Ontologies                                                                                                                  	 295
 e02_t239 	 e02        	 e02_t233  	 3     	 462   	 NLP                                                                                                                         	 295
-e02_t240 	 eo2        	           	 1     	 463   	 Systems for Categorization                                                                                                  	 297
+e02_t240 	 e02        	           	 1     	 463   	 Systems for Categorization                                                                                                  	 297
 e02_t241 	 e02        	 e02_t240  	 2     	 464   	 Theory of Categorization                                                                                                    	 297
 e02_t242 	 e02        	 e02_t241  	 3     	 465   	 Classical Theory of Categories                                                                                              	 298
 e02_t243 	 e02        	 e02_t241  	 3     	 466   	 Prototype Theory                                                                                                            	 300
