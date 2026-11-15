@@ -1,0 +1,1548 @@
+entry_id	edition_id	parent_id	level	order	heading	page	component_type
+e01_t001	e01		1	1	Organization in Human Endeavors	1	chapter
+e01_t002	e01	e01_t001	2	2	Is There a Basic Human Need to Organize?	1	chapter
+e01_t003	e01	e01_t001	2	3	Why Do We Need to Organize?	2	chapter
+e01_t004	e01	e01_t001	2	4	Why Do We Need to Organize Information?	2	chapter
+e01_t005	e01	e01_t001	2	5	What Is Organization of Recorded Information?	2	chapter
+e01_t006	e01	e01_t001	2	6	How is the Organization of Information Approached in Different Environments?	6	chapter
+e01_t008	e01	e01_t006	3	8	Libraries	6	chapter
+e01_t009	e01	e01_t006	3	9	Archives	8	chapter
+e01_t010	e01	e01_t006	3	10	Museums and Art Galleries	9	chapter
+e01_t010	e01	e01_t006	3	11	The Internet	11	chapter
+e01_t011	e01	e01_t006	3	12	Data Administration and Office Environments	13	chapter
+e01_t012	e01	e01_t001	2	13	Conclusion	14	chapter
+e01_t013	e01	e01_t001	2	14	Notes	14	chapter
+e01_t014	e01	e01_t001	2	15	Suggested Readings	15	chapter
+e01_t015	e01	e01_t014	3	16	Organization in Information in Libraries	15	chapter
+e01_t016	e01	e01_t014	3	17	Organization in Information in Archives/Manuscripts	15	chapter
+e01_t017	e01	e01_t014	3	18	Organization in Information in Museums/Art Galleries	15	chapter
+e01_t018	e01	e01_t014	3	19	Organization in Information in the Internet	15	chapter
+e01_t019	e01	e01_t014	3	20	Organization in Information in Data Administration	16	chapter
+e01_t020	e01	e01_t019	4	21	Offices	16	chapter
+e01_t021	e01	e01_t019	4	22	Data Modeling	16	chapter
+e01_t022	e01		1	23	Retrieval Tools	17	chapter
+e01_t023	e01	e01_t022	2	24	Why Do We Need Retrieval Tools?	17	chapter
+e01_t024	e01	e01_t022	2	25	What are the Basic Retrieval Tools, Their Formats, and Their Functions?	18	chapter
+e01_t025	e01	e01_t024	3	26	Bibliographies	18	chapter
+e01_t026	e01	e01_t024	3	27	Catalogs	20	chapter
+e01_t027	e01	e01_t026	4	28	Purposes of Catalogs	21	chapter
+e01_t027	e01	e01_t026	4	29	Forms of Catalogs	23	chapter
+e01_t028	e01	e01_t026	4	30	Arrangements Within Catalogs	25	chapter
+e01_t029	e01	e01_t024	3	31	Indexes	27	chapter
+e01_t030	e01	e01_t024	3	32	Finding Aids	29	chapter
+e01_t031	e01	e01_t024	3	33	Registers	31	chapter
+e01_t032	e01	e01_t024	3	34	Databases	31	chapter
+e01_t033	e01	e01_t024	3	35	Bibliographic Utilities	31	chapter
+e01_t034	e01	e01_t022	2	36	Conclusion	33	chapter
+e01_t035	e01	e01_t022	2	37	Notes	33	chapter
+e01_t036	e01	e01_t022	2	38	Suggested Readings	34	chapter
+e01_t037	e01		1	39	Development of the Organization of Recorded Information in Western Civilization	37	chapter
+e01_t038	e01	e01_t037	2	40	Inventories, Bibliographies, Catalogs, and Codification	37	chapter
+e01_t039	e01	e01_t038	3	41	Antiquity	37	chapter
+e01_t040	e01	e01_t038	3	42	Middle Ages	39	chapter
+e01_t041	e01	e01_t038	3	43	European Renaissance	40	chapter
+e01_t042	e01	e01_t038	3	44	From Inventories to Collocating Devices	41	chapter
+e01_t043	e01	e01_t038	3	45	Period of Codification	43	chapter
+e01_t044	e01	e01_t037	2	46	Twentieth Century	45	chapter
+e01_t045	e01	e01_t044	3	47	Description	44	chapter
+e01_t046	e01	e01_t044	3	47	Subject Access	46	chapter
+e01_t047	e01	e01_t046	4	48	Verbal Subject Access	46	chapter
+e01_t048	e01	e01_t046	4	48	Classification	47	chapter
+e01_t049	e01	e01_t044	3	49	Special Materials	48	chapter
+e01_t050	e01	e01_t049	4	50	Archives	48	chapter
+e01_t051	e01	e01_t049	4	51	Museums and Art Galleries	49	chapter
+e01_t052	e01	e01_t052	4	52	Subject Access to Special Materials	49	chapter
+e01_t053	e01	e01_t044	3	53	Mechanization of Bibliography	50	chapter
+e01_t054	e01	e01_t053	4	54	The Documentation Movement	50	chapter
+e01_t055	e01	e01_t053	4	55	Library Automation	52	chapter
+e01_t056	e01	e01_t037	2	56	Conclusion	52	chapter
+e01_t057	e01	e01_t037	2	57	Notes	53	chapter
+e01_t058	e01	e01_t037	2	58	Suggested Readings	54	chapter
+e01_t059	e01		1	59	Encoding Standards	57	chapter
+e01_t060	e01	e01_t059	2	60	How Do We Encode Records?	57	chapter
+e01_t061	e01	e01_t059	2	61	Why Do We Encode Records?	58	chapter
+e01_t062	e01	e01_t059	2	62	What Are Examples of Standards for Coding Records That Are Currently in Use?	58	chapter
+e01_t063	e01	e01_t062	3	63	MARC (MAchine Readable Cataloging)	59	chapter
+e01_t064	e01	e01_t063	4	64	USMARC	63	chapter
+e01_t065	e01	e01_t063	4	65	UNIMARC	64	chapter
+e01_t066	e01	e01_t062	3	66	SGML (Standard Generalized Markup Language)	65	chapter
+e01_t067	e01	e01_t066	4	67	DTD (Document Type Definition)	65	chapter
+e01_t068	e01	e01_t066	4	68	XML (Extensible Markup Language)	73	chapter
+e01_t069	e01	e01_t062	3	69	Warwick Framework	73	chapter
+e01_t070	e01	e01_t059	2	70	Conclusion	74	chapter
+e01_t071	e01	e01_t059	2	71	Notes	74	chapter
+e01_t072	e01	e01_t059	2	72	Suggested Readings	75	chapter
+e01_t073	e01		1	73	Metadata: Description	77	chapter
+e01_t074	e01	e01_t073	2	74	What Is a Bibliographic/Surrogate/Metadata Record?	78	chapter
+e01_t075	e01	e01_t073	2	75	How Are Surrogate Records Created?	78	chapter
+e01_t076	e01	e01_t075	3	76	ISBD (International Standard Bibliographic Description)	80	chapter
+e01_t077	e01	e01_t075	3	77	Anglo-American Cataloging Rules, Second Edition, 1988 revision (AACR2r)	82	chapter
+e01_t078	e01	e01_t075	3	78	Archival APPM (Archives, Personal Papers, and Manuscripts) Records	85	chapter
+e01_t079	e01	e01_t075	3	79	TEI (Text Encoding Initiatives) Headers	86	chapter
+e01_t080	e01	e01_t075	3	80	The Dublin Core	87	chapter
+e01_t081	e01	e01_t075	3	81	GILS (Government Information Locator Service) Records	89	chapter
+e01_t082	e01	e01_t075	3	82	FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata	93	chapter
+e01_t083	e01	e01_t075	3	83	VRA (Visual Resources Association) Core Categories for Visual Resources	93	chapter
+e01_t084	e01	e01_t075	3	84	EAD (Encoded Archival Description)	94	chapter
+e01_t085	e01	e01_t075	3	85	Crosswalks	95	chapter
+e01_t086	e01	e01_t075	3	86	Index Records	95	chapter
+e01_t087	e01	e01_t075	3	87	On-the-Fly Records	95	chapter
+e01_t088	e01	e01_t075	3	88	Museum Accession Records	97	chapter
+e01_t089	e01	e01_t073	2	89	How Does the Environment Affect the Way a Surrogate Record is Created?	97	chapter
+e01_t090	e01	e01_t089	2	90	Conclusion	98	chapter
+e01_t091	e01	e01_t073	2	91	Notes	98	chapter
+e01_t092	e01	e01_t073	2	92	Suggested Readings	99	chapter
+e01_t093	e01		1	93	Metadata: Access and Access Control	103	chapter
+e01_t094	e01	e01_t093	2	94	Choice of Access Points	104	chapter
+e01_t095	e01	e01_t094	3	95	Primary Access Point	104	chapter
+e01_t096	e01	e01_t095	4	96	Main Entry Controversy	106	chapter
+e01_t097	e01	e01_t095	4	97	Justification for Main Entry	107	chapter
+e01_t098	e01	e01_t095	4	98	AACR2 Principles for Choosing Main Entry	114	chapter
+e01_t099	e01	e01_t093	3	99	Additional Access Points	117	chapter
+e01_t100	e01	e01_t093	2	100	Access (Authority) Control	117	chapter
+e01_t101	e01	e01_t100	3	101	Headings for Access Points	119	chapter
+e01_t102	e01	e01_t101	4	102	Principles for Choice of Personal Name	120	chapter
+e01_t103	e01	e01_t101	4	103	Principles for Form of Personal Name	121	chapter
+e01_t104	e01	e01_t101	4	104	Principles for Entry Word and Remaining Structure of Personal Name	122	chapter
+e01_t105	e01	e01_t101	4	105	Principles for Choice of Corporate Name	123	chapter
+e01_t106	e01	e01_t101	4	106	Principles for Entry Word and Form of Heading for Corporate Name	123	chapter
+e01_t107	e01	e01_t101	4	107	Principles for Choice of Uniform Title	125	chapter
+e01_t108	e01	e01_t101	4	108	Principles for Arrangement of Uniform Titles	125	chapter
+e01_t109	e01	e01_t100	3	109	International Access (Authority) Control	126	chapter
+e01_t110	e01	e01_t093	2	110	Conclusion	128	chapter
+e01_t111	e01	e01_t093	2	111	Notes	128	chapter
+e01_t112	e01	e01_t093	2	112	Suggested Reading	129	chapter
+e01_t113	e01		1	113	Verbal Subject Analysis	131	chapter
+e01_t114	e01	e01_t113	2	114	Subject Analysis Process	132	chapter
+e01_t115	e01	e01_t114	3	115	Exhaustivity	135	chapter
+e01_t116	e01	e01_t114	3	116	Identification of Concepts	137	chapter
+e01_t117	e01	e01_t116	4	117	Topics Used As Subject Concepts	137	chapter
+e01_t118	e01	e01_t116	4	118	Names Used As Subject Concepts	140	chapter
+e01_t119	e01	e01_t116	4	119	Chronological Elements As Subject Concepts	141	chapter
+e01_t120	e01	e01_t116	4	120	The Concept of Form As Subject	142	chapter
+e01_t121	e01	e01_t113	2	121	Translating Concepts into Index Terms	143	chapter
+e01_t122	e01	e01_t113	2	122	Controlled Vocabulary	143	chapter
+e01_t123	e01	e01_t122	3	123	Controlled Vocabulary Problems	144	chapter
+e01_t124	e01	e01_t123	4	124	Specific vs. General	145	chapter
+e01_t125	e01	e01_t123	4	125	Synonymous Concepts	145	chapter
+e01_t126	e01	e01_t123	4	126	Word Form for One-word Terms	145	chapter
+e01_t127	e01	e01_t123	4	127	Sequence and Form for Multiword Terms and Phrases	146	chapter
+e01_t128	e01	e01_t123	4	128	Homographs and Homophones	147	chapter
+e01_t129	e01	e01_t123	4	129	Qualification of Terms	147	chapter
+e01_t130	e01	e01_t123	4	130	Abbreviations and Acronyms	148	chapter
+e01_t131	e01	e01_t123	4	131	Popular vs. Technical	148	chapter
+e01_t132	e01	e01_t123	4	132	Subdivision of Terms	148	chapter
+e01_t133	e01	e01_t122	3	133	Precordination vs. Postcoordination	149	chapter
+e01_t134	e01	e01_t122	3	134	General Principles for Applying Controlled Vocabulary Terms	149	chapter
+e01_t135	e01	e01_t134	4	135	Literary Warrant	149	chapter
+e01_t136	e01	e01_t134	4	136	Specific Entry	150	chapter
+e01_t137	e01	e01_t134	4	137	Direct Entry	150	chapter
+e01_t138	e01	e01_t134	4	138	Number of Terms Assigned	151	chapter
+e01_t139	e01	e01_t134	4	139	Concept Not in Controlled Vocabulary	151	chapter
+e01_t140	e01	e01_t122	3	140	Index Terms for Names	151	chapter
+e01_t141	e01	e01_t122	3	141	Kinds of Controlled Vocabularies	141	chapter
+e01_t142	e01	e01_t141	4	142	Subject Heading Lists	152	chapter
+e01_t143	e01	e01_t141	4	143	Thesauri	156	chapter
+e01_t144	e01	e01_t113	2	144	Natural Language Processing (NLP)	158	chapter
+e01_t145	e01	e01_t144	3	145	Ontologies	160	chapter
+e01_t146	e01	e01_t144	3	146	Keywords	163	chapter
+e01_t147	e01	e01_t144	3	147	WordNet	164	chapter
+e01_t148	e01	e01_t113	2	148	Conclusion	166	chapter
+e01_t149	e01	e01_t113	2	149	Notes	167	chapter
+e01_t150	e01	e01_t113	2	150	Suggested Readings	169	chapter
+e01_t151	e01	e01_t150	3	151	LCSH	170	chapter
+e01_t152	e01	e01_t150	3	152	Sears	170	chapter
+e01_t153	e01	e01_t150	3	153	MeSH	170	chapter
+e01_t154	e01	e01_t150	3	154	AAT	171	chapter
+e01_t155	e01	e01_t150	3	155	ERIC	171	chapter
+e01_t156	e01	e01_t150	3	156	NLP and Ontologies	171	chapter
+e01_t157	e01		1	157	Classification	173	chapter
+e01_t158	e01	e01_t157	2	158	Classification Theory	174	chapter
+e01_t159	e01	e01_t158	3	159	Classical Theory of Categories	174	chapter
+e01_t160	e01	e01_t158	3	160	Prototype Theory	176	chapter
+e01_t161	e01	e01_t157	2	161	Hierarchical, Enumerative, and Faceted Classifications	176	chapter
+e01_t162	e01	e01_t157	2	162	Classification Schemes	181	chapter
+e01_t163	e01	e01_t157	2	163	Classification Concepts	181	chapter
+e01_t164	e01	e01_t163	3	164	Broad vs. Close Classification	182	chapter
+e01_t165	e01	e01_t163	3	165	Classification of Knowledge vs. Classification of a Particular Collection	183	chapter
+e01_t166	e01	e01_t163	3	166	Integrity of Numbers vs. Keeping Pace with Knowledge	184	chapter
+e01_t167	e01	e01_t163	3	167	Fixed vs. Relative Location	185	chapter
+e01_t168	e01	e01_t163	3	168	Closed vs. Open Stacks	186	chapter
+e01_t169	e01	e01_t163	3	169	Location Device vs. Collocation Device	187	chapter
+e01_t170	e01	e01_t163	3	170	Classification of Serials vs. Alphabetic Order of Serials	187	chapter
+e01_t171	e01	e01_t163	3	171	Classification of Monographic Series	189	chapter
+e01_t172	e01	e01_t157	2	172	Classification of the Internet	189	chapter
+e01_t173	e01	e01_t157	2	173	Artificial Neural Networks (ANNs)	192	chapter
+e01_t174	e01	e01_t157	2	174	Conclusion	194	chapter
+e01_t175	e01	e01_t157	2	175	Notes	194	chapter
+e01_t176	e01	e01_t157	2	176	Suggested Readings	195	chapter
+e01_t177	e01	e01_t176	3	177	Classification in General	195	chapter
+e01_t178	e01	e01_t176	3	178	Specific Classification Schemes	196	chapter
+e01_t179	e01	e01_t178	4	179	Dewey Decimal Classification	196	chapter
+e01_t180	e01	e01_t178	4	180	LC Classification	197	chapter
+e01_t181	e01	e01_t178	4	181	Universal Decimal Classification	197	chapter
+e01_t182	e01	e01_t178	4	182	Colon Classification	197	chapter
+e01_t183	e01	e01_t178	4	183	Other	197	chapter
+e01_t184	e01	e01_t176	3	184	Classification and the Internet	198	chapter
+e01_t185	e01	e01_t176	3	185	Artificial Neural Networks (ANN)	198	chapter
+e01_t186	e01		1	186	Arrangement and Display	199	chapter
+e01_t187	e01	e01_t186	2	187	Arrangement of Physical Information Packages	199	chapter
+e01_t188	e01	e01_t187	3	188	Libraries	199	chapter
+e01_t189	e01	e01_t187	3	189	Archives	201	chapter
+e01_t190	e01	e01_t186	2	190	Arrangement of Intangible Information Packages	202	chapter
+e01_t191	e01	e01_t186	2	191	Arrangement of Surrogates (Metadata)	203	chapter
+e01_t192	e01	e01_t191	3	192	Filing History	203	chapter
+e01_t193	e01	e01_t191	3	193	General Rules for Arrangement	204	chapter
+e01_t194	e01	e01_t191	3	194	Filing/Display Dilemmas	206	chapter
+e01_t195	e01	e01_t186	2	195	Conclusion	208	chapter
+e01_t196	e01	e01_t186	2	196	Notes	209	chapter
+e01_t197	e01	e01_t186	2	197	Suggested Readings	209	chapter
+e01_t198	e01	e01_t197	3	198	Arrangement of Information-Bearing Entities	209	chapter
+e01_t199	e01	e01_t198	4	199	Libraries	209	chapter
+e01_t200	e01	e01_t198	4	200	Archives	210	chapter
+e01_t201	e01	e01_t198	4	201	Internet	210	chapter
+e01_t202	e01	e01_t197	3	202	Arrangement of Bibliographic/Surrogate Records	210	chapter
+e01_t203	e01		1	203	System Design	211	chapter
+e01_t204	e01	e01_t203	2	204	How Does System Design Relate to the Organization of Information?	211	chapter
+e01_t205	e01	e01_t203	2	205	How Can Existing Systems Be Used and Interpreted Effectively?	212	chapter
+e01_t206	e01	e01_t203	2	206	What Suggestions for Improving Current Systems and What New Systems Have Been Proposed for the Organization of Information?	219	chapter
+e01_t207	e01	e01_t206	3	207	Standard Interfaces and Z39.50	220	chapter
+e01_t208	e01	e01_t206	3	208	Labels and Brief Displays	221	chapter
+e01_t209	e01	e01_t206	3	209	Exploitation of MARC	222	chapter
+e01_t210	e01	e01_t206	3	210	Browsing	222	chapter
+e01_t211	e01	e01_t206	3	211	Spelling Correction	223	chapter
+e01_t212	e01	e01_t206	3	212	Controlled Vocabulary and Classification	223	chapter
+e01_t213	e01	e01_t203	2	213	Conclusion	224	chapter
+e01_t214	e01	e01_t203	2	214	Notes	224	chapter
+e01_t215	e01	e01_t203	2	215	Suggested Readings	225	chapter
+e01_t216	e01		1	216	Conclusion	227	chapter
+e01_t217	e01	e01_t216	2	217	Notes	228	chapter
+e01_t218	e01		1	218	Appendix: Subject Analysis Application	229	appendix
+e01_t219	e01		1	219	Glossary	233	glossary
+e01_t220	e01		1	220	Index	255	index
+e02_t001	e02		1	221	Organization of Recorded Information	1	chapter
+e02_t002	e02	e02_t001	2	222	The Need to Organize	1	chapter
+e02_t003	e02	e02_t001	2	223	The Nature of Information	2	chapter
+e02_t004	e02	e02_t001	2	224	The Nature of the Organization of Recorded Information	3	chapter
+e02_t005	e02	e02_t001	2	225	Organization of Information in Different Environments	7	chapter
+e02_t006	e02	e02_t005	3	226	Libraries	7	chapter
+e02_t007	e02	e02_t005	3	227	Archives	9	chapter
+e02_t008	e02	e02_t005	3	228	Museums and Art Galleries	11	chapter
+e02_t009	e02	e02_t005	3	229	The Internet	13	chapter
+e02_t010	e02	e02_t009	4	230	Digital Libraries	15	chapter
+e02_t011	e02	e02_t009	4	231	Information Architecture	18	chapter
+e02_t012	e02	e02_t005	4	232	Data Administration	19	chapter
+e02_t013	e02	e02_t005	4	233	Knowledge Management	21	chapter
+e02_t014	e02	e02_t001	2	234	Conclusion	23	chapter
+e02_t015	e02	e02_t001	2	235	Notes	23	chapter
+e02_t016	e02	e02_t001	2	236	Suggested Readings	25	chapter
+e02_t017	e02	e02_t016	3	237	General	25	chapter
+e02_t018	e02	e02_t016	3	238	Organization of Information in Libraries	25	chapter
+e02_t019	e02	e02_t016	3	239	Organization of Information in Archives/Manuscripts	26	chapter
+e02_t020	e02	e02_t016	3	240	Organization of Information in Museums/Art Galleries	26	chapter
+e02_t021	e02	e02_t016	3	241	Organization of Information in the Internet	26	chapter
+e02_t022	e02	e02_t021	4	242	Organization of Information in Digital Libraries	27	chapter
+e02_t023	e02	e02_t021	4	243	Organization of Information in Information Architecture	27	chapter
+e02_t024	e02	e02_t016	3	244	Organization of Information in Data Administration	28	chapter
+e02_t025	e02	e02_t016	3	245	Organization of Information in Knowledge Management	28	chapter
+e02_t026	e02		1	246	Retrieval Tools	29	chapter
+e02_t027	e02	e02_t026	2	247	The Need for Retrieval Tools	29	chapter
+e02_t028	e02	e02_t026	2	248	The Basic Retrieval Tools, Their Formats, and Their Functions	30	chapter
+e02_t029	e02	e02_t028	3	249	Functions	30	chapter
+e02_t030	e02	e02_t029	4	250	Bibliographies	30	chapter
+e02_t031	e02	e02_t030	5	251	Pathfinders	33	chapter
+e02_t032	e02	e02_t029	4	252	Catalogs	33	chapter
+e02_t033	e02	e02_t032	5	253	Purposes of Catalogs	34	chapter
+e02_t034	e02	e02_t032	5	254	Forms of Catalogs	36	chapter
+e02_t035	e02	e02_t033	5	255	Arrangements Within Catalogs	38	chapter
+e02_t036	e02	e02_t029	4	256	Indexes	40	chapter
+e02_t037	e02	e02_t029	4	257	Finding Aids	43	chapter
+e02_t038	e02	e02_t029	4	258	Registers	44	chapter
+e02_t039	e02	e02_t029	4	259	Search Engines and Directories	44	chapter
+e02_t040	e02	e02_t026	2	260	Conclusion	45	chapter
+e02_t041	e02	e02_t026	2	261	Notes	46	chapter
+e02_t042	e02	e02_t026	2	262	Suggested Readings	47	chapter
+e02_t043	e02		1	263	Development of the Organization of Recorded Information in Western Civilization	49	chapter
+e02_t044	e02	e02_t043	2	264	Inventories, Bibliographies, Catalogs, and Codification	49	chapter
+e02_t045	e02	e02_t044	3	265	Antiquity	49	chapter
+e02_t046	e02	e02_t044	3	266	Middle Ages	51	chapter
+e02_t047	e02	e02_t044	3	267	European Renaissance	52	chapter
+e02_t048	e02	e02_t044	3	268	From Inventories to Finding Lists to Collocating Devices	53	chapter
+e02_t049	e02	e02_t044	3	269	Period of Codification	55	chapter
+e02_t050	e02	e02_t043	2	270	Twentieth Century	57	chapter
+e02_t051	e02	e02_t050	3	271	Description	57	chapter
+e02_t052	e02	e02_t050	3	272	Subject Access	59	chapter
+e02_t053	e02	e02_t052	4	273	Verbal Subject Access	59	chapter
+e02_t054	e02	e02_t052	4	274	Classification	60	chapter
+e02_t055	e02	e02_t050	3	275	Special Materials	61	chapter
+e02_t056	e02	e02_t055	4	276	Archives	61	chapter
+e02_t057	e02	e02_t055	4	277	Museums and Art Galleries	62	chapter
+e02_t058	e02	e02_t055	4	278	Subject Access to Special Materials	62	chapter
+e02_t059	e02	e02_t056	3	279	Mechanization of Bibliography	62	chapter
+e02_t060	e02	e02_t059	4	280	The Documentation Movement	63	chapter
+e02_t061	e02	e02_t059	4	281	Library Automation	64	chapter
+e02_t062	e02	e02_t043	2	282	Conclusion	65	chapter
+e02_t063	e02	e02_t043	2	283	Notes	66	chapter
+e02_t064	e02	e02_t043	2	284	Suggested Readings	67	chapter
+e02_t065	e02		1	285	Encoding Standards	69	chapter
+e02_t066	e02	e02_t065	2	286	Encoding of Characters	70	chapter
+e02_t066	e02	e02_t065	2	287	Encoding of Records (Syntax)	70	chapter
+e02_t067	e02	e02_t065	2	288	Currently Used Examples of Standards for Encoding Records	71	chapter
+e02_t068	e02	e02_t067	3	289	MARC (MAchine-Readable Cataloging)	72	chapter
+e02_t069	e02	e02_t068	4	290	MARC 21	76	chapter
+e02_t070	e02	e02_t068	4	291	UNIMARC	78	chapter
+e02_t071	e02	e02_t067	3	292	SGML (Standard Generalized Markup Language)	78	chapter
+e02_t072	e02	e02_t071	4	293	XML (eXtensible Markup Language)	79	chapter
+e02_t073	e02	e02_t071	4	294	DTDs (Document Type Definitions) and XMX Schemas	80	chapter
+e02_t075	e02	e02_t065	2	295	Frameworks	90	chapter
+e02_t076	e02	e02_t075	3	296	Warwick Framework	90	chapter
+e02_t077	e02	e02_t075	3	297	RDF (Resource Description Framework)	93	chapter
+e02_t078	e02	e02_t075	3	298	METS (Metadata Encoding & Transmission Standard)	95	chapter
+e02_t079	e02	e02_t075	3	299	Semantic Web	96	chapter
+e02_t080	e02	e02_t065	2	300	Conclusion	97	chapter
+e02_t081	e02	e02_t065	2	301	Notes	97	chapter
+e02_t082	e02	e02_t065	2	302	Suggested Readings	100	chapter
+e02_t083	e02		1	303	Systems and System Design	103	chapter
+e02_t084	e02	e02_t083	2	304	Systems	103	chapter
+e02_t085	e02	e02_t084	3	305	Databases	104	chapter
+e02_t086	e02	e02_t085	4	306	Bibliographic Networks	106	chapter
+e02_t087	e02	e02_t085	4	307	Integrated Library Systems (ILSs)	108	chapter
+e02_t088	e02	e02_t085	4	308	Development of Online Public Access Catalogs (OPACs)	109	chapter
+e02_t089	e02	e02_t083	2	309	System Design	111	chapter
+e02_t090	e02	e02_t089	3	310	Organization of Information and System Design	112	chapter
+e02_t091	e02	e02_t089	3	311	Searching Methods	113	chapter
+e02_t092	e02	e02_t089	3	312	Retrieval Models	114	chapter
+e02_t093	e02	e02_t089	3	313	Standardization and Systems	115	chapter
+e02_t094	e02	e02_t093	4	314	Display	116	chapter
+e02_t095	e02	e02_t093	4	315	Basic Search Queries	119	chapter
+e02_t096	e02	e02_t093	4	316	Initial Articles	121	chapter
+e02_t097	e02	e02_t093	4	317	Truncation, Boolean Operators, and Proximity	121	chapter
+e02_t098	e02	e02_t093	4	318	Punctuation	122	chapter
+e02_t099	e02	e02_t089	3	319	Meta-Searching and Z39.50	123	chapter
+e02_t100	e02	e02_t089	3	320	User-Centered System Design	125	chapter
+e02_t101	e02	e02_t100	4	321	Universal Design	126	chapter
+e02_t102	e02	e02_t100	4	322	Multiple Languages/Scripts	126	chapter
+e02_t103	e02	e02_t100	4	323	Other Aids for Users	127	chapter
+e02_t104	e02	e02_t089	3	324	Authority Control Integration	129	chapter
+e02_t105	e02	e02_t083	2	325	Conclusion	131	chapter
+e02_t106	e02	e02_t083	2	326	Notes	132	chapter
+e02_t107	e02	e02_t083	2	327	Suggested Readings	135	chapter
+e02_t108	e02		1	328	Metadata	139	chapter
+e02_t109	e02	e02_t108	2	329	The Basics of Metadata	141	chapter
+e02_t110	e02	e02_t108	2	330	Metadata Schemas	142	chapter
+e02_t111	e02	e02_t108	2	331	Metadata Characteristics	143	chapter
+e02_t112	e02	e02_t108	2	332	Metadata and Cataloging	144	chapter
+e02_t113	e02	e02_t108	2	333	Objectives of an Information System	146	chapter
+e02_t114	e02	e02_t108	2	334	Types of Metadata	147	chapter
+e02_t115	e02	e02_t114	3	335	Administrative Metadata	147	chapter
+e02_t116	e02	e02_t115	4	336	Preservation Metadata	148	chapter
+e02_t117	e02	e02_t115	4	337	Rights and Access Metadata	149	chapter
+e02_t118	e02	e02_t115	4	338	Meta-Metadata	150	chapter
+e02_t119	e02	e02_t114	3	339	Structural Metadata	150	chapter
+e02_t120	e02	e02_t119	4	340	Implementations of Structural Metadata	151	chapter
+e02_t121	e02	e02_t114	3	341	Descriptive Metadata	152	chapter
+e02_t122	e02	e02_t108	2	342	Management Tools	152	chapter
+e02_t123	e02	e02_t122	3	343	Application Profiles	152	chapter
+e02_t124	e02	e02_t122	3	344	Metadata Registries	153	chapter
+e02_t125	e02	e02_t122	3	345	Crosswalks	154	chapter
+e02_t126	e02	e02_t122	3	346	Harvesting Tools and Templates	155	chapter
+e02_t127	e02	e02_t108	2	347	Conclusion	155	chapter
+e02_t128	e02	e02_t108	2	348	Notes	156	chapter
+e02_t129	e02	e02_t108	2	349	Suggested Readings	158	chapter
+e02_t130	e02		1	350	Metadata: Description	159	chapter
+e02_t131	e02	e02_t130	2	351	Units to Be Described	160	chapter
+e02_t132	e02	e02_t131	3	352	Finite vs. Continuing Resources	161	chapter
+e02_t133	e02	e02_t131	3	353	FRBR's Entities	162	chapter
+e02_t134	e02	e02_t130	2	354	Creation of Surrogate Records	163	chapter
+e02_t135	e02	e02_t134	3	355	Bibliographic and General Metadata Schemas	165	chapter
+e02_t136	e02	e02_t135	4	356	ISBD (International Standard Bibliographic Description)	165	chapter
+e02_t137	e02	e02_t135	4	357	Anglo-American Cataloging Rules, Second Edition, 2002 Revision (AACR2R)	168	chapter
+e02_t138	e02	e02_t135	4	358	The Dublin Core (DC)	171	chapter
+e02_t139	e02	e02_t135	4	359	MODS (Metadata Object Description Schema)	176	chapter
+e02_t140	e02	e02_t134	3	360	Domain-Specific Metadata Schemas	177	chapter
+e02_t141	e02	e02_t140	4	361	ISAD(G) (General International Standard Archival Description)	177	chapter
+e02_t142	e02	e02_t140	4	362	Archival APPM (Archives, Personal Papers, and Manuscripts) Records	180	chapter
+e02_t143	e02	e02_t140	4	363	EAD (Encoded Archival Description)	180	chapter
+e02_t144	e02	e02_t140	4	364	TEI (Text Encoding Initiative) Headers	181	chapter
+e02_t145	e02	e02_t140	4	365	GILS (Government [or Global] Information Locator Service) Records	182	chapter
+e02_t146	e02	e02_t140	4	366	FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata	184	chapter
+e02_t147	e02	e02_t140	4	367	VRA (Visual Resources Association) Core Categories for Visual Resources	185	chapter
+e02_t148	e02	e02_t140	4	368	CIMI XML Schema for SPECTRUM	188	chapter
+e02_t149	e02	e02_t140	4	369	ONIX International	189	chapter
+e02_t150	e02	e02_t134	3	370	Other Surrogate Record Types	189	chapter
+e02_t151	e02	e02_t150	4	371	Index Records	189	chapter
+e02_t152	e02	e02_t150	4	372	On-the-Fly Records	190	chapter
+e02_t153	e02	e02_t130	2	373	Environmental Influences in Descriptive Metadata Creation	190	chapter
+e02_t154	e02	e02_t130	2	374	Conclusion	192	chapter
+e02_t155	e02	e02_t130	2	375	Notes	192	chapter
+e02_t156	e02	e02_t130	2	376	Suggested Readings	196	chapter
+e02_t157	e02		1	377	Metadata: Access and Authority Control	201	chapter
+e02_t158	e02	e02_t157	2	378	Need for Attention to Access	201	chapter
+e02_t159	e02	e02_t157	2	379	Need for Attention to Bibliographic Relationships	203	chapter
+e02_t160	e02	e02_t157	2	380	Choice of Access Points	206	chapter
+e02_t161	e02	e02_t160	3	381	Primary Access Point	207	chapter
+e02_t162	e02	e02_t161	4	382	Main Entry Controversy	208	chapter
+e02_t163	e02	e02_t161	4	383	Justification for Main Entry	209	chapter
+e02_t164	e02	e02_t161	4	384	AACR2 Principles for Choosing Main Entry	214	chapter
+e02_t165	e02	e02_t161	4	385	Additional Access Points	220	chapter
+e02_t166	e02	e02_t157	2	386	Authority Control	220	chapter
+e02_t167	e02	e02_t166	3	387	Headings for Access Points	224	chapter
+e02_t168	e02	e02_t167	4	388	Principles for Choice of Personal Name	224	chapter
+e02_t169	e02	e02_t167	4	389	Principles for Form of Personal Name	226	chapter
+e02_t170	e02	e02_t167	4	390	Principles for Entry Word and Remaining Structure of Personal Name	227	chapter
+e02_t171	e02	e02_t167	4	391	Principles for Choice of Corporate Name	228	chapter
+e02_t172	e02	e02_t167	4	392	Principles for Entry Word and Form of Heading for Corporate Names	229	chapter
+e02_t173	e02	e02_t167	4	393	Principles for Choice of Uniform Title	230	chapter
+e02_t174	e02	e02_t167	4	394	Principles for Arrangement of Uniform Titles	230	chapter
+e02_t175	e02	e02_t166	3	395	International Authority Control	231	chapter
+e02_t176	e02	e02_t157	2	396	Conclusion	233	chapter
+e02_t177	e02	e02_t157	2	397	Notes	235	chapter
+e02_t177	e02	e02_t157	2	398	Suggested Readings	238	chapter
+e02_t178	e02		1	399	Subject Analysis	241	chapter
+e02_t179	e02	e02_t178	2	400	Purpose of Subject Analysis	242	chapter
+e02_t180	e02	e02_t179	2	401	Challenges in Conceptual Analysis	242	chapter
+e02_t181	e02	e02_t180	3	402	Cultural Differences	244	chapter
+e02_t182	e02	e02_t180	3	403	Differences in Methods Used	244	chapter
+e02_t183	e02	e02_t180	3	404	Consistency	245	chapter
+e02_t184	e02	e02_t180	3	405	Nontextual Information	246	chapter
+e02_t185	e02	e02_t179	2	406	Subject Analysis Process	247	chapter
+e02_t186	e02	e02_t185	3	407	Exhaustivity	250	chapter
+e02_t187	e02	e02_t185	3	408	Identification of Concepts	252	chapter
+e02_t188	e02	e02_t187	4	409	Topics Used as Subject Concepts	252	chapter
+e02_t189	e02	e02_t187	4	410	Names Used as Subject Concepts	252	chapter
+e02_t190	e02	e02_t187	4	411	Chronological Elements as Subject Concepts	253	chapter
+e02_t191	e02	e02_t187	4	412	The Concept of Form as Subject	254	chapter
+e02_t192	e02	e02_t179	2	413	Translating Concepts into Index Terms	255	chapter
+e02_t193	e02	e02_t179	2	414	Translating Concepts into Classification Notations	256	chapter
+e02_t194	e02	e02_t179	2	415	Conclusion	256	chapter
+e02_t195	e02	e02_t179	2	416	Notes	256	chapter
+e02_t196	e02	e02_t179	2	417	Suggested Readings	258	chapter
+e02_t197	e02		1	418	Systems for Vocabulary Control	261	chapter
+e02_t198	e02	e02_t197	2	419	Controlled Vocabularly Challenges	262	chapter
+e02_t199	e02	e02_t198	3	420	Specific vs. General Terms	262	chapter
+e02_t200	e02	e02_t198	3	421	Synonymous Concepts	262	chapter
+e02_t201	e02	e02_t198	3	422	Word Form for One-Word Terms	263	chapter
+e02_t202	e02	e02_t198	3	423	Sequence and Form for Multiword Terms and Phrases	263	chapter
+e02_t203	e02	e02_t198	3	424	Homographs and Homophones	264	chapter
+e02_t204	e02	e02_t198	3	425	Qualification of Terms	265	chapter
+e02_t205	e02	e02_t198	3	426	Abbreviations and Acronyms	265	chapter
+e02_t206	e02	e02_t198	3	427	Popular vs. Technical Terms	265	chapter
+e02_t206	e02	e02_t198	3	428	Subdivision of Terms	266	chapter
+e02_t207	e02	e02_t197	2	429	Precoordination vs. Postcoordination	266	chapter
+e02_t208	e02	e02_t197	2	430	General Principles for Creating Controlled Vocabularies	267	chapter
+e02_t209	e02	e02_t208	3	431	Specificity	267	chapter
+e02_t210	e02	e02_t208	3	432	Literary Warrant	268	chapter
+e02_t211	e02	e02_t208	3	433	Direct Entry	268	chapter
+e02_t212	e02	e02_t197	2	434	General Principles for Applying Controlled Vocabulary Terms	268	chapter
+e02_t213	e02	e02_t212	3	435	Specific Entry	268	chapter
+e02_t214	e02	e02_t212	3	436	Number of Terms Assigned	269	chapter
+e02_t215	e02	e02_t212	3	437	Concept Not in Controlled Vocabulary	269	chapter
+e02_t216	e02	e02_t197	2	438	Index Terms for Names	270	chapter
+e02_t217	e02	e02_t197	2	439	Controlled Vocabularies	270	chapter
+e02_t218	e02	e02_t217	3	440	Mechanics of Controlled Vocabularies	271	chapter
+e02_t219	e02	e02_t217	3	441	Subject Heading Lists	274	chapter
+e02_t220	e02	e02_t219	4	442	Library of Congress Subject Headings (LCSH)	274	chapter
+e02_t221	e02	e02_t219	4	443	Sears List of Subject Headings (Sears)	275	chapter
+e02_t222	e02	e02_t219	4	444	Medical Subject Headings (MeSH)	275	chapter
+e02_t223	e02	e02_t217	3	445	Thesauri	277	chapter
+e02_t224	e02	e02_t223	4	446	Art & Architecture Thesaurus (AAT)	278	chapter
+e02_t225	e02	e02_t223	4	447	Thesaurus of ERIC Descriptors	278	chapter
+e02_t226	e02	e02_t223	4	448	INSPEC Thesaurus	281	chapter
+e02_t227	e02	e02_t217	3	449	Ontologies	282	chapter
+e02_t228	e02	e02_t197	2	450	Natural Language Processing (NLP)	284	chapter
+e02_t229	e02	e02_t228	3	451	Keywords	286	chapter
+e02_t230	e02	e02_t228	3	452	WordNet	287	chapter
+e02_t231	e02	e02_t197	2	453	Conclusion	288	chapter
+e02_t232	e02	e02_t197	2	454	Notes	290	chapter
+e02_t233	e02	e02_t197	2	455	Suggested Readings	292	chapter
+e02_t234	e02	e02_t233	3	456	LCSH	293	chapter
+e02_t235	e02	e02_t233	3	457	Sears	294	chapter
+e02_t236	e02	e02_t233	3	458	MeSH	294	chapter
+e02_t237	e02	e02_t233	3	459	AAT	294	chapter
+e02_t237	e02	e02_t233	3	460	ERIC	294	chapter
+e02_t238	e02	e02_t233	3	461	Ontologies	295	chapter
+e02_t239	e02	e02_t233	3	462	NLP	295	chapter
+e02_t240	e02		1	463	Systems for Categorization	297	chapter
+e02_t241	e02	e02_t240	2	464	Theory of Categorization	297	chapter
+e02_t242	e02	e02_t241	3	465	Classical Theory of Categories	298	chapter
+e02_t243	e02	e02_t241	3	466	Prototype Theory	300	chapter
+e02_t244	e02	e02_t240	2	467	Bibliographic Classification	301	chapter
+e02_t245	e02	e02_t244	3	468	Hierarchical, Enumerative, and Faceted Classifications	302	chapter
+e02_t246	e02	e02_t244	3	469	Major Bibliographic Classification Schemes	305	chapter
+e02_t247	e02	e02_t240	2	470	Classification Concepts	307	chapter
+e02_t248	e02	e02_t247	3	471	Broad vs. Close Classification	307	chapter
+e02_t249	e02	e02_t247	3	472	Classification of Knowledge vs. Classification of a Particular Collection	308	chapter
+e02_t250	e02	e02_t247	3	473	Integretiy of Numbers vs. Keeping Pace With Knowledge	309	chapter
+e02_t251	e02	e02_t247	3	474	Fixed vs. Relative Location	311	chapter
+e02_t252	e02	e02_t247	3	475	Closed vs. Open Stacks	311	chapter
+e02_t253	e02	e02_t247	3	476	Location Device vs. Collocation Device	312	chapter
+e02_t254	e02	e02_t247	3	477	Classification of Serials vs. Alphabetic Order of Serials	313	chapter
+e02_t255	e02	e02_t247	3	478	Classification of Monographic Series (Classified Separately vs. Classified as a Set)	314	chapter
+e02_t256	e02	e02_t240	2	479	Taxonomies	315	chapter
+e02_t257	e02	e02_t240	2	480	Classification on the Internet	316	chapter
+e02_t258	e02	e02_t240	2	481	Artificial Neural Networks (ANNs)	320	chapter
+e02_t259	e02	e02_t240	2	482	Conclusion	322	chapter
+e02_t260	e02	e02_t240	2	483	Notes	322	chapter
+e02_t261	e02	e02_t240	2	484	Suggested Readings	324	chapter
+e02_t262	e02	e02_t261	3	485	Classification in General	324	chapter
+e02_t263	e02	e02_t261	3	486	Specific Classification Schemes	326	chapter
+e02_t264	e02	e02_t263	4	487	Dewey Decimal Classification	326	chapter
+e02_t265	e02	e02_t263	4	488	Universal Decimal Classification	326	chapter
+e02_t266	e02	e02_t263	4	489	LC Classification	327	chapter
+e02_t267	e02	e02_t263	4	490	Colon Classification	327	chapter
+e02_t268	e02	e02_t263	4	491	Other Classification Schemes	327	chapter
+e02_t269	e02	e02_t261	3	492	Taxonomies	328	chapter
+e02_t270	e02	e02_t261	3	493	Classification and the Internet	328	chapter
+e02_t271	e02	e02_t261	3	494	Artificial Neural Networks (ANNs)	329	chapter
+e02_t272	e02		1	494	Arrangement and Display	331	chapter
+e02_t273	e02	e02_t272	2	495	Arrangement of Physical Information Packages	331	chapter
+e02_t274	e02	e02_t273	3	496	Libraries	331	chapter
+e02_t275	e02	e02_t273	3	497	Archives	333	chapter
+e02_t276	e02	e02_t272	2	498	Arrangement of Intangible Information Packages	334	chapter
+e02_t277	e02	e02_t272	2	499	Arrangement of Surrogates (Metadata)	335	chapter
+e02_t278	e02	e02_t277	3	500	Filing History	336	chapter
+e02_t279	e02	e02_t277	3	501	General Rules for Arrangement	337	chapter
+e02_t280	e02	e02_t277	3	502	Filing/Display Dilemmas	338	chapter
+e02_t281	e02	e02_t272	2	503	Conclusion	341	chapter
+e02_t282	e02	e02_t272	2	504	Notes	341	chapter
+e02_t283	e02	e02_t272	2	505	Suggested Readings	342	chapter
+e02_t284	e02	e02_t283	3	506	Arrangement of Information Packages	342	chapter
+e02_t285	e02	e02_t284	4	507	Libraries	342	chapter
+e02_t286	e02	e02_t284	4	508	Archives	342	chapter
+e02_t287	e02	e02_t284	4	509	Internet	342	chapter
+e02_t288	e02	e02_t283	3	510	Arrangement of Bibliographic/Surrogate Records	343	chapter
+e02_t289	e02	e02_t272	2	511	Conclusion	345	chapter
+e02_t290	e02	e02_t289	3	512	Note	346	chapter
+e02_t291	e02		1	513	Appendix: Subject-Analysis Application	347	appendix
+e02_t292	e02		1	514	Glossary	353	glossary
+e02_t293	e02		1	515	Selected Bibliography	385	bibliography
+e02_t294	e02		1	516	Index	407	index
+e03_t001	e03		1	517	Organization of Recorded Information	1	chapter
+e03_t002	e03	e03_t001	2	518	The Need to Organize	1	chapter
+e03_t003	e03	e03_t001	2	519	The Nature of Information	3	chapter
+e03_t004	e03	e03_t003	3	520	The Nature of the Organization of Recorded Information	4	chapter
+e03_t005	e03	e03_t001	2	521	Organization of Information in Different Contexts	8	chapter
+e03_t006	e03	e03_t005	3	522	Libraries	8	chapter
+e03_t007	e03	e03_t005	3	523	Archives	11	chapter
+e03_t008	e03	e03_t005	3	524	Museums (Art and Object Collections)	13	chapter
+e03_t009	e03	e03_t005	3	525	The Internet	15	chapter
+e03_t010	e03	e03_t005	3	526	Digital Libraries and Archives	17	chapter
+e03_t011	e03	e03_t005	3	527	Information Architecture	20	chapter
+e03_t012	e03	e03_t005	3	528	Indexing and Abstracting	21	chapter
+e03_t013	e03	e03_t012	4	529	Indexing	22	chapter
+e03_t014	e03	e03_t012	4	530	Abstracting	23	chapter
+e03_t015	e03	e03_t005	3	531	Records Management	24	chapter
+e03_t016	e03	e03_t005	3	532	Knowledge Management	27	chapter
+e03_t017	e03	e03_t001	2	533	Conclusion	29	chapter
+e03_t018	e03	e03_t001	2	534	Notes	29	chapter
+e03_t019	e03	e03_t001	2	535	Suggested Readings	33	chapter
+e03_t020	e03		1	536	Retrieval Tools	39	chapter
+e03_t021	e03	e03_t020	2	537	The Need for Retrieval Tools	39	chapter
+e03_t022	e03	e03_t020	2	538	The Basic Retrieval Tools, Their Formats, and Their Functions	40	chapter
+e03_t023	e03	e03_t022	3	539	Bibliographies	40	chapter
+e03_t024	e03	e03_t023	4	540	Pathfinders	43	chapter
+e03_t025	e03	e03_t022	3	541	Catalogs	43	chapter
+e03_t026	e03	e03_t025	4	542	Purposes of Catalogs	44	chapter
+e03_t027	e03	e03_t025	4	543	Forms of Catalogs	47	chapter
+e03_t028	e03	e03_t027	5	544	Book Catalogs	47	chapter
+e03_t029	e03	e03_t027	5	545	Card Catalogs	48	chapter
+e03_t030	e03	e03_t027	5	546	Microform Catalogs	49	chapter
+e03_t031	e03	e03_t027	5	547	OPACs	49	chapter
+e03_t032	e03	e03_t025	4	548	Arrangement within Catalogs	49	chapter
+e03_t033	e03	e03_t032	5	549	Classified	50	chapter
+e03_t034	e03	e03_t032	5	550	Alphabetical	51	chapter
+e03_t035	e03	e03_t032	5	551	Chronological and Other	52	chapter
+e03_t035	e03	e03_t022	3	552	Indexes	52	chapter
+e03_t036	e03	e03_t022	3	553	Finding Aids	57	chapter
+e03_t037	e03	e03_t022	3	554	Registers and Other Museum Databases	59	chapter
+e03_t038	e03	e03_t022	3	555	Search Engines and Directories	60	chapter
+e03_t039	e03	e03_t020	2	556	Conclusion	62	chapter
+e03_t040	e03	e03_t020	2	557	Notes	62	chapter
+e03_t041	e03	e03_t020	2	558	Suggested Readings	65	chapter
+e03_t042	e03		1	559	Development of the Organization of Recorded Information in Western Civilization	67	chapter
+e03_t043	e03	e03_t042	2	560	Inventories, Bibliographies, Catalogs, and Codification	67	chapter
+e03_t044	e03	e03_t043	3	561	Antiquity	67	chapter
+e03_t045	e03	e03_t043	3	562	Middle Ages	69	chapter
+e03_t046	e03	e03_t043	3	563	European Renaissance	70	chapter
+e03_t047	e03	e03_t043	3	564	From Inventories to Finding Lists to Collocating Devices	71	chapter
+e03_t048	e03	e03_t043	3	565	Period of Codification	73	chapter
+e03_t049	e03	e03_t042	2	566	Twentieth Century	75	chapter
+e03_t050	e03	e03_t049	3	567	Description	75	chapter
+e03_t051	e03	e03_t049	3	568	Subject Access	77	chapter
+e03_t052	e03	e03_t051	4	569	Verbal Subject Access	77	chapter
+e03_t053	e03	e03_t051	4	570	Classification	78	chapter
+e03_t054	e03	e03_t049	3	571	Special Materials	80	chapter
+e03_t055	e03	e03_t054	4	572	Archives	80	chapter
+e03_t056	e03	e03_t054	4	573	Museums (Art and Object Collections)	80	chapter
+e03_t057	e03	e03_t054	4	574	Subject Access to Special Materials	81	chapter
+e03_t058	e03	e03_t049	3	575	Mechanization of Bibliography	81	chapter
+e03_t059	e03	e03_t058	4	576	The Documentation Movement	81	chapter
+e03_t060	e03	e03_t058	4	577	Library Automation	83	chapter
+e03_t061	e03	e03_t042	2	578	Conclusion	84	chapter
+e03_t062	e03	e03_t042	2	579	Notes	84	chapter
+e03_t063	e03	e03_t042	2	580	Suggested Readings	85	chapter
+e03_t064	e03		1	581	Metadata	89	chapter
+e03_t065	e03	e03_t064	2	582	The Basics of Metadata	91	chapter
+e03_t066	e03	e03_t064	2	583	Metadata Schemas	94	chapter
+e03_t067	e03	e03_t064	2	584	Metadata Characteristics	95	chapter
+e03_t068	e03	e03_t064	2	585	Categories of Metadata	96	chapter
+e03_t069	e03	e03_t068	3	586	Administrative Metadata	96	chapter
+e03_t070	e03	e03_t069	4	587	Technical Metadata	98	chapter
+e03_t071	e03	e03_t069	4	588	Preservation Metadata	98	chapter
+e03_t072	e03	e03_t069	4	589	Rights and Access Metadata	99	chapter
+e03_t073	e03	e03_t069	4	590	Meta-Metadata	99	chapter
+e03_t074	e03	e03_t068	3	591	Structural Metadata	100	chapter
+e03_t075	e03	e03_t074	4	592	Implementation of Structural Metadata	101	chapter
+e03_t076	e03	e03_t075	5	593	METS (Metadata Encoding & Transmission Standard)	101	chapter
+e03_t077	e03	e03_t068	3	594	Descriptive Metadata	102	chapter
+e03_t078	e03	e03_t064	2	595	Metadata Models	103	chapter
+e03_t079	e03	e03_t078	3	596	Functional Requirements for Bibliographic Records (FRBR)	103	chapter
+e03_t080	e03	e03_t079	4	597	User Tasks	104	chapter
+e03_t081	e03	e03_t079	4	598	FRBR Entities and Attributes	106	chapter
+e03_t082	e03	e03_t079	4	599	FRBR Relationships	107	chapter
+e03_t083	e03	e03_t078	3	600	Resource Description Framework (RDF)	109	chapter
+e03_t084	e03	e03_t078	3	601	DCMI Abstract Model (DCAM)	113	chapter
+e03_t085	e03	e03_t064	2	602	Metadata Management Tools	114	chapter
+e03_t086	e03	e03_t085	3	603	Application Profiles	114	chapter
+e03_t087	e03	e03_t085	3	604	Metadata Registries	116	chapter
+e03_t088	e03	e03_t085	3	605	Crosswalks	116	chapter
+e03_t089	e03	e03_t085	3	606	Harvesting Tools and Templates	117	chapter
+e03_t090	e03	e03_t064	2	607	Metadata and Cataloging	117	chapter
+e03_t091	e03	e03_t064	2	608	Conclusion	120	chapter
+e03_t092	e03	e03_t064	2	609	Notes	121	chapter
+e03_t093	e03	e03_t064	2	610	Suggested Readings	125	chapter
+e03_t094	e03		1	611	Encoding Standards	129	chapter
+e03_t095	e03	e03_t094	2	612	Encoding of Characters	130	chapter
+e03_t096	e03	e03_t094	2	613	Encoding of Records	131	chapter
+e03_t097	e03	e03_t096	3	614	MARC (MAchine-Readable Cataloging)	132	chapter
+e03_t098	e03	e03_t097	4	615	MARC 21	137	chapter
+e03_t099	e03	e03_t097	4	616	UNIMARC	140	chapter
+e03_t100	e03	e03_t097	4	617	The Future of MARC	141	chapter
+e03_t101	e03	e03_t096	3	618	SGML (Standard Generalized Markup Language)	142	chapter
+e03_t102	e03	e03_t101	4	619	HTML (HyperText Markup Language)	143	chapter
+e03_t103	e03	e03_t101	4	620	XML (Extensible Markup Language)	144	chapter
+e03_t104	e03	e03_t103	5	621	TEI (Text Encoding Initiative) Schema	147	chapter
+e03_t105	e03	e03_t103	5	622	EAD (Encoded Archival Description) DTD and Schema	147	chapter
+e03_t106	e03	e03_t103	5	623	ONIX (Online Information eXchange) DTD and Schema	149	chapter
+e03_t107	e03	e03_t103	5	624	MARCXML Schema and MODS	153	chapter
+e03_t108	e03	e03_t094	2	625	Conclusion	153	chapter
+e03_t109	e03	e03_t094	2	626	Notes	155	chapter
+e03_t110	e03	e03_t094	2	627	Suggested Readings	157	chapter
+e03_t111	e03		1	628	Systems and System Design	159	chapter
+e03_t112	e03	e03_t111	2	629	Systems	159	chapter
+e03_t113	e03	e03_t112	3	630	Databases	161	chapter
+e03_t114	e03	e03_t112	3	631	Bibliographic Networks	163	chapter
+e03_t115	e03	e03_t112	3	632	Integrated Library Systems (ILSs)	164	chapter
+e03_t116	e03	e03_t115	4	633	History of ILS	164	chapter
+e03_t117	e03	e03_t115	4	634	ILS Developments	165	chapter
+e03_t118	e03	e03_t115	4	634	Development of Online Public Access Catalogs (OPACs)	166	chapter
+e03_t119	e03	e03_t111	2	635	System Design	169	chapter
+e03_t120	e03	e03_t119	3	636	Organization of Information and System Design	169	chapter
+e03_t121	e03	e03_t119	3	637	Searching Methods	170	chapter
+e03_t122	e03	e03_t119	3	638	Retrieval Models	171	chapter
+e03_t123	e03	e03_t119	3	639	Standardization and Systems	172	chapter
+e03_t124	e03	e03_t123	4	640	Display	173	chapter
+e03_t125	e03	e03_t124	5	641	Display of Retrieved Results	173	chapter
+e03_t126	e03	e03_t124	5	642	Display of Records	174	chapter
+e03_t127	e03	e03_t124	5	643	Display Guidelines	176	chapter
+e03_t128	e03	e03_t123	4	644	Basic Search Queries	177	chapter
+e03_t129	e03	e03_t123	4	645	Initial Articles	179	chapter
+e03_t130	e03	e03_t123	4	646	Truncation, Boolean Operators, and Proximity	179	chapter
+e03_t131	e03	e03_t123	4	647	Punctuation	180	chapter
+e03_t132	e03	e03_t119	3	648	Federated Searching and Z30.50	181	chapter
+e03_t133	e03	e03_t132	4	649	Z30.50	183	chapter
+e03_t134	e03	e03_t119	3	650	User-Centered System Design	184	chapter
+e03_t135	e03	e03_t134	4	651	Universal Design	185	chapter
+e03_t136	e03	e03_t134	4	652	Multiple Languages/Scripts	185	chapter
+e03_t137	e03	e03_t134	4	653	Other Aids for Users	186	chapter
+e03_t138	e03	e03_t119	3	654	Authority Control Integration	187	chapter
+e03_t139	e03	e03_t111	2	655	Conclusion	190	chapter
+e03_t140	e03	e03_t111	2	656	Notes	191	chapter
+e03_t141	e03	e03_t111	2	657	Suggested Readings	196	chapter
+e03_t142	e03		1	658	Metadata: Description	199	chapter
+e03_t143	e03	e03_t142	2	659	Units to be Described	200	chapter
+e03_t144	e03	e03_t143	3	660	Finite versus Continuing Resources	201	chapter
+e03_t145	e03	e03_t143	3	661	FRBR's Entities	202	chapter
+e03_t146	e03	e03_t142	2	662	Creation of Surrogate Records	203	chapter
+e03_t147	e03	e03_t146	3	663	Bibliographic and General Metadata Schemas	205	chapter
+e03_t148	e03	e03_t147	4	664	International Standard Bibliographic Description (ISBD)	205	chapter
+e03_t149	e03	e03_t147	4	665	Anglo-American Cataloguing Rules, Second Edition, 2002 Revision (AACR2R)	209	chapter
+e03_t150	e03	e03_t147	4	666	The Dublin Core (DC)	213	chapter
+e03_t151	e03	e03_t147	4	667	Metadata Object Description Schema (MODS)	219	chapter
+e03_t152	e03	e03_t146	3	668	Domain-Specific Metadata Schemas	220	chapter
+e03_t153	e03	e03_t152	4	669	General International Standard Archival Description (ISAD(G))	220	chapter
+e03_t154	e03	e03_t152	4	670	Describing Archives: A Content Standard (DACS)	222	chapter
+e03_t155	e03	e03_t152	4	671	Encoded Archival Description (EAD)	224	chapter
+e03_t156	e03	e03_t152	4	672	TEI (Text Encoding Initiative) Headers	225	chapter
+e03_t157	e03	e03_t152	4	673	FGDC (Federal Geographic Data Committee) Content Standard for Digital Geospatial Metadata (CSDGM)	225	chapter
+e03_t158	e03	e03_t152	4	674	VRA (Visual Resources Association) Core	227	chapter
+e03_t159	e03	e03_t152	4	675	Categories for the Description of Works of Art (CDWA)	229	chapter
+e03_t160	e03	e03_t152	4	676	Cataloging Cultural Objects (CCO)	230	chapter
+e03_t161	e03	e03_t152	4	677	ONIX (ONline Informatino eXchange)	231	chapter
+e03_t162	e03	e03_t146	3	678	Other Surrogate Record Types	232	chapter
+e03_t163	e03	e03_t162	4	679	Index and Bibliography Records	232	chapter
+e03_t164	e03	e03_t162	4	680	On-the-Fly Records	232	chapter
+e03_t165	e03	e03_t142	2	681	Conclusion	233	chapter
+e03_t166	e03	e03_t142	2	682	Notes	235	chapter
+e03_t167	e03	e03_t142	2	683	Suggested Readings	240	chapter
+e03_t168	e03		1	684	Metadata: Access and Authority Control	245	chapter
+e03_t169	e03	e03_t168	2	685	Access	245	chapter
+e03_t170	e03	e03_t168	2	686	Bibliographic Relationships	246	chapter
+e03_t171	e03	e03_t168	2	687	Authority Control	249	chapter
+e03_t172	e03	e03_t171	3	688	Authority Work	252	chapter
+e03_t173	e03	e03_t171	3	689	Authority Files	254	chapter
+e03_t174	e03	e03_t171	3	690	International Authority Control	256	chapter
+e03_t175	e03	e03_t168	2	691	Models and Standards for Authority Control	258	chapter
+e03_t176	e03	e03_t175	3	692	General Bibliographic Models and Standards	258	chapter
+e03_t177	e03	e03_t176	4	693	Functional Requirements for Bibliographic Records (FRBR)	259	chapter
+e03_t178	e03	e03_t176	4	694	Functional Requirements for Authority Data (FRAD)	259	chapter
+e03_t179	e03	e03_t176	4	695	Anglo-American Cataloguing Rules, Second Edition, 2002 Revision (AACR2R)	262	chapter
+e03_t189	e03	e03_t179	5	696	Primary Access Point	262	chapter
+e03_t190	e03	e03_t179	5	697	Additional Access Points	273	chapter
+e03_t191	e03	e03_t179	5	698	Headings for Access Points	274	chapter
+e03_t192	e03	e03_t176	4	699	Statement of International Cataloguing Principles and RDA: Resource Description and Access	281	chapter
+e03_t193	e03	e03_t176	4	700	Dublin Core Agents	285	chapter
+e03_t194	e03	e03_t176	4	701	Metadata Authority Description Schema (MADS)	285	chapter
+e03_t195	e03	e03_t175	3	702	Standards for Archives	285	chapter
+e03_t196	e03	e03_t195	4	703	International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR (CPF))	286	chapter
+e03_t197	e03	e03_t195	4	704	Encoded Archival Context (EAC)	287	chapter
+e03_t198	e03	e03_t195	4	705	Describing Archives: A Content Standard (DACS)	287	chapter
+e03_t199	e03	e03_t175	3	706	Standards for Art and Museums	288	chapter
+e03_t200	e03	e03_t199	4	707	Cataloging Cultural Objects (CCO)	288	chapter
+e03_t201	e03	e03_t199	4	708	Categories for the Description of Works of Art (CDWA)	291	chapter
+e03_t202	e03	e03_t199	4	709	VRA (Visual Resources Association) Core	292	chapter
+e03_t203	e03	e03_t168	2	710	Semantic Web	293	chapter
+e03_t204	e03	e03_t168	2	711	Conclusion	293	chapter
+e03_t205	e03	e03_t168	2	712	Notes	294	chapter
+e03_t206	e03	e03_t168	2	713	Suggested Readings	299	chapter
+e03_t207	e03		1	714	Subject Analysis	303	chapter
+e03_t208	e03	e03_t207	2	715	What is Subject Analysis?	305	chapter
+e03_t209	e03	e03_t207	2	716	Challenges in Subject Analysis	306	chapter
+e03_t210	e03	e03_t209	3	717	Cultural Differences	307	chapter
+e03_t211	e03	e03_t209	3	718	Consistency	307	chapter
+e03_t212	e03	e03_t209	3	719	Nontextual Information	308	chapter
+e03_t213	e03	e03_t209	3	720	Exhaustivity	310	chapter
+e03_t214	e03	e03_t209	3	721	Objectivity	313	chapter
+e03_t215	e03	e03_t209	3	722	Differences in Methods Used	314	chapter
+e03_t216	e03	e03_t215	4	723	Langridge's Approach	314	chapter
+e03_t217	e03	e03_t215	4	724	Wilson's Approaches	315	chapter
+e03_t218	e03	e03_t215	4	725	Use-based Approaches	316	chapter
+e03_t219	e03	e03_t207	2	726	Conceptual Analysis Process	317	chapter
+e03_t220	e03	e03_t219	3	727	Item Examination	317	chapter
+e03_t221	e03	e03_t219	3	728	Content Examination	320	chapter
+e03_t222	e03	e03_t221	4	729	Identification of Concepts	320	chapter
+e03_t223	e03	e03_t222	5	730	Topics Used as Subject Concepts	321	chapter
+e03_t224	e03	e03_t222	5	731	Names Used as Subject Concepts	321	chapter
+e03_t225	e03	e03_t222	5	732	Chronological Elements	322	chapter
+e03_t226	e03	e03_t221	4	733	Content Characteristics	322	chapter
+e03_t227	e03	e03_t226	5	734	Research Methods	323	chapter
+e03_t228	e03	e03_t226	5	735	Point of View	323	chapter
+e03_t229	e03	e03_t226	5	736	Language, Tone, Audience, and Intellectual Level	323	chapter
+e03_t230	e03	e03_t226	5	737	Form and Genre	324	chapter
+e03_t231	e03	e03_t221	4	738	Content Examination Strategies	326	chapter
+e03_t232	e03	e03_t219	3	739	Stages in Aboutness Determination	326	chapter
+e03_t233	e03	e03_t207	2	740	Next Steps in Subject Analysis	327	chapter
+e03_t234	e03	e03_t207	2	741	Conclusion	328	chapter
+e03_t235	e03	e03_t207	2	742	Notes	328	chapter
+e03_t236	e03	e03_t207	2	743	Suggested Readings	331	chapter
+e03_t237	e03		1	744	Systems for Vocabularly Control	333	chapter
+e03_t238	e03	e03_t237	2	745	Controlled Vocabularies	334	chapter
+e03_t239	e03	e03_t237	2	746	Controlled Vocabularies Challenges	336	chapter
+e03_t240	e03	e03_t239	3	747	Specific vs. General Terms	336	chapter
+e03_t241	e03	e03_t239	3	748	Synonymous Concepts	337	chapter
+e03_t242	e03	e03_t239	3	749	Word Form for One-Word Terms	337	chapter
+e03_t243	e03	e03_t239	3	750	Sequence and Form for Multiword Terms and Phrases	338	chapter
+e03_t244	e03	e03_t239	3	751	Homographs and Homophones	338	chapter
+e03_t245	e03	e03_t239	3	752	Qualification of Terms	339	chapter
+e03_t246	e03	e03_t239	3	753	Abbreviations and Acronyms	339	chapter
+e03_t247	e03	e03_t239	3	754	Popular vs. Technical Terms	340	chapter
+e03_t248	e03	e03_t239	3	755	Subdivision of Terms	340	chapter
+e03_t249	e03	e03_t237	2	756	Precoordination vs. Postcoordination	340	chapter
+e03_t250	e03	e03_t237	2	757	General Principles for Creating Controlled Vocabularies	341	chapter
+e03_t251	e03	e03_t250	3	758	Specificity	341	chapter
+e03_t252	e03	e03_t250	3	759	Literary Warrant	342	chapter
+e03_t253	e03	e03_t250	3	760	Direct Entry	342	chapter
+e03_t254	e03	e03_t237	2	761	General Principles for Applying Controlled Vocabulary Terms	342	chapter
+e03_t255	e03	e03_t254	3	762	Specific Entry and Coextensive Entry	343	chapter
+e03_t256	e03	e03_t254	3	763	Number of Terms Assigned	344	chapter
+e03_t257	e03	e03_t254	3	764	Concepts Not in Controlled Vocabulary	345	chapter
+e03_t258	e03	e03_t237	2	765	Index Terms for Names	345	chapter
+e03_t259	e03	e03_t237	2	766	Mechanics of Controlled Vocabularies	345	chapter
+e03_t260	e03	e03_t237	2	767	Types of Controlled Vocabularies	349	chapter
+e03_t261	e03	e03_t260	3	768	Subject Heading Lists	349	chapter
+e03_t262	e03	e03_t261	4	769	Library of Congress Subject Headings (LCSH)	349	chapter
+e03_t263	e03	e03_t261	4	770	Sears List of Subject Headings (Sears)	349	chapter
+e03_t264	e03	e03_t261	4	771	Medical Subject Headings (MeSH)	352	chapter
+e03_t265	e03	e03_t260	3	772	Thesauri	354	chapter
+e03_t266	e03	e03_t265	4	773	Art & Architecture Thesaurus (AAT)	354	chapter
+e03_t267	e03	e03_t265	4	774	Thesaurus of ERIC Descriptors	356	chapter
+e03_t268	e03	e03_t260	3	775	Ontologies	357	chapter
+e03_t269	e03	e03_t237	2	776	Natural Language Approaches to Subjects	359	chapter
+e03_t270	e03	e03_t269	3	777	Natural Language Processingn (NLP)	360	chapter
+e03_t271	e03	e03_t269	3	778	Keywords	363	chapter
+e03_t272	e03	e03_t269	3	779	Tagging and Folksonomies	364	chapter
+e03_t273	e03	e03_t237	2	780	Conclusion	367	chapter
+e03_t274	e03	e03_t237	2	781	Notes	368	chapter
+e03_t275	e03	e03_t237	2	782	Suggested Readings	371	chapter
+e03_t276	e03		1	783	Systems for Categorization	375	chapter
+e03_t277	e03	e03_t276	2	784	What Are Categories, Classifications, and Taxonomies?	376	chapter
+e03_t278	e03	e03_t276	2	785	Theory of Categorization	379	chapter
+e03_t279	e03	e03_t278	3	786	The Rise and Fall of the Classical Theory of Categories	380	chapter
+e03_t280	e03	e03_t279	4	787	Cracks in the Classical Theory	380	chapter
+e03_t281	e03	e03_t279	4	788	Prototype Theory	382	chapter
+e03_t282	e03	e03_t276	2	789	Bibliographic Classification	383	chapter
+e03_t283	e03	e03_t282	3	790	Hierarchical, Enumerative, and Faceted Classifications	384	chapter
+e03_t284	e03	e03_t282	3	791	Major Bibliographic Classification Schemes	388	chapter
+e03_t285	e03	e03_t276	2	792	Classification Concepts	390	chapter
+e03_t286	e03	e03_t285	3	793	Broad vs. Close Classification	390	chapter
+e03_t287	e03	e03_t285	3	794	Classification of Knowledge vs. Classification of a Particular Collection	391	chapter
+e03_t288	e03	e03_t285	3	795	Integrity of Numbers vs. Keeping Pace with Knowledge	392	chapter
+e03_t289	e03	e03_t285	3	796	Fixed vs. Relative Location	394	chapter
+e03_t290	e03	e03_t285	3	797	Closed vs. Open Stacks	394	chapter
+e03_t291	e03	e03_t285	3	798	Location Device vs. Collocation Device	395	chapter
+e03_t292	e03	e03_t285	3	799	Classification of Serials vs. Alphabetical Order of Serials	396	chapter
+e03_t293	e03	e03_t285	3	800	Classification of Monographic Series (Classified Separately vs. Classified as a Set)	397	chapter
+e03_t294	e03	e03_t276	2	801	Systems for Categorization and the Internet	398	chapter
+e03_t295	e03	e03_t294	3	802	Categories and Taxonomies on the Web	399	chapter
+e03_t296	e03	e03_t294	3	803	Classification on the Internet	402	chapter
+e03_t297	e03	e03_t294	3	804	Clustering Search Results	404	chapter
+e03_t298	e03	e03_t276	2	805	Conclusion	405	chapter
+e03_t299	e03	e03_t276	2	806	Notes	407	chapter
+e03_t300	e03	e03_t276	2	807	Suggested Readings	410	chapter
+e03_t301	e03		1	808	Conclusion	417	chapter
+e03_t302	e03	e03_t301	2	809	Note	418	chapter
+e03_t303	e03		1	809	Appendix A: An Approach to Subject Analysis	419	appendix
+e03_t304	e03	e03_t303	2	810	Example	420	appendix
+e03_t305	e03		1	811	Appendix B: Arrangement of Physical Information Resources in Libraries	429	appendix
+e03_t306	e03	e03_t305	2	812	Notes	432	appendix
+e03_t307	e03		1	813	Appendix C: Arrangement of Metadata Displays	433	appendix
+e03_t308	e03	e03_t307	2	814	Filing History	434	appendix
+e03_t309	e03	e03_t307	2	815	General Rules for Arrangement	435	appendix
+e03_t310	e03	e03_t307	2	816	Filing/Display Dilemmas	436	appendix
+e03_t311	e03	e03_t307	2	817	Notes	439	appendix
+e03_t312	e03		1	818	Glossary	441	glossary
+e03_t313	e03		1	819	Selected Bibliography	479	bibliography
+e03_t314	e03		1	820	Index	499	index
+e04_t001	e04		1	821	Organization of Recorded Information	1	chapter
+e04_t002	e04	e04_t001	2	822	The Need to Organize	2	chapter
+e04_t003	e04	e04_t001	2	823	The Nature of Information	5	chapter
+e04_t004	e04	e04_t003	3	824	The Nature of the Organization of Recorded Information	6	chapter
+e04_t005	e04	e04_t001	2	825	Organization of Information in Different Contexts	12	chapter
+e04_t006	e04	e04_t005	3	826	Libraries	12	chapter
+e04_t007	e04	e04_t005	3	827	Archives	20	chapter
+e04_t008	e04	e04_t005	3	828	Museums (Art and Object Collections)	22	chapter
+e04_t009	e04	e04_t005	3	829	Online Settings	25	chapter
+e04_t010	e04	e04_t009	4	830	The Internet	25	chapter
+e04_t011	e04	e04_t009	4	831	Semantic Web and Linked Data	28	chapter
+e04_t012	e04	e04_t009	4	832	Digital Collections	36	chapter
+e04_t013	e04	e04_t009	4	833	Information Architecture	40	chapter
+e04_t014	e04	e04_t005	3	834	Indexing and Abstracting	43	chapter
+e04_t015	e04	e04_t014	4	835	Indexing	43	chapter
+e04_t016	e04	e04_t014	4	836	Abstracting	45	chapter
+e04_t017	e04	e04_t005	3	837	Records Management	46	chapter
+e04_t018	e04	e04_t005	3	838	Personal Information Management	48	chapter
+e04_t019	e04	e04_t005	3	839	Knowledge Management	49	chapter
+e04_t020	e04	e04_t001	2	840	Conclusion	52	chapter
+e04_t021	e04	e04_t001	2	841	Notes	55	chapter
+e04_t022	e04	e04_t001	2	842	Suggested Readings	62	chapter
+e04_t023	e04		1	843	Development of the Organization of Recorded Information in Western Civilization	67	chapter
+e04_t024	e04	e04_t023	2	844	Inventories, Bibliographies, Catalogs, and Codification	68	chapter
+e04_t025	e04	e04_t024	3	845	Antiquity	68	chapter
+e04_t026	e04	e04_t024	3	846	Middle Ages	69	chapter
+e04_t027	e04	e04_t024	3	847	European Renaissance	71	chapter
+e04_t028	e04	e04_t024	3	848	From Inventories to Finding Lists to Collocating Devices	72	chapter
+e04_t029	e04	e04_t024	3	849	Period of Codification	75	chapter
+e04_t030	e04	e04_t023	2	850	The Twentieth Century	78	chapter
+e04_t031	e04	e04_t030	3	851	Description	78	chapter
+e04_t032	e04	e04_t030	3	852	Subject Access	81	chapter
+e04_t033	e04	e04_t032	4	853	Verbal Subject Access	81	chapter
+e04_t034	e04	e04_t032	4	854	Classification	82	chapter
+e04_t035	e04	e04_t030	3	855	Special Materials	83	chapter
+e04_t036	e04	e04_t035	4	856	Archives	83	chapter
+e04_t037	e04	e04_t035	4	857	Museums (Art and Object Collections)	85	chapter
+e04_t038	e04	e04_t035	4	858	Subject Access to Special Materials	85	chapter
+e04_t039	e04	e04_t030	3	859	Mechanization of Bibliography	86	chapter
+e04_t040	e04	e04_t039	4	860	The Documentation Movement	86	chapter
+e04_t041	e04	e04_t039	4	861	Library Automation	88	chapter
+e04_t042	e04	e04_t023	2	862	Conclusion	89	chapter
+e04_t043	e04	e04_t023	2	863	Notes	91	chapter
+e04_t044	e04	e04_t023	2	864	Suggested Readings	95	chapter
+e04_t045	e04		1	865	Retrieval Tools	97	chapter
+e04_t046	e04	e04_t045	2	866	The Need for Retrieval Tools	97	chapter
+e04_t047	e04	e04_t045	2	867	The Basic Retrieval Tools, Their Formats, and Their Functions	98	chapter
+e04_t048	e04	e04_t047	3	868	Bibliographies	99	chapter
+e04_t049	e04	e04_t047	3	869	Catalogs	101	chapter
+e04_t050	e04	e04_t049	4	870	Purposes of Catalogs	102	chapter
+e04_t051	e04	e04_t049	4	871	Forms of Catalogs	105	chapter
+e04_t052	e04	e04_t049	4	872	Arrangement and Displays within Catalogs	111	chapter
+e04_t053	e04	e04_t047	3	873	Indexes	118	chapter
+e04_t054	e04	e04_t047	3	874	Finding Aids	122	chapter
+e04_t055	e04	e04_t047	3	875	Registers and Other Museum Databases	126	chapter
+e04_t056	e04	e04_t047	3	876	Search Engines	128	chapter
+e04_t057	e04	e04_t047	3	877	Directories	131	chapter
+e04_t058	e04	e04_t045	2	878	The Need for Retrieval Tools Revisited	131	chapter
+e04_t059	e04	e04_t045	2	879	Conclusion	132	chapter
+e04_t060	e04	e04_t045	2	880	Notes	134	chapter
+e04_t061	e04	e04_t045	2	881	Suggested Readings	137	chapter
+e04_t062	e04		1	882	Systems and System Design	139	chapter
+e04_t063	e04	e04_t062	2	883	Systems	139	chapter
+e04_t064	e04	e04_t063	3	884	Databases	141	chapter
+e04_t065	e04	e04_t063	3	885	Bibliographic Networks	143	chapter
+e04_t066	e04	e04_t063	3	886	Integrated Library Systems (ILSs)	144	chapter
+e04_t067	e04	e04_t066	4	887	History of Library Systems	146	chapter
+e04_t068	e04	e04_t066	4	888	Developments in Library Systems	146	chapter
+e04_t069	e04	e04_t066	4	889	Development of Online Public Access Catalogs	148	chapter
+e04_t070	e04	e04_t062	2	890	System Design	151	chapter
+e04_t071	e04	e04_t070	3	891	Organization of Information and System Design	151	chapter
+e04_t072	e04	e04_t070	3	892	Searching Methods	152	chapter
+e04_t073	e04	e04_t070	3	893	Retrieval Models	153	chapter
+e04_t074	e04	e04_t070	3	894	Standardization and Systems	154	chapter
+e04_t075	e04	e04_t074	4	895	Display	155	chapter
+e04_t076	e04	e04_t074	4	896	Basic Search Queries	160	chapter
+e04_t077	e04	e04_t074	4	897	Initial Arcticles	162	chapter
+e04_t078	e04	e04_t074	4	898	Truncation, Boolean Operators, and Proximity	162	chapter
+e04_t079	e04	e04_t074	4	899	Punctuation	163	chapter
+e04_t080	e04	e04_t070	3	900	Federated Searching and Z30.50	164	chapter
+e04_t081	e04	e04_t070	3	901	User-Centered System Design	166	chapter
+e04_t082	e04	e04_t081	4	902	Universal Design	167	chapter
+e04_t083	e04	e04_t081	4	903	Multiple Languages/Scripts	168	chapter
+e04_t084	e04	e04_t081	4	904	Other Aids for Users	168	chapter
+e04_t085	e04	e04_t070	3	905	Authority Control Integration	169	chapter
+e04_t086	e04	e04_t062	2	906	Conclusion	172	chapter
+e04_t087	e04	e04_t062	2	907	Notes	174	chapter
+e04_t088	e04	e04_t062	2	908	Suggested Readings	179	chapter
+e04_t089	e04		1	909	Introduction to Metadata	181	chapter
+e04_t090	e04	e04_t089	2	910	The Basics of Metadata	182	chapter
+e04_t091	e04	e04_t089	2	911	Metadata Schemas	187	chapter
+e04_t092	e04	e04_t089	2	912	Metadata Characteristics	189	chapter
+e04_t093	e04	e04_t089	2	913	Categories of Metadata	190	chapter
+e04_t094	e04	e04_t093	3	914	Descriptive Metadata	190	chapter
+e04_t095	e04	e04_t093	3	915	Administrative Metadata	191	chapter
+e04_t096	e04	e04_t095	4	916	Technical Metadata	192	chapter
+e04_t097	e04	e04_t095	4	917	Preservation Metadata	193	chapter
+e04_t098	e04	e04_t095	4	918	Rights and Access Metadata	195	chapter
+e04_t099	e04	e04_t095	4	919	Meta-Metadata	196	chapter
+e04_t100	e04	e04_t093	3	920	Structural Metadata	196	chapter
+e04_t101	e04	e04_t100	4	921	METS (Metadata Encoding & Transmission Standard)	198	chapter
+e04_t102	e04	e04_t089	2	922	Metadata Management Tools	199	chapter
+e04_t103	e04	e04_t102	3	923	Application Profiles	200	chapter
+e04_t104	e04	e04_t102	3	924	Metadata Registries	201	chapter
+e04_t105	e04	e04_t102	3	925	Crosswalks	201	chapter
+e04_t106	e04	e04_t102	3	926	Other Tools	202	chapter
+e04_t107	e04	e04_t089	2	927	Metadata Models	203	chapter
+e04_t108	e04	e04_t107	3	928	IFLA's "Functional Requirements" Family of Standards	204	chapter
+e04_t109	e04	e04_t108	4	929	User Tasks	206	chapter
+e04_t110	e04	e04_t108	4	930	FRBR Entities and Attributes	209	chapter
+e04_t111	e04	e04_t108	4	931	FRBR Relationships	212	chapter
+e04_t112	e04	e04_t108	4	932	IFLA Library Reference Model	214	chapter
+e04_t113	e04	e04_t107	3	933	Archives: EGAD's Records in Contexts (RiC)	221	chapter
+e04_t114	e04	e04_t107	3	934	Museums: CIDOC Conceptual Reference Model (CRM)	222	chapter
+e04_t115	e04	e04_t107	3	935	W3C's Resource Description Framework (RDF)	225	chapter
+e04_t116	e04	e04_t107	3	936	DCMI Abstract Model (DCAM)	232	chapter
+e04_t117	e04	e04_t089	2	937	Metadata and Cataloging	234	chapter
+e04_t118	e04	e04_t089	2	938	Conclusion	237	chapter
+e04_t119	e04	e04_t089	2	939	Notes	238	chapter
+e04_t120	e04	e04_t089	2	940	Suggested Readings	245	chapter
+e04_t121	e04		1	941	Encoding Standards	249	chapter
+e04_t122	e04	e04_t121	2	942	Encoding of Characters	251	chapter
+e04_t123	e04	e04_t121	2	943	Encoding of Records	251	chapter
+e04_t124	e04	e04_t121	2	944	MARC (MAchine-Readable Cataloging)	253	chapter
+e04_t125	e04	e04_t124	3	945	MARC21	262	chapter
+e04_t126	e04	e04_t124	3	946	UNIMARC	263	chapter
+e04_t127	e04	e04_t124	3	947	The Future of MARC	263	chapter
+e04_t128	e04	e04_t121	2	948	SGML (Standard Generalized Markup Language)	264	chapter
+e04_t129	e04	e04_t128	3	940	HTML (Hypertext Markup Language)	266	chapter
+e04_t130	e04	e04_t128	3	941	XML (Extensible Markup Language)	269	chapter
+e04_t131	e04	e04_t130	4	942	TEI (Text Encoding Initiative) Schema	271	chapter
+e04_t132	e04	e04_t130	4	943	EAD (Encoded Archival Description) Schema	274	chapter
+e04_t133	e04	e04_t130	4	944	ONIX (Online Information Exchange) DTD and Schema	274	chapter
+e04_t134	e04	e04_t130	4	945	MARCXML Schema and MODS	278	chapter
+e04_t135	e04	e04_t121	2	946	BIBFRAME: A Future Standard?	278	chapter
+e04_t136	e04	e04_t121	2	947	Conclusion	284	chapter
+e04_t137	e04	e04_t121	2	948	Notes	286	chapter
+e04_t138	e04	e04_t121	2	940	Suggested Readings	289	chapter
+e04_t139	e04		1	941	Resource Description	291	chapter
+e04_t140	e04	e04_t139	2	942	Some Preliminary Considerations	293	chapter
+e04_t141	e04	e04_t140	3	943	Resource Types	293	chapter
+e04_t142	e04	e04_t140	3	944	FRBR Entities	294	chapter
+e04_t143	e04	e04_t140	3	945	Mode of Issuance and Level of Description	295	chapter
+e04_t144	e04	e04_t140	3	946	Sources	299	chapter
+e04_t145	e04	e04_t140	3	947	Relationships	300	chapter
+e04_t146	e04	e04_t140	3	948	Common Attributes across Resource Types	302	chapter
+e04_t147	e04	e04_t146	4	949	Titles, or, What Is It Called?	302	chapter
+e04_t148	e04	e04_t146	4	950	Editions, or, Which Version Is It?	304	chapter
+e04_t149	e04	e04_t146	4	951	Dissemination Information, or, Where Did It Come From and When?	305	chapter
+e04_t150	e04	e04_t146	4	952	Physical Description, or, What Does It Look Like?	307	chapter
+e04_t151	e04	e04_t146	4	953	Creators, or, Who Is Responsible for It?	308	chapter
+e04_t152	e04	e04_t146	4	954	Other Common Characteristics	310	chapter
+e04_t153	e04	e04_t139	2	955	Creation of Metadata Descriptions	310	chapter
+e04_t154	e04	e04_t153	3	956	Bibliographic and General Metadata Schemas	312	chapter
+e04_t155	e04	e04_t154	4	957	RDA: Resource Description & Access	314	chapter
+e04_t156	e04	e04_t154	4	958	International Standard Bibliographic Description (ISBD)	326	chapter
+e04_t157	e04	e04_t154	4	959	Anglo-American Cataloguing Rules, Second Edition (AACR2)	331	chapter
+e04_t158	e04	e04_t154	4	960	The Dublin Core (DC)	331	chapter
+e04_t159	e04	e04_t154	4	961	Metadata Object Description Schema (MODS)	337	chapter
+e04_t160	e04	e04_t153	3	962	Archives Metadata Standards	341	chapter
+e04_t161	e04	e04_t160	4	963	General International Standard Archival Description (ISAD(G))	341	chapter
+e04_t162	e04	e04_t160	4	964	Describing Archives: A Content Standard (DACS)	343	chapter
+e04_t163	e04	e04_t160	4	965	Encoded Archival Description (EAD)	346	chapter
+e04_t164	e04	e04_t153	3	966	Other Domain-Specific Metadata Schemas	347	chapter
+e04_t165	e04	e04_t164	4	967	TEI (Text Encoding Initiative) Headers	347	chapter
+e04_t166	e04	e04_t164	4	968	Cataloging Cultural Objects (CCO)	348	chapter
+e04_t167	e04	e04_t164	4	969	VRA (Visual Resources Association) Core	351	chapter
+e04_t168	e04	e04_t164	4	970	Categories for the Description of Works of Art (CDWA)	353	chapter
+e04_t169	e04	e04_t164	4	971	ONIX (Online Information Exchange)	355	chapter
+e04_t170	e04	e04_t139	2	972	Conclusion	357	chapter
+e04_t171	e04	e04_t139	2	973	Notes	359	chapter
+e04_t172	e04	e04_t139	2	974	Suggested Readings	365	chapter
+e04_t173	e04		1	975	Access and Authority Control	369	chapter
+e04_t174	e04	e04_t173	2	976	Access	369	chapter
+e04_t175	e04	e04_t173	2	977	Bibliographic Relationships	370	chapter
+e04_t176	e04	e04_t173	2	978	Authority Control	373	chapter
+e04_t177	e04	e04_t176	3	979	Authority Work	377	chapter
+e04_t178	e04	e04_t176	3	980	Authority Files	381	chapter
+e04_t179	e04	e04_t176	3	981	International Authority Control Efforts	383	chapter
+e04_t180	e04	e04_t173	2	982	General Bibliographic Standards for Access and Authority Control	384	chapter
+e04_t181	e04	e04_t180	3	983	IFLA's "Functional Requirements" Family of Standards	385	chapter
+e04_t182	e04	e04_t181	4	984	Functional Requirements for Authority (FRAD)	386	chapter
+e04_t183	e04	e04_t181	4	985	IFLA Library Reference Model (LRM)	388	chapter
+e04_t184	e04	e04_t180	3	986	Statement of International Cataloguing Principles	390	chapter
+e04_t185	e04	e04_t180	3	987	RDA: Resource Description & Access	392	chapter
+e04_t186	e04	e04_t185	4	988	Describing and Establishing Access Points for Agents	393	chapter
+e04_t187	e04	e04_t185	4	989	Describing and Creating Access Points for Works and Expressions	398	chapter
+e04_t188	e04	e04_t185	4	990	Describing Relationships	403	chapter
+e04_t189	e04	e04_t185	4	991	The Use of Access Points in Bibliographic Records	405	chapter
+e04_t190	e04	e04_t180	3	992	Anglo-American Cataloguing Rules, Second Edition (AACR2)	408	chapter
+e04_t191	e04	e04_t190	4	993	Main Entry, or, Primary Access Point	408	chapter
+e04_t192	e04	e04_t190	4	994	Establishing Headings	410	chapter
+e04_t193	e04	e04_t180	3	995	Metadata Authority Description Schemas (MADS)	411	chapter
+e04_t194	e04	e04_t173	2	996	Standards for Archives	412	chapter
+e04_t195	e04	e04_t194	3	997	International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR(CPF))	414	chapter
+e04_t196	e04	e04_t194	3	998	Describing Archives: A Content Standard (DACS)	415	chapter
+e04_t197	e04	e04_t194	3	999	Encoded Archival Context-Corporate Bodies, Persons, and Families (EAC-CPF)	416	chapter
+e04_t198	e04	e04_t173	2	1000	Standards for Art and Museums	418	chapter
+e04_t199	e04	e04_t198	3	1001	Cataloging Cultural Objects (CCO)	418	chapter
+e04_t200	e04	e04_t198	3	1002	Categories for the Description of Works of Art (CDWA)	422	chapter
+e04_t201	e04	e04_t198	3	1003	VRA (Visual Resource Association) Core	424	chapter
+e04_t202	e04	e04_t173	2	1004	Standards and Projects in Online Settings	424	chapter
+e04_t203	e04	e04_t173	2	1005	Conclusion	427	chapter
+e04_t204	e04	e04_t173	2	1006	Notes	429	chapter
+e04_t205	e04	e04_t173	2	1007	Suggested Readings	434	chapter
+e04_t206	e04		1	1008	Subject Analysis	437	chapter
+e04_t207	e04	e04_t206	2	1009	What Is Subject Analysis	439	chapter
+e04_t208	e04	e04_t206	2	1010	Challenges in Subject Analysis	443	chapter
+e04_t209	e04	e04_t208	3	1011	Cultural Differences	444	chapter
+e04_t210	e04	e04_t208	3	1012	Consistency	445	chapter
+e04_t211	e04	e04_t208	3	1013	Nontextual Information	446	chapter
+e04_t212	e04	e04_t208	3	1014	Exhaustivity	447	chapter
+e04_t213	e04	e04_t208	3	1015	Objectivity	451	chapter
+e04_t214	e04	e04_t206	2	1016	Some Methods Used to Determine Aboutness	452	chapter
+e04_t215	e04	e04_t214	3	1017	Langridge's Approach	452	chapter
+e04_t216	e04	e04_t214	3	1018	Wilson's Approaches	454	chapter
+e04_t217	e04	e04_t214	3	1019	Use-Based Approaches	455	chapter
+e04_t218	e04	e04_t206	2	1020	Conceptual Analysis Process	456	chapter
+e04_t219	e04	e04_t218	3	1021	Resource Examination	456	chapter
+e04_t220	e04	e04_t218	3	1022	Content Examination	459	chapter
+e04_t221	e04	e04_t220	4	1023	Identification of Concepts	460	chapter
+e04_t222	e04	e04_t220	4	1024	Content Characteristics	462	chapter
+e04_t223	e04	e04_t220	4	1025	Content Examination Strategies	465	chapter
+e04_t224	e04	e04_t218	3	1026	Stages in Aboutness Determination	466	chapter
+e04_t225	e04	e04_t206	2	1027	Next Steps in Subject Analysis	467	chapter
+e04_t226	e04	e04_t206	2	1028	Conclusion	468	chapter
+e04_t227	e04	e04_t206	2	1029	Notes	469	chapter
+e04_t228	e04	e04_t206	2	1030	Suggested Readings	472	chapter
+e04_t229	e04		1	1031	Systems for Vocabulary Control	475	chapter
+e04_t230	e04	e04_t229	2	1032	What Are Controlled Vocabularies?	476	chapter
+e04_t231	e04	e04_t229	2	1033	Types of Controlled Vocabularies	478	chapter
+e04_t232	e04	e04_t231	3	1034	Simple Term Lists	478	chapter
+e04_t233	e04	e04_t231	3	1035	Synonym Rings	479	chapter
+e04_t234	e04	e04_t231	3	1036	Taxonomies	479	chapter
+e04_t235	e04	e04_t231	3	1037	Thesauri and Subject Heading Lists	480	chapter
+e04_t236	e04	e04_t235	4	1038	Comparing Thesauri and Subject Heading Lists	482	chapter
+e04_t237	e04	e04_t229	2	1039	Controlled Vocabulary Challenges	482	chapter
+e04_t238	e04	e04_t237	3	1040	Specific versus General Terms	483	chapter
+e04_t239	e04	e04_t237	3	1041	Synonymous Concepts	484	chapter
+e04_t240	e04	e04_t237	3	1042	Word Form for One-Word Terms	485	chapter
+e04_t241	e04	e04_t237	3	1043	Sequence and Form for Multi-word Terms and Phrases	486	chapter
+e04_t242	e04	e04_t237	3	1044	Homographs and Homophones	486	chapter
+e04_t242	e04	e04_t237	3	1045	Qualification of Terms	487	chapter
+e04_t243	e04	e04_t237	3	1046	Abbreviations, Acronyms, and Initialisms	488	chapter
+e04_t244	e04	e04_t237	3	1047	Popular versus Technical Terms	488	chapter
+e04_t245	e04	e04_t237	3	1048	Subdivision of Terms	488	chapter
+e04_t246	e04	e04_t237	3	1049	Compound Concepts	489	chapter
+e04_t247	e04	e04_t229	2	1050	Pre-Coordination versus Post-Coordination	490	chapter
+e04_t248	e04	e04_t229	2	1051	General Principles for Creating Controlled Vocabularies	492	chapter
+e04_t249	e04	e04_t248	3	1052	Specificity	392	chapter
+e04_t250	e04	e04_t248	3	1053	Literary Warrant	493	chapter
+e04_t251	e04	e04_t248	3	1054	Direct Entry	493	chapter
+e04_t252	e04	e04_t229	2	1055	General Principles for Applying Controlled Vocabulary Terms	493	chapter
+e04_t253	e04	e04_t252	3	1056	Specific Entry and Coextensive Entry	494	chapter
+e04_t254	e04	e04_t252	3	1057	Number of Terms Assigned	495	chapter
+e04_t255	e04	e04_t252	3	1058	Concepts Not in the Controlled Vocabulary	495	chapter
+e04_t256	e04	e04_t229	2	1059	Index Terms for Names	496	chapter
+e04_t257	e04	e04_t229	2	1060	Mechanics of Controlled Vocabularies	496	chapter
+e04_t258	e04	e04_t257	3	1061	Equivalence Relationships	496	chapter
+e04_t259	e04	e04_t257	3	1062	Hierarchical Relationships	498	chapter
+e04_t260	e04	e04_t257	3	1063	Associative Relationships	499	chapter
+e04_t261	e04	e04_t257	3	1064	Lexical Relationship	500	chapter
+e04_t262	e04	e04_t229	2	1065	Controlled Vocabulary Standards	501	chapter
+e04_t263	e04	e04_t262	3	1066	Library of Congress Subject Headings (LCSH)	502	chapter
+e04_t264	e04	e04_t262	3	1067	Sears List of Subject Headings (Sears)	504	chapter
+e04_t265	e04	e04_t262	3	1068	Medical Subject Headings (MeSH)	506	chapter
+e04_t266	e04	e04_t262	3	1069	Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT)	508	chapter
+e04_t267	e04	e04_t262	3	1070	Library of Congress Demographic Group Terms (LCDGT)	510	chapter
+e04_t268	e04	e04_t262	3	1071	Art & Architecture Thesaurus (AAT)	511	chapter
+e04_t269	e04	e04_t262	3	1072	Thesaurus of ERIC Descriptors	514	chapter
+e04_t270	e04	e04_t262	3	1073	Faceted Application of Subject Terminology (FAST)	515	chapter
+e04_t271	e04	e04_t229	2	1074	Ontologies	516	chapter
+e04_t272	e04	e04_t229	2	1075	Natural Language Approaches to Subjects	519	chapter
+e04_t273	e04	e04_t272	3	1076	Natural Language Processing	520	chapter
+e04_t274	e04	e04_t272	3	1077	Keywords	523	chapter
+e04_t275	e04	e04_t272	3	1078	Tagging and Folksonomies	524	chapter
+e04_t276	e04	e04_t229	2	1079	Conclusion	528	chapter
+e04_t277	e04	e04_t229	2	1080	Notes	530	chapter
+e04_t278	e04	e04_t229	2	1081	Suggested Readings	536	chapter
+e04_t279	e04		1	1082	Systems for Categorization	539	chapter
+e04_t280	e04	e04_t279	2	1083	What Are Categories, Classifications, and Taxonomies?	540	chapter
+e04_t281	e04	e04_t279	2	1084	Theory of Categorization	543	chapter
+e04_t282	e04	e04_t281	3	1085	The Rise and Fall of the Classical Theory of Categories	544	chapter
+e04_t283	e04	e04_t282	4	1086	Cracks in the Classical Theory of Categories	544	chapter
+e04_t284	e04	e04_t282	4	1087	Prototype Theory	546	chapter
+e04_t285	e04	e04_t279	2	1088	Bibliographic Classification	547	chapter
+e04_t286	e04	e04_t285	3	1089	Hierarchical, Enumerative, and Faceted Classifications	548	chapter
+e04_t287	e04	e04_t285	3	1090	Major Bibliographic Classification Schemes	554	chapter
+e04_t288	e04	e04_t279	2	1091	Classification Concepts	556	chapter
+e04_t289	e04	e04_t288	3	1092	Broad versus Close Classification	556	chapter
+e04_t290	e04	e04_t288	3	1093	Classification of Knowledge versus Classification of a Particular Collection	557	chapter
+e04_t291	e04	e04_t288	3	1094	Integrity of Numbers versus Keeping Pace with Knowledge	558	chapter
+e04_t292	e04	e04_t288	3	1095	Closed versus Open Stacks	560	chapter
+e04_t293	e04	e04_t288	3	1096	Fixed versus Relative Location	561	chapter
+e04_t294	e04	e04_t288	3	1097	Location Device versus Collocation Device	561	chapter
+e04_t295	e04	e04_t288	3	1098	Classification of Serials versus Alphabetical Order of Serials	562	chapter
+e04_t296	e04	e04_t288	3	1099	Classification of Monographic Series (Classified Separately versus Classified as a Set)	563	chapter
+e04_t297	e04	e04_t279	2	1100	The Use of Categories and Taxonomies Online	564	chapter
+e04_t298	e04	e04_t279	2	1101	Categorizing Search Results	567	chapter
+e04_t299	e04	e04_t279	2	1102	Conclusion	568	chapter
+e04_t300	e04	e04_t279	2	1103	Notes	569	chapter
+e04_t301	e04	e04_t279	2	1104	Suggested Readings	572	chapter
+e04_t302	e04		1	1105	Conclusion	577	chapter
+e04_t303	e04	e04_t302	2	1106	Note	578	chapter
+e04_t304	e04		1	1107	Appendix A: An Approach to Subject Analysis	579	appendix
+e04_t305	e04	e04_t304	2	1108	Note	589	appendix
+e04_t306	e04		1	1109	Appendix B: Arrangement of Physical Information Resources in Libraries	585	appendix
+e04_t307	e04	e04_t306	2	1110	Note	589	appendix
+e04_t308	e04		1	1111	Appendix C: Arrangement of Metadata Displays	591	appendix
+e04_t309	e04	e04_t308	2	1112	Filing History	592	appendix
+e04_t310	e04	e04_t308	2	1113	General Rules for Arrangement	593	appendix
+e04_t311	e04	e04_t308	2	1114	Filing/Display Dilemmas	594	appendix
+e04_t312	e04	e04_t308	2	1115	Notes	597	appendix
+e04_t313	e04		1	1116	Appendix D: EAD3 Encoded Finding Aid for Collection Described in Figure 3.10	599	appendix
+e04_t314	e04		1	1117	Appendix E: BIBFRAME 2.0 Record	607	appendix
+e04_t315	e04		1	1118	Glossary	617	glossary
+e04_t316	e04		1	1119	Selected Bibliography	675	bibliography
+e04_t317	e04		1	1120	Index	697	index
+e05_t001	e05		1	1121	Organization of Recorded Information	1	chapter
+e05_t002	e05	e05_t001	2	1122	The Need to Organize	2	chapter
+e05_t003	e05	e05_t001	2	1123	The Nature of Information	5	chapter
+e05_t004	e05	e05_t003	3	1124	The Nature of Information Organization	7	chapter
+e05_t005	e05	e05_t001	2	1125	Organization of Information in Different Contexts	11	chapter
+e05_t006	e05	e05_t005	3	1126	Libraries	11	chapter
+e05_t007	e05	e05_t006	4	1127	Collections and Acquisitions	12	chapter
+e05_t008	e05	e05_t006	4	1128	Cataloging	13	chapter
+e05_t009	e05	e05_t006	4	1129	Physical Processing	15	chapter
+e05_t010	e05	e05_t006	4	1130	The Catalog	15	chapter
+e05_t011	e05	e05_t005	3	1131	Archives	16	chapter
+e05_t012	e05	e05_t005	3	1132	Museums	18	chapter
+e05_t013	e05	e05_t005	3	1133	Online Settings and Contexts	22	chapter
+e05_t014	e05	e05_t013	4	1134	The Internet and the Semantic Web	23	chapter
+e05_t015	e05	e05_t013	4	1135	Digital Collections	27	chapter
+e05_t016	e05	e05_t013	4	1136	Information Architecture	29	chapter
+e05_t017	e05	e05_t005	3	1137	Indexing and Abstracting	31	chapter
+e05_t018	e05	e05_t017	4	1138	Indexing	31	chapter
+e05_t019	e05	e05_t018	5	1139	Back-of-the-Book Indexing	31	chapter
+e05_t020	e05	e05_t018	5	1140	Database Indexing	32	chapter
+e05_t021	e05	e05_t018	5	1141	Periodical Indexing	32	chapter
+e05_t022	e05	e05_t018	5	1142	Web Indexing	33	chapter
+e05_t023	e05	e05_t017	4	1143	Abstracting	34	chapter
+e05_t024	e05	e05_t005	3	1144	Records Management	35	chapter
+e05_t025	e05	e05_t005	3	1145	Personal Information Management	37	chapter
+e05_t026	e05	e05_t005	3	1146	Knowledge Management	37	chapter
+e05_t027	e05	e05_t001	2	1147	Conclusion	39	chapter
+e05_t028	e05	e05_t001	2	1148	Discussion Questions and Exercises	41	chapter
+e05_t029	e05	e05_t001	2	1149	Suggested Readings	42	chapter
+e05_t030	e05	e05_t001	2	1150	Notes	45	chapter
+e05_t031	e05		1	1151	Development of the Organization of Recorded Information in Western Civilization	49	chapter
+e05_t032	e05	e05_t031	2	1152	Inventories, Bibliographies, and Catalogs	49	chapter
+e05_t033	e05	e05_t032	3	1153	Antiquity	49	chapter
+e05_t034	e05	e05_t032	3	1154	Middle Ages and the Renaissance	55	chapter
+e05_t035	e05	e05_t032	3	1155	From Inventories to Finding Lists to Collocating Devices	57	chapter
+e05_t036	e05	e05_t031	2	1156	The Modern Era	62	chapter
+e05_t037	e05	e05_t036	3	1157	Nineteenth Century: A Period of Codification	62	chapter
+e05_t038	e05	e05_t036	3	1158	Twentieth Century: Description and Access	68	chapter
+e05_t039	e05	e05_t036	3	1159	Subject Access in the Modern Era	78	chapter
+e05_t040	e05	e05_t039	4	1160	Controlled Vocabularies	78	chapter
+e05_t041	e05	e05_t039	4	1161	Classification	79	chapter
+e05_t042	e05	e05_t036	3	1162	Special Materials	81	chapter
+e05_t043	e05	e05_t042	4	1163	Archives and Museums	81	chapter
+e05_t044	e05	e05_t042	4	1164	Subject Access to Special Materials	83	chapter
+e05_t045	e05	e05_t036	3	1165	Mechanization of the Information Professions	83	chapter
+e05_t046	e05	e05_t045	4	1166	The Documenation Movement	83	chapter
+e05_t047	e05	e05_t045	4	1167	Library Automation	86	chapter
+e05_t048	e05	e05_t045	4	1168	Integrated Library Systems	87	chapter
+e05_t049	e05	e05_t031	2	1169	Conclusion	89	chapter
+e05_t050	e05	e05_t031	2	1170	Discussion Questions and Exercises	92	chapter
+e05_t051	e05	e05_t031	2	1172	Suggested Readings	92	chapter
+e05_t052	e05	e05_t031	2	1173	Notes	93	chapter
+e05_t053	e05		1	1174	Retrieval Tools	99	chapter
+e05_t054	e05	e05_t053	2	1175	The Need for Retrieval Tools	99	chapter
+e05_t055	e05	e05_t053	2	1176	Types of Retrieval Tools	100	chapter
+e05_t056	e05	e05_t055	3	1177	Bibliographies	100	chapter
+e05_t057	e05	e05_t055	3	1178	Catalogs	102	chapter
+e05_t058	e05	e05_t057	4	1179	Functions of Catalogs	103	chapter
+e05_t059	e05	e05_t057	4	1180	Forms of Catalogs	105	chapter
+e05_t060	e05	e05_t059	5	1181	Book Catalogs	105	chapter
+e05_t061	e05	e05_t059	5	1182	Card Catalogs	106	chapter
+e05_t062	e05	e05_t059	5	1183	Microform Catalogs	108	chapter
+e05_t063	e05	e05_t059	5	1184	Online Catalogs	108	chapter
+e05_t064	e05	e05_t057	4	1185	Arrangement and Displays within Catalogs	109	chapter
+e05_t065	e05	e05_t064	5	1186	Classified Arrangements	110	chapter
+e05_t066	e05	e05_t064	5	1187	Alphabetical Arrangements	111	chapter
+e05_t067	e05	e05_t064	5	1188	Other Arrangements	114	chapter
+e05_t068	e05	e05_t055	3	1189	Finding Aids	115	chapter
+e05_t069	e05	e05_t055	3	1190	Registers and Museum Databases	116	chapter
+e05_t070	e05	e05_t055	3	1191	Search Engines	121	chapter
+e05_t071	e05	e05_t055	3	1192	Internet Directories	124	chapter
+e05_t072	e05	e05_t055	3	1193	Indexing and Abstracting Databases	125	chapter
+e05_t073	e05	e05_t053	2	1194	The Need for Retrieval Tools Revisited	127	chapter
+e05_t074	e05	e05_t053	2	1195	Conclusion	128	chapter
+e05_t075	e05	e05_t053	2	1196	Discussion Questions and Exercises	130	chapter
+e05_t076	e05	e05_t053	2	1197	Suggested Readings	130	chapter
+e05_t077	e05	e05_t053	2	1198	Notes	130	chapter
+e05_t078	e05		1	1199	Information Systems, Retrieval, and Other Technology Concerns	133	chapter
+e05_t079	e05	e05_t078	2	1200	Systems and System Design	134	chapter
+e05_t080	e05	e05_t079	3	1201	What Is a System?	134	chapter
+e05_t081	e05	e05_t079	3	1202	System Design	134	chapter
+e05_t082	e05	e05_t079	3	1203	Databases and Query Languages	136	chapter
+e05_t083	e05	e05_t079	3	1204	Retrieval Models	138	chapter
+e05_t084	e05	e05_t079	3	1205	Searching Information Systems	138	chapter
+e05_t085	e05	e05_t084	4	1206	Querying	139	chapter
+e05_t086	e05	e05_t084	4	1207	Browsing	140	chapter
+e05_t087	e05	e05_t084	4	1208	Federated Searching	141	chapter
+e05_t088	e05	e05_t078	2	1209	Standardization Issues	143	chapter
+e05_t089	e05	e05_t088	3	1210	Display	144	chapter
+e05_t090	e05	e05_t089	4	1211	Display of Retrieved Results	144	chapter
+e05_t091	e05	e05_t089	4	1212	Display of Records	146	chapter
+e05_t092	e05	e05_t088	3	1213	Basic Search Queries	147	chapter
+e05_t093	e05	e05_t088	3	1214	Initial Arcticles	149	chapter
+e05_t094	e05	e05_t088	3	1215	Truncation, Boolean Operators, and Proximity	149	chapter
+e05_t095	e05	e05_t088	3	1216	Punctuation	150	chapter
+e05_t096	e05	e05_t088	3	1217	Authority Control Integration	151	chapter
+e05_t097	e05	e05_t088	3	1218	The Z30.50 Communication Protocol	154	chapter
+e05_t098	e05	e05_t078	2	1219	Systems Used in the LIS Professions	155	chapter
+e05_t099	e05	e05_t098	3	1220	Bibliographic Networks	155	chapter
+e05_t100	e05	e05_t098	3	1221	Resource Management Systems	155	chapter
+e05_t101	e05	e05_t100	4	1222	Integrated Library Systems or Library Service Platforms?	156	chapter
+e05_t102	e05	e05_t100	4	1223	Developments in Resource Management Systems	157	chapter
+e05_t103	e05	e05_t098	3	1224	Systems in Archives and Museums	159	chapter
+e05_t104	e05	e05_t078	2	1225	Conclusion	160	chapter
+e05_t105	e05	e05_t078	2	1226	Discussion Questions and Exercises	162	chapter
+e05_t106	e05	e05_t078	2	1227	Suggested Readings	162	chapter
+e05_t107	e05	e05_t078	2	1228	Notes	163	chapter
+e05_t108	e05		1	1229	Encoding Standards	167	chapter
+e05_t109	e05	e05_t108	2	1230	Introduction to Encoding	167	chapter
+e05_t110	e05	e05_t108	2	1231	Encoding Records	169	chapter
+e05_t111	e05	e05_t108	2	1232	MARC (Machine-Readable Cataloging)	170	chapter
+e05_t112	e05	e05_t111	3	1233	MARC 21	170	chapter
+e05_t113	e05	e05_t112	4	1234	Components of MARC Records	171	chapter
+e05_t114	e05	e05_t112	4	1235	Components of MARC Fields	173	chapter
+e05_t115	e05	e05_t111	3	1236	UNIMARC	180	chapter
+e05_t116	e05	e05_t111	3	1237	The Future of MARC	180	chapter
+e05_t117	e05	e05_t108	2	1238	Markup Languages	181	chapter
+e05_t118	e05	e05_t117	3	1239	SGML (Standard Generalized Markup Language)	181	chapter
+e05_t119	e05	e05_t117	3	1240	HTML (Hypertext Markup Language)	183	chapter
+e05_t120	e05	e05_t117	3	1241	XML (Extensible Markup Language)	186	chapter
+e05_t121	e05	e05_t120	4	1242	TEI (Text Encoding Initiative)	188	chapter
+e05_t122	e05	e05_t120	4	1243	EAD (Encoded Archival Description)	191	chapter
+e05_t123	e05	e05_t120	4	1244	MARCXML	192	chapter
+e05_t124	e05	e05_t108	2	1245	BIBFRAME: A Future Standard?	194	chapter
+e05_t125	e05	e05_t108	2	1246	Conclusion	197	chapter
+e05_t126	e05	e05_t108	2	1247	Discussion Questions and Exercises	199	chapter
+e05_t127	e05	e05_t108	2	1248	Suggested Readings	199	chapter
+e05_t128	e05	e05_t108	2	1249	Notes	199	chapter
+e05_t129	e05		1	1250	Introduction to Metadata	203	chapter
+e05_t130	e05	e05_t129	2	1251	Metadata? What's That?	203	chapter
+e05_t131	e05	e05_t129	2	1252	The Basics of Metadata	205	chapter
+e05_t132	e05	e05_t129	2	1253	Metadata Schemas	208	chapter
+e05_t133	e05	e05_t129	2	1254	Metadata Characteristics	209	chapter
+e05_t134	e05	e05_t129	2	1255	Categories of Metadata	210	chapter
+e05_t135	e05	e05_t134	3	1256	Descriptive Metadata	211	chapter
+e05_t136	e05	e05_t134	3	1257	Administrative Metadata	211	chapter
+e05_t137	e05	e05_t136	4	1258	Technical Metadata	213	chapter
+e05_t138	e05	e05_t136	4	1259	Preservation Metadata	214	chapter
+e05_t139	e05	e05_t136	4	1260	Rights and Access Metadata	214	chapter
+e05_t140	e05	e05_t136	4	1261	Meta-Metadata	215	chapter
+e05_t141	e05	e05_t134	3	1262	Structural Metadata	216	chapter
+e05_t142	e05	e05_t141	4	1263	METS (Metadata Encoding & Transmission Standard)	217	chapter
+e05_t143	e05	e05_t129	2	1263	Metadata Management Tools	218	chapter
+e05_t144	e05	e05_t143	3	1264	Application Profiles	218	chapter
+e05_t145	e05	e05_t143	3	1265	Metadata Registries	219	chapter
+e05_t146	e05	e05_t143	3	1266	Crosswalks	220	chapter
+e05_t147	e05	e05_t143	3	1267	Other Tools	221	chapter
+e05_t148	e05	e05_t129	2	1268	Conclusion	221	chapter
+e05_t149	e05	e05_t129	2	1269	Discussion Questions and Exercises	223	chapter
+e05_t150	e05	e05_t129	2	1270	Suggested Readings	223	chapter
+e05_t151	e05	e05_t129	2	1271	Notes	223	chapter
+e05_t152	e05		1	1272	Conceptual Models	225	chapter
+e05_t153	e05	e05_t152	2	1273	What is a Model?	225	chapter
+e05_t154	e05	e05_t152	2	1274	Entity-Relationship Models	226	chapter
+e05_t155	e05	e05_t152	2	1275	Specific Conceptual Models	227	chapter
+e05_t156	e05	e05_t155	3	1276	Libraries: IFLA's Library Reference Model (LRM)	227	chapter
+e05_t157	e05	e05_t156	4	1277	History of LRM	227	chapter
+e05_t158	e05	e05_t156	4	1278	User Tasks	228	chapter
+e05_t159	e05	e05_t156	4	1279	Entities	230	chapter
+e05_t160	e05	e05_t159	5	1280	Resource Entities (WEMI)	232	chapter
+e05_t161	e05	e05_t159	5	1281	Agent Entities	233	chapter
+e05_t162	e05	e05_t159	5	1282	Other Entities	234	chapter
+e05_t163	e05	e05_t156	4	1283	Attributes and Relationships	236	chapter
+e05_t164	e05	e05_t163	5	1284	Attributes	236	chapter
+e05_t165	e05	e05_t155	3	1285	Archives: Records in Contexts (RiC)	241	chapter
+e05_t166	e05	e05_t165	4	1286	Entities	243	chapter
+e05_t167	e05	e05_t165	4	1287	Attributes	244	chapter
+e05_t168	e05	e05_t165	4	1288	Relationships	246	chapter
+e05_t169	e05	e05_t155	3	1289	Museums: CIDOC Conceptual Reference Model (CRM)	248	chapter
+e05_t170	e05	e05_t155	3	1290	The Semantic Web and Linked Data	250	chapter
+e05_t171	e05	e05_t170	4	1291	Resource Description Framework (RDF)	253	chapter
+e05_t172	e05	e05_t170	4	1292	Microdata	259	chapter
+e05_t173	e05	e05_t170	4	1293	The Future of the Semantic Web	260	chapter
+e05_t174	e05	e05_t155	3	1294	DCMI Abstract Model (DCAM)	261	chapter
+e05_t175	e05	e05_t152	2	1295	Conclusion	262	chapter
+e05_t176	e05	e05_t152	2	1295	Discussion Questions and Exercises	264	chapter
+e05_t177	e05	e05_t152	2	1296	Suggested Readings	264	chapter
+e05_t178	e05	e05_t152	2	1297	Notes	265	chapter
+e05_t179	e05		1	1298	Description and Access	259	chapter
+e05_t180	e05	e05_t179	2	1299	Creation of Metadata Descriptions	270	chapter
+e05_t181	e05	e05_t179	2	1300	Principles of Description and Access	271	chapter
+e05_t182	e05	e05_t181	3	1301	IFLA's Statement of International Cataloguing Principles (ICP)	271	chapter
+e05_t183	e05	e05_t181	3	1302	General International Standard Archival Description (ISA(G))	273	chapter
+e05_t184	e05	e05_t181	3	1303	Describing Archives: A Content Standard (DACS)	273	chapter
+e05_t185	e05	e05_t181	3	1304	Cataloging Cultural Objects (CCO)	275	chapter
+e05_t186	e05	e05_t181	3	1305	Cataloguing Code of Ethics	276	chapter
+e05_t187	e05	e05_t179	2	1306	Some Preliminary Considerations	277	chapter
+e05_t188	e05	e05_t187	3	1307	Resource Types	277	chapter
+e05_t189	e05	e05_t187	3	1308	Resource Entities from LRM	278	chapter
+e05_t190	e05	e05_t187	3	1309	Mode of Issuance	279	chapter
+e05_t191	e05	e05_t187	3	1310	Level of Description	282	chapter
+e05_t192	e05	e05_t187	3	1311	Sources	283	chapter
+e05_t193	e05	e05_t187	3	1312	Relationships	285	chapter
+e05_t194	e05	e05_t179	2	1313	Access	285	chapter
+e05_t195	e05	e05_t194	3	1314	Types of Access Points	287	chapter
+e05_t196	e05	e05_t194	3	1315	Relationsips between Agents and Resources	288	chapter
+e05_t197	e05	e05_t194	3	1316	Relationships between Resources	288	chapter
+e05_t198	e05	e05_t194	3	1317	Describing Relationships	290	chapter
+e05_t199	e05	e05_t179	2	1318	Common Attributes across Resource Types	293	chapter
+e05_t200	e05	e05_t199	3	1319	Title, or, What Is It Called?	293	chapter
+e05_t201	e05	e05_t199	3	1320	Edition, or, Which Version Is It?	294	chapter
+e05_t202	e05	e05_t199	3	1321	Dissemination Information, or, Where Did It Come from and When?	295	chapter
+e05_t203	e05	e05_t199	3	1322	Physical Description, or, What Does It Look Like?	297	chapter
+e05_t204	e05	e05_t199	3	1323	Creator, or, Who Is Responsible for It?	297	chapter
+e05_t205	e05	e05_t199	3	1324	Other Common Characteristics	299	chapter
+e05_t206	e05	e05_t179	2	1325	Conclusion	299	chapter
+e05_t207	e05	e05_t179	2	1326	Discussion Questions and Exercises	302	chapter
+e05_t208	e05	e05_t179	2	1327	Suggested Readings	302	chapter
+e05_t209	e05	e05_t179	2	1328	Notes	303	chapter
+e05_t210	e05		1	1329	Standards for Description and Access	305	chapter
+e05_t211	e05	e05_t210	2	1330	Bibliographic and General Metadata Standards	305	chapter
+e05_t212	e05	e05_t211	3	1331	RDA: Resource Description & Access (2020)	306	chapter
+e05_t213	e05	e05_t212	4	1332	Entities	308	chapter
+e05_t214	e05	e05_t212	4	1333	Elements	309	chapter
+e05_t215	e05	e05_t212	4	1334	Data Recording Methods	311	chapter
+e05_t216	e05	e05_t212	4	1335	Conditions and Options	313	chapter
+e05_t217	e05	e05_t212	4	1336	Levels of Description	315	chapter
+e05_t218	e05	e05_t212	4	1337	Supplementary Materials and Implementation Considerations	315	chapter
+e05_t219	e05	e05_t211	3	1338	RDA: Resource Description & Access (2010)	321	chapter
+e05_t220	e05	e05_t211	3	1339	International Standard Bibliographic Description (ISBD)	329	chapter
+e05_t221	e05	e05_t211	3	1340	Anglo-American Cataloguing Rules, Second Edition (AACR2)	333	chapter
+e05_t222	e05	e05_t211	3	1341	The Dublin Core (DC)	336	chapter
+e05_t223	e05	e05_t211	3	1342	Metadata Object Description Schema (MODS)	339	chapter
+e05_t224	e05	e05_t210	2	1343	Archives Metadata Standards	342	chapter
+e05_t225	e05	e05_t224	3	1344	General International Standard Archival Description (ISAD(G))	342	chapter
+e05_t226	e05	e05_t224	3	1345	Describing Archives: A Content Standard (DACS)	345	chapter
+e05_t227	e05	e05_t210	2	1346	Other Domain-Specific Metadata Schemas	347	chapter
+e05_t228	e05	e05_t227	3	1347	Cataloging Cultural Objects (CCO)	347	chapter
+e05_t229	e05	e05_t227	3	1348	VRA Core	348	chapter
+e05_t230	e05	e05_t227	3	1349	Categories for the Description of Works of Art (CDWA)	350	chapter
+e05_t231	e05	e05_t227	3	1350	ONIX (Online Information Exchange)	351	chapter
+e05_t232	e05	e05_t227	3	1351	Index and Bibliography Records	356	chapter
+e05_t233	e05	e05_t210	2	1352	Conclusion	357	chapter
+e05_t234	e05	e05_t210	2	1353	Discussion Questions and Exercises	359	chapter
+e05_t235	e05	e05_t210	2	1354	Suggested Readings	360	chapter
+e05_t236	e05	e05_t210	2	1355	Notes	360	chapter
+e05_t237	e05		1	1356	Authority Control	365	chapter
+e05_t238	e05	e05_t237	2	1357	Authority Control	365	chapter
+e05_t239	e05	e05_t238	3	1358	Authority Control of Names	366	chapter
+e05_t240	e05	e05_t238	3	1359	Authority Control of Works and Expressions	369	chapter
+e05_t241	e05	e05_t238	3	1360	Authority Work	370	chapter
+e05_t242	e05	e05_t238	3	1361	Authority Files	373	chapter
+e05_t243	e05	e05_t238	3	1362	International Authority Control Efforts	377	chapter
+e05_t244	e05	e05_t237	2	1363	Bibliographic Standards for Authority Control	377	chapter
+e05_t245	e05	e05_t244	3	1364	IFLA's Library Reference Model (LRM) and Its Presursors	378	chapter
+e05_t246	e05	e05_t245	4	1365	Functional Requirements for Bibliographic Records (FRBR)	378	chapter
+e05_t247	e05	e05_t245	4	1366	Functional Requirements for Authority Files (FRAD)	379	chapter
+e05_t248	e05	e05_t245	4	1367	IFLA's Library Reference Model (LRM)	380	chapter
+e05_t248	e05	e05_t244	3	1368	IFLA's Statement of International Cataloguing Principles (ICP)	382	chapter
+e05_t249	e05	e05_t244	3	1369	RDA: Resource Description & Access (2020)	383	chapter
+e05_t250	e05	e05_t249	4	1370	Nomens and Appellations	384	chapter
+e05_t251	e05	e05_t249	4	1371	Describing Agents	386	chapter
+e05_t252	e05	e05_t251	5	1372	Persons: Appellation Elements	387	chapter
+e05_t253	e05	e05_t251	5	1373	Persons: Relationship Elements	388	chapter
+e05_t254	e05	e05_t251	5	1374	Persons: Attribute Elements	389	chapter
+e05_t255	e05	e05_t249	4	1375	Describing Works and Expressions	390	chapter
+e05_t256	e05	e05_t255	5	1376	Works and Expressions: Appellation Elements	391	chapter
+e05_t257	e05	e05_t255	5	1377	Works and Expressions: Relationship Elements	392	chapter
+e05_t258	e05	e05_t255	5	1378	Works and Expressions: Attribute Elements	393	chapter
+e05_t259	e05	e05_t244	3	1379	RDA: Resource & Description & Access (2010)	394	chapter
+e05_t260	e05	e05_t259	4	1380	Describing and Establishing Access Points for Agents	395	chapter
+e05_t261	e05	e05_t260	5	1381	Describing Persons: Names	395	chapter
+e05_t262	e05	e05_t260	5	1382	Creating Access Points for Persons	396	chapter
+e05_t263	e05	e05_t260	5	1383	Other Attributes for Describing Persons	398	chapter
+e05_t264	e05	e05_t259	4	1384	Describing and Creating Access Points for Works and Expressions	399	chapter
+e05_t265	e05	e05_t259	4	1385	Describing Relationships	402	chapter
+e05_t266	e05	e05_t244	3	1386	Anglo-American Cataloguing Rules, Second Edition (AACR2)	405	chapter
+e05_t267	e05	e05_t244	3	1387	Metadata Authority Description Schema (MADS)	407	chapter
+e05_t268	e05	e05_t237	2	1388	Standards for Archives	408	chapter
+e05_t269	e05	e05_t268	3	1389	International Standard Archival Authority Record for Corporate Bodies, Persons, and Families (ISAAR(CPF))	409	chapter
+e05_t270	e05	e05_t268	3	1390	Describing Archives: A Content Standard (DACS)	410	chapter
+e05_t271	e05	e05_t268	3	1391	Encoded Archival Context for Corporate Bodies, Persons, and Families (EAC-CPF)	410	chapter
+e05_t272	e05	e05_t237	2	1392	Standards for Art and Museums	411	chapter
+e05_t273	e05	e05_t272	3	1393	Cataloging Cultural Objects (CCO)	412	chapter
+e05_t274	e05	e05_t272	3	1394	Categories for the Description of Works of Art (CDWA)	415	chapter
+e05_t275	e05	e05_t272	3	1395	VRA Core	416	chapter
+e05_t276	e05	e05_t237	2	1396	Standards and Projects in Online Settings	417	chapter
+e05_t277	e05	e05_t237	2	1397	Conclusion	418	chapter
+e05_t278	e05	e05_t237	2	1398	Discussion Questions and Exercises	420	chapter
+e05_t279	e05	e05_t237	2	1399	Suggested Readings	421	chapter
+e05_t280	e05	e05_t237	2	1400	Notes	422	chapter
+e05_t281	e05		1	1401	Subject Analysis	425	chapter
+e05_t282	e05	e05_t281	2	1402	Subject Analysis and Aboutness	425	chapter
+e05_t283	e05	e05_t281	2	1403	What is Subject Analysis?	427	chapter
+e05_t284	e05	e05_t281	2	1404	Challenges in Subject Analysis	431	chapter
+e05_t285	e05	e05_t284	3	1405	Cultural Differences	432	chapter
+e05_t286	e05	e05_t284	3	1406	Consistency	433	chapter
+e05_t287	e05	e05_t284	3	1407	Non-textual Information	434	chapter
+e05_t288	e05	e05_t284	3	1409	Exhaustivity	435	chapter
+e05_t289	e05	e05_t284	3	1410	Objectivity	437	chapter
+e05_t290	e05	e05_t281	2	1411	Some Methods Used to Determine Aboutness	438	chapter
+e05_t291	e05	e05_t290	3	1412	Langridge's Approach	439	chapter
+e05_t292	e05	e05_t290	3	1413	Wilson's Approaches	440	chapter
+e05_t293	e05	e05_t290	3	1414	Use-Based Approaches	440	chapter
+e05_t294	e05	e05_t281	2	1415	Conceptual Analysis Process	441	chapter
+e05_t295	e05	e05_t294	3	1416	Resource Examination	441	chapter
+e05_t296	e05	e05_t295	4	1417	Cover, Jacket, or Container	442	chapter
+e05_t297	e05	e05_t295	4	1418	Title and Subtitle	422	chapter
+e05_t298	e05	e05_t295	4	1419	Tables of Contents	442	chapter
+e05_t299	e05	e05_t295	4	1420	Introduction or Prefaces	442	chapter
+e05_t300	e05	e05_t295	4	1421	Illustrations and Other Visual Features	443	chapter
+e05_t301	e05	e05_t295	4	1422	Other Bibliographic Features	443	chapter
+e05_t302	e05	e05_t295	4	1423	The Text	443	chapter
+e05_t303	e05	e05_t295	4	1424	Non-textual Information	443	chapter
+e05_t304	e05	e05_t294	3	1425	Content Examination	444	chapter
+e05_t305	e05	e05_t304	4	1426	Identification of Concepts	444	chapter
+e05_t306	e05	e05_t305	5	1427	Topics	444	chapter
+e05_t307	e05	e05_t305	5	1428	Names	444	chapter
+e05_t308	e05	e05_t305	5	1429	Chronological Elements	445	chapter
+e05_t309	e05	e05_t304	4	1430	Content Characteristics	445	chapter
+e05_t310	e05	e05_t309	5	1431	Research Methods	446	chapter
+e05_t311	e05	e05_t309	5	1432	Point of View	446	chapter
+e05_t312	e05	e05_t309	5	1433	Language, Tone, Audience, and Intellectual Level	446	chapter
+e05_t313	e05	e05_t309	5	1434	Genre and Form	447	chapter
+e05_t314	e05	e05_t304	4	1435	Content Examination Strategies	448	chapter
+e05_t315	e05	e05_t294	3	1436	Stages in Aboutness Determination	449	chapter
+e05_t316	e05	e05_t281	2	1437	Next Steps in Subject Analysis	449	chapter
+e05_t317	e05	e05_t281	2	1438	Future of Subject Analysis	450	chapter
+e05_t318	e05	e05_t281	2	1439	Conclusion	451	chapter
+e05_t319	e05	e05_t281	2	1440	Discussion Questions and Excercises	452	chapter
+e05_t320	e05	e05_t281	2	1441	Suggested Readings	452	chapter
+e05_t321	e05	e05_t281	2	1442	Notes	453	chapter
+e05_t322	e05		1	1443	Systems for Vocabulary Control	455	chapter
+e05_t323	e05	e05_t322	2	1444	What are Controlled Vocabularies?	456	chapter
+e05_t324	e05	e05_t322	2	1445	Types of Controlled Vocabularies	458	chapter
+e05_t325	e05	e05_t324	3	1446	Simple Term Lists	458	chapter
+e05_t326	e05	e05_t324	3	1447	Synonym Rings	458	chapter
+e05_t327	e05	e05_t324	3	1448	Taxonomies	459	chapter
+e05_t328	e05	e05_t324	3	1449	Thesauri and Subject Heading Lists	460	chapter
+e05_t329	e05	e05_t322	2	1450	Relationships in Controlled Vocabularies	461	chapter
+e05_t330	e05	e05_t329	3	1451	Equivalence Relationships	462	chapter
+e05_t331	e05	e05_t329	3	1452	Hierarchical Relationships	464	chapter
+e05_t332	e05	e05_t329	3	1453	Associative Relationships	465	chapter
+e05_t333	e05	e05_t329	3	1454	Displaying Relationships	465	chapter
+e05_t334	e05	e05_t329	3	1455	Lexical Relationships	466	chapter
+e05_t335	e05	e05_t322	2	1456	Controlled Vocabulary Challenges	467	chapter
+e05_t336	e05	e05_t335	3	1457	Specific versus General Terms	467	chapter
+e05_t337	e05	e05_t335	3	1458	Synonymous Concepts	468	chapter
+e05_t338	e05	e05_t335	3	1459	Inclusive Terms	468	chapter
+e05_t339	e05	e05_t335	3	1460	Word Form for One-Word Terms	469	chapter
+e05_t340	e05	e05_t335	3	1461	Sequence and Form for Multi-word Terms and Phrases	470	chapter
+e05_t341	e05	e05_t335	3	1462	Compound Headings	470	chapter
+e05_t342	e05	e05_t335	3	1464	Homographs and Homophones	471	chapter
+e05_t343	e05	e05_t335	3	1465	Qualification of Terms	471	chapter
+e05_t344	e05	e05_t335	3	1466	Abbreviations, Acronyms, and Initialisms	472	chapter
+e05_t345	e05	e05_t335	3	1467	Popular versus Technical Terms	472	chapter
+e05_t346	e05	e05_t335	3	1468	Pre-Coordination versus Post-Coordination (Subdivision of Terms)	473	chapter
+e05_t347	e05	e05_t322	2	1469	Principles for Creating Controlled Vocabularies	475	chapter
+e05_t348	e05	e05_t347	3	1470	Specificity	475	chapter
+e05_t349	e05	e05_t347	3	1471	Literary Warrant	476	chapter
+e05_t350	e05	e05_t347	3	1472	Direct Entry	477	chapter
+e05_t351	e05	e05_t322	2	1473	Principles for Applying Vocabulary Terms	477	chapter
+e05_t352	e05	e05_t351	3	1474	Specific Entry and Coextensive Entry	478	chapter
+e05_t353	e05	e05_t351	3	1475	Number of Terms Assigned	478	chapter
+e05_t354	e05	e05_t351	3	1476	Concepts Not in the Controlled Vocabulary	479	chapter
+e05_t355	e05	e05_t322	2	1477	Controlled Vocabulary Standards	479	chapter
+e05_t356	e05	e05_t355	3	1478	Library of Congress Subject Headings (LCSH)	479	chapter
+e05_t357	e05	e05_t355	3	1479	Sears List of Subject Headings (Sears)	482	chapter
+e05_t358	e05	e05_t355	3	1480	Medical Subject Headings (MeSH)	483	chapter
+e05_t359	e05	e05_t355	3	1481	Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT)	484	chapter
+e05_t360	e05	e05_t355	3	1482	Library of Congress Demographic Group Terms (LCDGT)	487	chapter
+e05_t361	e05	e05_t355	3	1483	Art & Architecture Thesaurus (AAT)	488	chapter
+e05_t362	e05	e05_t355	3	1484	Thesaurus of ERIC Descriptors	491	chapter
+e05_t363	e05	e05_t355	3	1485	Faceted Application of Subject Terminology (FAST)	492	chapter
+e05_t364	e05	e05_t355	3	1486	Homosaurus	493	chapter
+e05_t365	e05	e05_t322	2	1487	Ontologies	494	chapter
+e05_t366	e05	e05_t322	2	1488	Natural Language Approaches to Subjects	498	chapter
+e05_t367	e05	e05_t366	3	1489	Keywords	498	chapter
+e05_t368	e05	e05_t366	3	1490	Natural Language Processing	499	chapter
+e05_t369	e05	e05_t366	3	1491	Tagging and Folksonomies	501	chapter
+e05_t370	e05	e05_t322	2	1492	Conclusion	505	chapter
+e05_t371	e05	e05_t322	2	1493	Discussion Questions and Exercises	507	chapter
+e05_t372	e05	e05_t322	2	1494	Suggested Readings	507	chapter
+e05_t373	e05	e05_t322	2	1495	Notes	508	chapter
+e05_t374	e05		1	1496	Systems for Categorization	513	chapter
+e05_t375	e05	e05_t374	2	1497	What are Categories, Classifications, and Taxonomies?	513	chapter
+e05_t376	e05	e05_t374	2	1498	Theory of Categorization	516	chapter
+e05_t377	e05	e05_t376	3	1499	The Rise and Fall of the Classical Theory of Categories	516	chapter
+e05_t378	e05	e05_t376	3	1500	Cracks in the Classical Theory of Categories	516	chapter
+e05_t379	e05	e05_t376	3	1501	Prototype Theory	518	chapter
+e05_t380	e05	e05_t374	2	1502	Bibliographic Classification	518	chapter
+e05_t381	e05	e05_t380	3	1503	Components of Classification Schemes	520	chapter
+e05_t382	e05	e05_t380	3	1504	Hierarchical and Enumerative Classification	522	chapter
+e05_t383	e05	e05_t380	3	1505	Faceted Classification	527	chapter
+e05_t384	e05	e05_t374	2	1506	Classification Concepts	529	chapter
+e05_t385	e05	e05_t384	3	1507	Broad versus Close Classification	529	chapter
+e05_t386	e05	e05_t384	3	1508	Classification of Knowledge versus Classification of a Particular Collection	530	chapter
+e05_t387	e05	e05_t384	3	1509	Integrity of Numbers versus Keeping Pace with Knowledge	530	chapter
+e05_t388	e05	e05_t384	3	1510	Closed versus Open Stacks	532	chapter
+e05_t389	e05	e05_t384	3	1511	Fixed versus Relative Location	533	chapter
+e05_t390	e05	e05_t384	3	1512	Location Device versus Collocation Device	533	chapter
+e05_t391	e05	e05_t374	2	1513	The Use of Categories and Taxonomies Online	533	chapter
+e05_t392	e05	e05_t374	2	1514	Conclusion	535	chapter
+e05_t393	e05	e05_t374	2	1515	Discussion Questions and Exercises	536	chapter
+e05_t394	e05	e05_t374	2	1516	Suggested Readings	537	chapter
+e05_t395	e05	e05_t374	2	1517	Notes	537	chapter
+e05_t396	e05		1	1518	Appendix A: Arrangement of Metadata Displays	539	appendix
+e05_t397	e05		1	1519	Appendix B: Arrangement of Physical Information Resources in Libraries	545	appendix
+e05_t398	e05		1	1520	Appendix C: EAD3 Encoded Finding Aid	549	appendix
+e05_t399	e05		1	1521	Appendix D: BIBFRAME Record	555	appendix
+e05_t400	e05		1	1522	Appendix E: An Approach to Subject Analysis	571	appendix
+e05_t401	e05		1	1523	Glossary	576	glossary
+e05_t402	e05		1	1524	Selected Bibliography	612	bibliography
+e05_t403	e05		1	1525	Index	624	index
+e05_t404	e05		1	1526	About the Author	654	author_bio
