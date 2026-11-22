@@ -76,7 +76,7 @@ e01_t073	e01		1	73	Metadata: Description	77	chapter
 e01_t074	e01	e01_t073	2	74	What Is a Bibliographic/Surrogate/Metadata Record?	78	chapter
 e01_t075	e01	e01_t073	2	75	How Are Surrogate Records Created?	78	chapter
 e01_t076	e01	e01_t075	3	76	ISBD (International Standard Bibliographic Description)	80	chapter
-e01_t077	e01	e01_t075	3	77	Anglo-American Cataloging Rules, Second Edition, 1988 revision (AACR2r)	82	chapter
+e01_t077	e01	e01_t075	3	77	Anglo-American Cataloguing Rules, Second Edition, 1988 revision (AACR2r)	82	chapter
 e01_t078	e01	e01_t075	3	78	Archival APPM (Archives, Personal Papers, and Manuscripts) Records	85	chapter
 e01_t079	e01	e01_t075	3	79	TEI (Text Encoding Initiatives) Headers	86	chapter
 e01_t080	e01	e01_t075	3	80	The Dublin Core	87	chapter
@@ -356,7 +356,7 @@ e02_t133	e02	e02_t131	3	353	FRBR's Entities	162	chapter
 e02_t134	e02	e02_t130	2	354	Creation of Surrogate Records	163	chapter
 e02_t135	e02	e02_t134	3	355	Bibliographic and General Metadata Schemas	165	chapter
 e02_t136	e02	e02_t135	4	356	ISBD (International Standard Bibliographic Description)	165	chapter
-e02_t137	e02	e02_t135	4	357	Anglo-American Cataloging Rules, Second Edition, 2002 Revision (AACR2R)	168	chapter
+e02_t137	e02	e02_t135	4	357	Anglo-American Cataloguing Rules, Second Edition, 2002 Revision (AACR2R)	168	chapter
 e02_t138	e02	e02_t135	4	358	The Dublin Core (DC)	171	chapter
 e02_t139	e02	e02_t135	4	359	MODS (Metadata Object Description Schema)	176	chapter
 e02_t140	e02	e02_t134	3	360	Domain-Specific Metadata Schemas	177	chapter
