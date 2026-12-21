@@ -1,31 +1,71 @@
-e01	e02	e03	e04	e05
-      5 Form	      5 the	      6 Control	      6 Encoding	      9 Catalogs
-      5 Internet	      6 Bibliographic	      6 Encoding	      6 General	      9 Classification
-      5 Name	      6 Controlled	      6 General	      6 or,	      9 Other
-      5 Vocabulary	      6 Encoding	      6 Schema	      7 Relationships	      9 Standards
-      5 We	      6 Libraries	      6 Standard	      7 the	      9 versus
-      6 Controlled	      6 Systems	      6 to	      7 to	     10 Systems
-      6 How	      7 Entry	      7 Controlled	      8 Bibliographic	     10 Terms
-      6 to	      7 General	      7 Systems	      8 Controlled	     11 Describing
-      6 What	      7 to	      8 Catalogs	      8 Resource	     11 Library
-      7 Concepts	      8 Arrangement	      8 in	      8 Systems	     12 Authority
-      7 Entry	      8 Concepts	      8 Records	      9 Classification	     12 Exercises
-      8 Arrangement	      8 Records	      9 Bibliographic	      9 Standards	     12 Relationships
-      8 Records	     10 Principles	      9 Information	     10 Authority	     12 Resource
-      8 Terms	     10 Terms	      9 Terms	     10 Library	     12 the
-      9 Principles	     10 The	      9 the	     11 in	     13 Conclusion
-      9 Readings	     11 Access	     10 Authority	     11 Information	     13 Discussion
-     10 Information	     12 Notes	     10 Classification	     11 Notes	     13 Information
-     10 Subject	     12 Readings	     11 Access	     11 Readings	     13 Notes
-     10 Suggested	     12 Suggested	     11 Description	     11 Suggested	     13 Questions
-     10 the	     12 vs.	     11 Notes	     11 Terms	     13 Readings
-     10 vs.	     13 Conclusion	     11 Readings	     11 versus	     13 Subject
-     11 Access	     13 Organization	     11 Suggested	     12 Conclusion	     13 Suggested
-     11 Conclusion	     14 Subject	     11 The	     13 Description	     14 in
-     11 Notes	     15 in	     11 vs.	     13 Subject	     16 Access
-     11 Organization	     17 Metadata	     12 Conclusion	     14 Access	     18 Description
-     16 in	     19 Classification	     13 Subject	     15 The	     18 The
-     19 Classification	     22 Information	     21 for	     21 for	     19 Metadata
-     21 for	     26 and	     21 Metadata	     21 Metadata	     24 for
-     22 and	     27 for	     43 and	     43 and	     58 of
-     39 of	     60 of	     47 of	     53 of	     72 and
+      5 catalogs	      5 as	      5 analysis	      5 a	      5 attributes
+      5 do	      5 control	      5 archival	      5 analysis	      5 cataloging
+      5 form	      5 design	      5 design	      5 concepts	      5 cataloguing
+      5 internet	      5 form	      5 international	      5 content	      5 encoding
+      5 is	      5 internet	      5 organization	      5 describing	      5 iflas
+      5 metadata	      5 standard	      5 standards	      5 design	      5 it
+      5 name	      5 system	      5 tools	      5 international	      5 lrm
+      5 vocabulary	      5 tools	      5 vocabularies	      5 it	      5 marc
+      5 we	      6 archives	      6 archives	      5 language	      5 museums
+      6 archives	      6 catalogs	      6 art	      5 organization	      5 online
+      6 controlled	      6 controlled	      6 categories	      5 other	      5 principles
+      6 how	      6 encoding	      6 concepts	      5 retrieval	      5 types
+      6 to	      6 libraries	      6 content	      5 schema	      5 vocabularies
+      6 what	      6 systems	      6 control	      5 vocabulary	      5 vocabulary
+      7 concepts	      7 bibliographic	      6 encoding	      5 what	      6 archival
+      7 entry	      7 description	      6 general	      6 archival	      6 content
+      8 arrangement	      7 entry	      6 language	      6 art	      6 expressions
+      8 terms	      7 to	      6 schema	      6 catalogs	      6 is
+      9 principles	      8 arrangement	      6 to	      6 control	      6 language
+      9 readings	      8 concepts	      7 controlled	      6 encoding	      6 management
+     10 records	      8 general	      7 systems	      6 general	      6 model
+     10 subject	      8 records	      8 in	      6 online	      6 retrieval
+     10 suggested	     10 principles	      8 records	      6 or	      6 tools
+     10 vs	     10 terms	      8 standard	      6 tools	      7 
+     11 access	     11 access	      9 bibliographic	      7 archives	      7 analysis
+     11 conclusion	     12 notes	      9 catalogs	      7 categories	      7 bibliographic
+     11 notes	     12 readings	      9 information	      7 relationships	      7 categories
+     11 organization	     12 suggested	      9 terms	      7 to	      7 entities
+     14 information	     12 vs	     10 authority	      8 bibliographic	      7 indexing
+     14 the	     13 conclusion	     10 classification	      8 controlled	      7 international
+     16 in	     13 organization	     11 access	      8 resource	      7 records
+     19 classification	     14 subject	     11 notes	      8 standard	      7 what
+     21 for	     15 in	     11 readings	      8 systems	      8 a
+     22 and	     15 the	     11 suggested	      9 classification	      8 control
+     39 of	     19 classification	     11 vs	      9 standards	      8 controlled
+	     22 information	     12 conclusion	     10 authority	      8 elements
+	     22 metadata	     12 description	     10 library	      8 or
+	     26 and	     13 subject	     11 in	      8 persons
+	     27 for	     20 the	     11 notes	      8 to
+	     60 of	     21 for	     11 readings	      8 works
+		     24 metadata	     11 suggested	      9 archives
+		     43 and	     11 terms	      9 catalogs
+		     47 of	     11 versus	      9 classification
+			     12 conclusion	      9 other
+			     12 information	      9 standards
+			     13 subject	      9 versus
+			     14 access	     10 standard
+			     15 description	     11 describing
+			     21 for	     11 library
+			     22 metadata	     11 systems
+			     22 the	     11 terms
+			     43 and	     12 authority
+			     53 of	     12 exercises
+				     12 relationships
+				     12 resource
+				     13 conclusion
+				     13 discussion
+				     13 notes
+				     13 questions
+				     13 readings
+				     13 subject
+				     13 suggested
+				     14 in
+				     14 information
+				     16 access
+				     20 description
+				     21 metadata
+				     24 for
+				     30 the
+				     58 of
+				     72 and
