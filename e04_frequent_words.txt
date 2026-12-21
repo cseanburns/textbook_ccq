@@ -1,30 +1,53 @@
-      6 Encoding
-      6 General
-      6 or,
-      7 Relationships
-      7 the
+      5 a
+      5 analysis
+      5 concepts
+      5 content
+      5 describing
+      5 design
+      5 international
+      5 it
+      5 language
+      5 organization
+      5 other
+      5 retrieval
+      5 schema
+      5 vocabulary
+      5 what
+      6 archival
+      6 art
+      6 catalogs
+      6 control
+      6 encoding
+      6 general
+      6 online
+      6 or
+      6 tools
+      7 archives
+      7 categories
+      7 relationships
       7 to
-      8 Bibliographic
-      8 Controlled
-      8 Resource
-      8 Systems
-      9 Classification
-      9 Standards
-     10 Authority
-     10 Library
+      8 bibliographic
+      8 controlled
+      8 resource
+      8 standard
+      8 systems
+      9 classification
+      9 standards
+     10 authority
+     10 library
      11 in
-     11 Information
-     11 Notes
-     11 Readings
-     11 Suggested
-     11 Terms
+     11 notes
+     11 readings
+     11 suggested
+     11 terms
      11 versus
-     12 Conclusion
-     13 Description
-     13 Subject
-     14 Access
-     15 The
+     12 conclusion
+     12 information
+     13 subject
+     14 access
+     15 description
      21 for
-     21 Metadata
+     22 metadata
+     22 the
      43 and
      53 of

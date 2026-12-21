@@ -1,30 +1,40 @@
-      5 the
-      6 Bibliographic
-      6 Controlled
-      6 Encoding
-      6 Libraries
-      6 Systems
-      7 Entry
-      7 General
+      5 as
+      5 control
+      5 design
+      5 form
+      5 internet
+      5 standard
+      5 system
+      5 tools
+      6 archives
+      6 catalogs
+      6 controlled
+      6 encoding
+      6 libraries
+      6 systems
+      7 bibliographic
+      7 description
+      7 entry
       7 to
-      8 Arrangement
-      8 Concepts
-      8 Records
-     10 Principles
-     10 Terms
-     10 The
-     11 Access
-     12 Notes
-     12 Readings
-     12 Suggested
-     12 vs.
-     13 Conclusion
-     13 Organization
-     14 Subject
+      8 arrangement
+      8 concepts
+      8 general
+      8 records
+     10 principles
+     10 terms
+     11 access
+     12 notes
+     12 readings
+     12 suggested
+     12 vs
+     13 conclusion
+     13 organization
+     14 subject
      15 in
-     17 Metadata
-     19 Classification
-     22 Information
+     15 the
+     19 classification
+     22 information
+     22 metadata
      26 and
      27 for
      60 of
